@@ -32,7 +32,8 @@
     <div class="card {{ 'warn' if result.uncertain }}">
       {% if result.uncertain %}
         <div class="big">Не уверена</div>
-        <p>Уверенность всего {{ (result.confidence*100)|round|int }}% (порог {{ threshold }}%). Возможные варианты:</p>
+        {% if result.warning %}<p>Эти слова модель не встречала, поэтому лучше не доверять одному ответу. Возможные варианты:</p>
+        {% else %}<p>Уверенность всего {{ (result.confidence*100)|round|int }}% (порог {{ threshold }}%). Возможные варианты:</p>{% endif %}
       {% else %}
         <div class="big">{{ result.category }}</div>
         <p>Уверенность: {{ (result.confidence*100)|round|int }}%</p>

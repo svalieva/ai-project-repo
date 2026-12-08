@@ -1,1 +1,8 @@
 id,approach,what_changed,accuracy,macro_f1,selected
+1,Majority baseline,всегда самая частая категория,0.106,0.032,
+2,Naive Bayes (слова),alpha=1.0,0.752,0.746,
+3,Naive Bayes (слова),alpha=0.5,0.752,0.742,
+4,Naive Bayes (слова),alpha=0.1,0.752,0.742,
+5,Naive Bayes (слова + char 3-граммы),alpha=1.0,0.805,0.804,
+6,Naive Bayes (слова + char 3-граммы),alpha=0.5,0.814,0.81,yes
+7,Naive Bayes (слова + char 3-граммы),alpha=0.1,0.823,0.817,

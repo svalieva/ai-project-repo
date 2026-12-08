@@ -48,7 +48,17 @@ tests/                   тесты приложения
 поправьте `smartspend/model.py`.
 
 ## Как переобучить модель
-Заполняется участницей 3: `python scripts\train.py`, затем `python scripts\evaluate.py`.
-Результат сохраняется в `models/model.pkl`.
+```powershell
+python scripts\prepare_data.py   # чистка и разбиение data/raw/expenses_raw.csv на train/val/test
+python scripts\train.py          # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl
+python scripts\evaluate.py       # метрики и ошибки на test
+```
+Модель (`smartspend/nb.py`) написана с нуля: наивный Байес по словам и символьным 3-граммам.
+Лучшая модель выбирается по macro-F1 на val, test используется только для таблицы сравнения.
+
+**Важно:** если `data/raw/expenses_raw.csv` нет, `prepare_data.py` создаёт СИНТЕТИЧЕСКИЙ
+стартовый набор по шаблонам. Для сдачи его нужно заменить датасетом, собранным командой
+(те же колонки `text,category`), и заново запустить три скрипта. Цифры в журнале на
+синтетике завышены и в отчёт не годятся.
 
 Заимствованное: см. [REUSED.md](REUSED.md).
