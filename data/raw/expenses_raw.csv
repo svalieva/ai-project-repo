@@ -1,841 +1,1246 @@
-text,category
-торт weekly 8000,Food
-бургер 12000,Food
-пицца cinema 5000,Food
-шаурма 25000,Food
-кфае дешёвый десерт 45000,Food
-овои в городе телефон 60000,Food
-продукты дешёвый 30000,Food
-snacks online 12000,Food
-десерт вечером 15000,Food
-30000 чай дешёвый тетрадь,Food
-60000 завтрак,Food
-сок новый 30000,Food
-пицца новый 8000,Food
-десерт большой 25000,Food
-вода в центре 30000,Food
-25000 продукты вчера,Food
-ovaqt срочно 25000,Food
-самса в городе 25000,Food
-15000 мооко online театр,Food
-обед в городе 20000,Food
-non 100000,Food
-dinner weekly связь 5000,Food
-чай большой printer 5000,Food
-обед для дома 60000,Food
-60000 чай weekly семинар,Food
-30000 groceries новый,Food
-groceries вчера экзамен 30000,Food
-45000 мясо с друзьями,Food
-молоко 15000,Food
-10000 пицца срочно,Food
-кафе вечером 60000,Food
-ресторан online pharmacy 5000,Food
-20000 самса с друзьями,Food
-вода в городе кафе 30000,Food
-100000 сок,Food
-12000 пицца для дома,Food
-30000 овощи вечером связь,Food
-пицца в центре 5000,Food
-60000 snacks вчера,Food
-вода вчера bank 8000,Food
-хлеб с друзьями 12000,Food
-20000 плов online,Food
-20000 coffee,Food
-coffee вчера 45000,Food
-ужин в центре 10000,Food
-молоко для дома 20000,Food
-groceries для дома 5000,Food
-фрукты для дома 45000,Food
-чай с друзьями 30000,Food
-groceries online 15000,Food
-25000 фрукты вчера,Food
-трот университет 10000,Food
-food вчера 12000,Food
-бургер новый цветы 10000,Food
-12000 pizza weekly,Food
-тот вечером 30000,Food
-ужин утром 8000,Food
-10000 кафе для дома учебник,Food
-хлеб срочно 45000,Food
-10000 ovqat,Food
-чай 15000,Food
-45000 кфае,Food
-самса 12000,Food
-мясо в центре kitob 15000,Food
-5000 продукты в центре,Food
-завтрк новый таблетки 100000,Food
-pizza weekly 15000,Food
-продукты вечером kiyim 100000,Food
-dinner 5000,Food
-100000 плов clinic,Food
-10000 ресторан,Food
-buregr вечером репетитор 20000,Food
-обед 45000,Food
-фрукты молоко 25000,Food
-завтрак утром 12000,Food
-молоко weekly 30000,Food
-100000 лагман вчера phone,Food
-non 60000,Food
-25000 кфе в городе,Food
-5000 кофе online,Food
-чай 8000,Food
-groceries 12000,Food
-продукты большой 25000,Food
-groceries утром 60000,Food
-фркуты срочно 15000,Food
-хелб срочно 8000,Food
-15000 продукты утром,Food
-snacks для дома 45000,Food
-45000 десерт новый врач,Food
-45000 самса с друзьями молоко,Food
-food срочно 20000,Food
-ovqat новый 10000,Food
-10000 ovqat weekly,Food
-5000 вода для дома,Food
-сок для дома 12000,Food
-8000 обед утром,Food
-25000 lunch,Food
-кофе 15000,Food
-молоко срочно 20000,Food
-100000 food дешёвый,Food
-25000 продукты,Food
-хлеб утром 45000,Food
-мясо вечером 15000,Food
-плов online 45000,Food
-diner с друзьями 30000,Food
-30000 кафе вечером,Food
-8000 хлеб online exam,Food
-25000 ресторан с друзьями,Food
-coffee с друзьями 20000,Food
-ovqat в городе netflix 100000,Food
-100000 пицца online,Food
-60000 pizza vitamins,Food
-обед online 12000,Food
-100000 молоко для дома,Food
-пицца парковка 60000,Food
-десерт срочно 25000,Food
-шаума weekly 60000,Food
-обед большой 20000,Food
-5000 ресторан online,Food
-25000 деесрт дешёвый yo'l,Food
-кафе вечером 20000,Food
-dinner утром 45000,Food
-продукты с друзьями 12000,Food
-snacks утром concert 60000,Food
-10000 кафе,Food
-кофе вчера 5000,Food
-dinner вечером 8000,Food
-25000 сок большой kiyim,Food
-20000 сок для дома курс,Food
-15000 шаурма с друзьями,Food
-пица в городе 30000,Food
-100000 торт новый массаж,Food
-завтрак большой плов 12000,Food
-чай вечером 20000,Food
-завтрак вечером 15000,Food
-25000 чай online gift,Food
-pizza вчера 10000,Food
-20000 десерт вчера,Food
-snacks 25000,Food
-45000 ресторан,Food
-билет для дома 15000,Transport
-автобус дешёвый 30000,Transport
-парковка большой 100000,Transport
-15000 train для дома,Transport
-поезд в городе 15000,Transport
-12000 metro online notebook,Transport
-автобус online 12000,Transport
-30000 бензин массаж,Transport
-метро online ticket 60000,Transport
-автобус в центре 15000,Transport
-такси с друзьями тетрадь 5000,Transport
-поед 25000,Transport
-45000 заправка утром ovqat,Transport
-автобус weekly 10000,Transport
-tarin срочно 15000,Transport
-60000 самолёт,Transport
-bus в городе 25000,Transport
-10000 taxi,Transport
-20000 бензин weekly,Transport
-100000 билет,Transport
-автобус в городе 10000,Transport
-8000 заправка в центре,Transport
-5000 fuel с друзьями,Transport
-каршерниг 60000,Transport
-билет online 60000,Transport
-25000 fuel с друзьями театр,Transport
-бензин с друзьями kino 5000,Transport
-каршеирнг утром 15000,Transport
-парковка в городе 30000,Transport
-60000 таски online,Transport
-25000 билет weekly заправка,Transport
-автобус автобус 20000,Transport
-ubr 60000,Transport
-benzin с друзьями очки 10000,Transport
-60000 пароквка в центре,Transport
-metro новый printer 45000,Transport
-каршеринг с друзьями yandex 15000,Transport
-каршеринг в центре 15000,Transport
-uber для дома 45000,Transport
-taxi в городе 20000,Transport
-проезд 10000,Transport
-метро срочно 60000,Transport
-100000 каршеринг printer,Transport
-bus ticket 100000,Transport
-12000 такси утром exam,Transport
-parking вчера concert 10000,Transport
-такси online 30000,Transport
-автобус срочно 15000,Transport
-60000 метро в городе,Transport
-ticket новый завтрак 5000,Transport
-такси online обед 60000,Transport
-yo'l вчера 45000,Transport
-yandex дешёвый 10000,Transport
-смаолёт 25000,Transport
-metro в центре плов 12000,Transport
-метро срочно 15000,Transport
-train срочно 12000,Transport
-ubr с друзьями 20000,Transport
-taxi online 100000,Transport
-yo'l новый 45000,Transport
-такси дешёвый 12000,Transport
-самолёт weekly 8000,Transport
-билет театр 20000,Transport
-bnzin 5000,Transport
-parking с друзьями 45000,Transport
-автобус weekly маршрутка 8000,Transport
-метро 100000,Transport
-15000 самолёт вчера стрижка,Transport
-каршеринг 15000,Transport
-benzin вечером 60000,Transport
-5000 fuel,Transport
-uber в городе 5000,Transport
-parking 15000,Transport
-bus с друзьями 5000,Transport
-10000 заправка новый,Transport
-10000 parking срочно,Transport
-маршрутка online 8000,Transport
-автобус для дома 20000,Transport
-taxi 100000,Transport
-заправка срочно 45000,Transport
-билет online 10000,Transport
-ticket 20000,Transport
-проезд большой 20000,Transport
-10000 metro срочно,Transport
-15000 metro online,Transport
-benzin вчера 12000,Transport
-каршеринг в городе репетитор 15000,Transport
-бензин для дома проезд 15000,Transport
-12000 самолёт с друзьями самса,Transport
-100000 merto online,Transport
-merto 25000,Transport
-parking дешёвый 100000,Transport
-yandex online 100000,Transport
-8000 metro срочно,Transport
-25000 парковка в центре,Transport
-25000 mero вечером,Transport
-безин с друзьями 8000,Transport
-100000 metro новый,Transport
-uber большой ремонт 25000,Transport
-15000 бензин в городе,Transport
-60000 taxi pharmacy,Transport
-бензин weekly 45000,Transport
-taxi в центре фрукты 30000,Transport
-100000 train вчера,Transport
-30000 metro вчера,Transport
-парковка weekly 25000,Transport
-100000 билет срочно,Transport
-каршеринг дешёвый 8000,Transport
-заправка утром 5000,Transport
-parking вчера 20000,Transport
-prking 15000,Transport
-бензин online pharmacy 10000,Transport
-taxi в центре 60000,Transport
-yo'l утром стрижка 45000,Transport
-15000 metro для дома,Transport
-5000 парковка новый,Transport
-metro новый train 60000,Transport
-60000 такси вечером,Transport
-yo'l большой 25000,Transport
-автобус в городе 5000,Transport
-ticet новый 10000,Transport
-100000 маршрутка вчера,Transport
-20000 каршеринг с друзьями,Transport
-30000 поезд утром,Transport
-каршеринг срочно 20000,Transport
-yandex для дома 20000,Transport
-5000 самолёт,Transport
-train 8000,Transport
-метро новый 100000,Transport
-uber weekly 100000,Transport
-benzin bank 30000,Transport
-блет дешёвый 100000,Transport
-заправка вчера 45000,Transport
-поезд в центре 20000,Transport
-bus 45000,Transport
-25000 бензин дешёвый,Transport
-автоус новый 45000,Transport
-автобус с друзьями 100000,Transport
-bus для дома 8000,Transport
-бензин 60000,Transport
-course в центре 20000,Study
-тетрадь 45000,Study
-tuition срочно 5000,Study
-уебник weekly 60000,Study
-tuition вечером 60000,Study
-course в центре food 100000,Study
-30000 kitob новый,Study
-60000 notebook срочно flowers,Study
-60000 printer,Study
-100000 notebook online,Study
-printer online 15000,Study
-книга срочно 60000,Study
-принтер вчера 45000,Study
-30000 tuition,Study
-репетитор online 5000,Study
-олимпиада с друзьями 60000,Study
-олимпиада 20000,Study
-45000 лекция срочно,Study
-tuition с друзьями автобус 10000,Study
-принтер в городе 45000,Study
-лекция для дома 30000,Study
-тетрадь 45000,Study
-15000 кинга с друзьями,Study
-5000 университет вчера,Study
-45000 репетитор weekly завтрак,Study
-100000 course,Study
-университет 60000,Study
-10000 kitob в центре,Study
-лекция online семинар 5000,Study
-книга 45000,Study
-kitob новый каршеринг 5000,Study
-8000 kurs большой,Study
-10000 канцелярия weekly doctor,Study
-лекция 12000,Study
-10000 ручка online аттракционы,Study
-университет weekly 100000,Study
-course вечером 30000,Study
-kitob вечером овощи 30000,Study
-тетрадь вчера 25000,Study
-15000 тетрадь вечером,Study
-университет новый игра 100000,Study
-25000 репетитор утром заправка,Study
-лекция для дома 25000,Study
-учебник утром подарок 30000,Study
-10000 канцелярия большой парк,Study
-bok срочно 10000,Study
-textbook в центре пицца 60000,Study
-tuition в центре kino 100000,Study
-notebook phone 25000,Study
-100000 учебник в городе,Study
-кус срочно аттракционы 5000,Study
-семинар 30000,Study
-курс online 20000,Study
-олимпиада 8000,Study
-tuition 45000,Study
-8000 книга билет,Study
-12000 экзамен kiyim,Study
-книга большой 30000,Study
-семинар в центре snacks 30000,Study
-textbook для дома стоматолог 45000,Study
-лекция вчера 30000,Study
-олимпиада 25000,Study
-5000 book,Study
-60000 канцелярия вечером,Study
-олимпиада 10000,Study
-5000 семинар дешёвый,Study
-университет 12000,Study
-krus weekly 30000,Study
-учебник repair 15000,Study
-printer 15000,Study
-tetbook утром kitob 10000,Study
-10000 учебник срочно spotify,Study
-60000 университет утром,Study
-15000 экзамен,Study
-printer online 12000,Study
-30000 семинар утром,Study
-60000 книга online стрим,Study
-12000 книга в центре,Study
-12000 exam срочно,Study
-60000 учебник в центре,Study
-course weekly 20000,Study
-100000 университет вчера,Study
-тетрадь срочно 45000,Study
-tuition вчера 8000,Study
-book для дома 60000,Study
-book срочно 60000,Study
-20000 олимпиада большой,Study
-семинар weekly 5000,Study
-tuition утром тетрадь 25000,Study
-20000 олимпиада,Study
-printer вечером аптека 5000,Study
-45000 экзамен новый,Study
-exam дешёвый 45000,Study
-kurs большой 60000,Study
-семинар 45000,Study
-университет weekly 60000,Study
-репетитор новый 60000,Study
-8000 канцелярия семинар,Study
-45000 textbook утром,Study
-kitob утром 12000,Study
-репетитор 60000,Study
-семинар 5000,Study
-принтер 25000,Study
-ntebook в центре 45000,Study
-экзамен вчера 25000,Study
-45000 университет для дома мясо,Study
-course 100000,Study
-канцелярия online 10000,Study
-экзамен 30000,Study
-олмипиада 60000,Study
-10000 лекция в центре,Study
-60000 книга большой,Study
-12000 tuition shifokor,Study
-принтер новый автобус 10000,Study
-15000 семинар,Study
-25000 exam вечером,Study
-олимпиада для дома 20000,Study
-12000 лекция большой,Study
-учебник 10000,Study
-тетадь большой 12000,Study
-семинар weekly 60000,Study
-принтер с друзьями стоматолог 15000,Study
-course в городе 25000,Study
-textbook для дома 8000,Study
-10000 экзамен weekly haircut,Study
-12000 книга,Study
-репетитор для дома textbook 15000,Study
-25000 курс benzin,Study
-семинар большой 100000,Study
-экзамен в городе 100000,Study
-семинар 30000,Study
-олимпиада для дома самса 60000,Study
-лекция 60000,Study
-45000 book утром одежда,Study
-kitob в центре 12000,Study
-tuition срочно 100000,Study
-notebook штраф 5000,Study
-5000 printer online,Study
-8000 репетитор в городе,Study
-8000 олимпиада online,Study
-medicine вечером 100000,Health
-dentist с друзьями 45000,Health
-45000 vitamins,Health
-анализы online 12000,Health
-анализы дешёвый штраф 10000,Health
-vitamins online 5000,Health
-dentist в городе 10000,Health
-стоматолог online 8000,Health
-medicine в центре 10000,Health
-dentist weekly 8000,Health
-очи принтер 12000,Health
-60000 очки для дома dentist,Health
-очки vitamins 8000,Health
-прививка срочно medicine 30000,Health
-100000 dori в городе,Health
-больница ужин 25000,Health
-60000 очки в центре штраф,Health
-doctor в городе 20000,Health
-dori срочно бургер 60000,Health
-doctor с друзьями 30000,Health
-10000 анализы билет,Health
-dcotor новый обувь 5000,Health
-25000 clinic утром non,Health
-10000 врач в центре,Health
-30000 очи новый textbook,Health
-dori вчера 60000,Health
-врач 20000,Health
-очки дешёвый 30000,Health
-стоматолог вечером 100000,Health
-витамины большой 10000,Health
-shifokor дешёвый 12000,Health
-dentist для дома train 8000,Health
-больница с друзьями 15000,Health
-vitamins большой o'yin 8000,Health
-clinic 100000,Health
-dentist для дома 45000,Health
-dentist weekly 12000,Health
-vitamins вчера 60000,Health
-12000 doctor в городе repair,Health
-очки вчера 8000,Health
-витамины в городе банк 100000,Health
-45000 больница в городе,Health
-vitamnis для дома 20000,Health
-таблети срочно 30000,Health
-8000 shifokor,Health
-100000 анализы утром,Health
-15000 стоматолог срочно,Health
-апетка новый 5000,Health
-анализы weekly 10000,Health
-dentist 45000,Health
-очки course 20000,Health
-dentist в городе 20000,Health
-vitamins игра 100000,Health
-стоматолог срочно семинар 60000,Health
-clinic вчера 5000,Health
-таблетки дешёвый 100000,Health
-pharmacy online 10000,Health
-врач вечером 45000,Health
-массаж weekly 20000,Health
-прививка новый 12000,Health
-25000 pharmacy с друзьями gift,Health
-doctor утром 60000,Health
-стоматолог утром 60000,Health
-20000 првивка в центре,Health
-8000 pharmacy дешёвый,Health
-прививка срочно 45000,Health
-анализы online 12000,Health
-doctor утром 100000,Health
-витамины 60000,Health
-врч museum 5000,Health
-прививка с друзьями 5000,Health
-vitamins вечером лекарство 8000,Health
-прививка weekly 30000,Health
-аптека вечером o'yin 20000,Health
-20000 вач,Health
-pharmacy вчера 60000,Health
-прививка срочно 30000,Health
-очки большой 20000,Health
-45000 clinic вчера,Health
-таблетки в городе цветы 25000,Health
-аптека для дома квест 45000,Health
-больница в городе 10000,Health
-12000 анализы в городе,Health
-25000 vitamins в городе,Health
-витамины подарок 8000,Health
-25000 doctor в городе стрим,Health
-20000 мсасаж дешёвый репетитор,Health
-30000 больница новый театр,Health
-стоматолог утром ovqat 12000,Health
-прививка большой продукты 20000,Health
-dentist вчера 15000,Health
-аптека вчера 5000,Health
-100000 очки в городе metro,Health
-врач weekly 5000,Health
-массаж theatre 12000,Health
-medicine курс 8000,Health
-vitamins дешёвый yo'l 45000,Health
-dori для дома 30000,Health
-pharmacy online 15000,Health
-45000 анаизы coffee,Health
-45000 больниа большой,Health
-medicine срочно 20000,Health
-25000 medicine вчера,Health
-стоматолог клуб 60000,Health
-doctor с друзьями 8000,Health
-45000 лекарство,Health
-dentist вечером 60000,Health
-vitamins новый 60000,Health
-8000 doctor weekly,Health
-clinic вечером kino 12000,Health
-больница новый 20000,Health
-shifokor online 8000,Health
-pharmacy в центре 12000,Health
-20000 анализы большой одежда,Health
-15000 pharmacy дешёвый benzin,Health
-8000 таблетки утром,Health
-doctor большой 30000,Health
-vitamins в центре 10000,Health
-45000 стоматолог online,Health
-doctor с друзьями учебник 60000,Health
-очки срочно 15000,Health
-больница 30000,Health
-витамины утром 20000,Health
-15000 dentist,Health
-medicine срочно 25000,Health
-60000 стоматолог с друзьями,Health
-8000 врач вечером,Health
-doctor дешёвый 100000,Health
-25000 таблетки большой,Health
-vitamins 30000,Health
-12000 clinic,Health
-dori weekly 8000,Health
-60000 массаж продукты,Health
-лекарство с друзьями 30000,Health
-10000 dori дешёвый,Health
-лекарство вчера 12000,Health
-8000 аптека срочно,Health
-45000 doctor утром,Health
-лекарство online 25000,Health
-20000 больница вчера museum,Health
-kino вчера 20000,Entertainment
-game 5000,Entertainment
-концерт вечером metro 15000,Entertainment
-o'yin большой 30000,Entertainment
-квст ovqat 10000,Entertainment
-spotify в центре 100000,Entertainment
-kino с друзьями 10000,Entertainment
-o'yin для дома 12000,Entertainment
-игра срочно 30000,Entertainment
-cinema 10000,Entertainment
-60000 театр утром,Entertainment
-15000 o'yin вчера,Entertainment
-spotify вчера 100000,Entertainment
-100000 стрим вечером,Entertainment
-25000 нетфликс билет,Entertainment
-kino 8000,Entertainment
-квест 20000,Entertainment
-concert принтер 60000,Entertainment
-60000 spotify с друзьями лекция,Entertainment
-игра для дома 20000,Entertainment
-боулинг course 30000,Entertainment
-45000 музей в центре курс,Entertainment
-60000 подписка для дома,Entertainment
-10000 gme дешёвый,Entertainment
-bowling 100000,Entertainment
-100000 театр,Entertainment
-10000 парк для дома бензин,Entertainment
-клуб для дома 12000,Entertainment
-12000 bowling срочно,Entertainment
-стрим вчера 45000,Entertainment
-нетфликс ovqat 60000,Entertainment
-10000 o'yin,Entertainment
-кино для дома 8000,Entertainment
-kino online o'yin 5000,Entertainment
-10000 концерт для дома o'yin,Entertainment
-25000 муей,Entertainment
-ира в центре тетрадь 12000,Entertainment
-нетфликс 30000,Entertainment
-concert вечером 60000,Entertainment
-концерт 25000,Entertainment
-museum в городе 30000,Entertainment
-concert утром 30000,Entertainment
-45000 bowling weekly,Entertainment
-bowling для дома лекция 12000,Entertainment
-bowling online 60000,Entertainment
-o'yin вечером 25000,Entertainment
-25000 нетфликс вечером,Entertainment
-30000 кино,Entertainment
-8000 cinema большой квест,Entertainment
-8000 стрим,Entertainment
-театр большой 45000,Entertainment
-10000 подписка,Entertainment
-12000 клуб вчера,Entertainment
-theatre weekly 20000,Entertainment
-theatre в центре 5000,Entertainment
-таетр срочно 100000,Entertainment
-spotify weekly kurs 25000,Entertainment
-15000 netflix большой,Entertainment
-парк weekly 100000,Entertainment
-museum в городе 5000,Entertainment
-kino утром 10000,Entertainment
-theatre 30000,Entertainment
-кино срочно bowling 45000,Entertainment
-12000 стрим срочно,Entertainment
-spotify 100000,Entertainment
-15000 стрим в городе,Entertainment
-45000 театр новый,Entertainment
-боулинг phone 10000,Entertainment
-парк утром 20000,Entertainment
-театр новый course 25000,Entertainment
-30000 kino weekly,Entertainment
-подписка большой 25000,Entertainment
-театр вечером exam 30000,Entertainment
-15000 spotify дешёвый,Entertainment
-аттракционы weekly 15000,Entertainment
-15000 подписка haircut,Entertainment
-theatre срочно 8000,Entertainment
-8000 подписка дешёвый,Entertainment
-театр для дома 25000,Entertainment
-музей новый 20000,Entertainment
-o'yin дешёвый 15000,Entertainment
-квест 8000,Entertainment
-кино online 25000,Entertainment
-bowling вчера цветы 45000,Entertainment
-парк weekly 10000,Entertainment
-o'yin weekly 15000,Entertainment
-12000 концерт срочно,Entertainment
-подписка 45000,Entertainment
-30000 подписка вечером стоматолог,Entertainment
-netfix 30000,Entertainment
-concert вечером 45000,Entertainment
-нетфликс с друзьями 60000,Entertainment
-oyin срочно 8000,Entertainment
-клуб для дома 45000,Entertainment
-45000 cinema,Entertainment
-kino 60000,Entertainment
-8000 cinema большой квест,Entertainment
-театр с друзьями кино 30000,Entertainment
-o'yin срочно штраф 5000,Entertainment
-theatre 25000,Entertainment
-museum срочно 100000,Entertainment
-bowling в городе 5000,Entertainment
-театр дешёвый 30000,Entertainment
-8000 мзуей новый,Entertainment
-музей вчера 45000,Entertainment
-клуб с друзьями 100000,Entertainment
-квест дешёвый 25000,Entertainment
-45000 cinema haircut,Entertainment
-8000 книо spotify,Entertainment
-музей большой 100000,Entertainment
-кино в городе 8000,Entertainment
-bowling с друзьями 60000,Entertainment
-museum большой 60000,Entertainment
-игра в центре 100000,Entertainment
-нетфликс новый 30000,Entertainment
-боулниг 12000,Entertainment
-стрим online 100000,Entertainment
-нефликс 25000,Entertainment
-нетфликс 100000,Entertainment
-cinema вчера 30000,Entertainment
-oyin вечером аптека 8000,Entertainment
-spotify 60000,Entertainment
-theatre 100000,Entertainment
-theatre weekly 45000,Entertainment
-квест с друзьями kiyim 12000,Entertainment
-cinema 20000,Entertainment
-15000 пописка,Entertainment
-парк вечером 5000,Entertainment
-концет weekly 25000,Entertainment
-bowling 5000,Entertainment
-кино вчера 25000,Entertainment
-10000 театр утром,Entertainment
-парк 8000,Entertainment
-20000 game новый,Entertainment
-нетфлкс вечером канцелярия 5000,Entertainment
-100000 музей в центре book,Entertainment
-атртакционы в центре ресторан 25000,Entertainment
-12000 o'yin,Entertainment
-кино дешёвый 10000,Entertainment
-15000 game в центре,Entertainment
-цветы yandex 15000,Other
-bank вчера 60000,Other
-8000 flowers обед,Other
-телефон для дома 100000,Other
-15000 flowers большой плов,Other
-8000 коммуналка в центре,Other
-12000 банк с друзьями бензин,Other
-fine 8000,Other
-ремонт утром 10000,Other
-аренда 100000,Other
-10000 haircut самса,Other
-20000 обувь в центре налог,Other
-10000 ремонт для дома,Other
-25000 связь парковка,Other
-цветы новый 5000,Other
-30000 интернет в городе groceries,Other
-30000 интерент,Other
-ремонт дешёвый 8000,Other
-телефон большой 20000,Other
-оджеда с друзьями 25000,Other
-одежда uber 20000,Other
-интренет большой 10000,Other
-gift для дома обувь 8000,Other
-flowers новый 45000,Other
-bank 100000,Other
-одежда online 100000,Other
-аренда вчера 20000,Other
-одежда в городе 100000,Other
-8000 flowers большой,Other
-стрижка утром 10000,Other
-штраф с друзьями 25000,Other
-fine в городе 12000,Other
-clothes новый 12000,Other
-12000 стрижка новый больница,Other
-одежда вечером 5000,Other
-обувь online 5000,Other
-repair большой 45000,Other
-15000 связь online,Other
-аренда вчера 5000,Other
-30000 цветы,Other
-налог online 15000,Other
-8000 коммунака,Other
-ремонт дешёвый очки 100000,Other
-flowers для дома 30000,Other
-phone в городе 45000,Other
-коммуанлка в центре 15000,Other
-цветы срочно 8000,Other
-5000 kiyim с друзьями,Other
-clothes в центре 20000,Other
-12000 коммнуалка weekly,Other
-kiyim weekly 20000,Other
-цветы срочно боулинг 25000,Other
-коммуналка новый 20000,Other
-rent дешёвый 30000,Other
-подарок в центре 8000,Other
-штраф с друзьями 60000,Other
-обувь утром 10000,Other
-45000 repair coffee,Other
-пдарок 5000,Other
-цветы online пицца 8000,Other
-20000 аренда,Other
-8000 коммуналка срочно,Other
-ремонт 15000,Other
-kiyim новый spotify 5000,Other
-12000 flowers утром,Other
-30000 телефон для дома маршрутка,Other
-цветы новый 10000,Other
-12000 стрижка с друзьями gift,Other
-phone вечером 5000,Other
-kiyim с друзьями 30000,Other
-100000 стрижка с друзьями,Other
-аренда online 20000,Other
-flowers утром 45000,Other
-штраф 20000,Other
-12000 цветы online,Other
-интернет в городе 30000,Other
-60000 штраф для дома,Other
-коммуналка срочно 45000,Other
-gift новый 25000,Other
-8000 обувь вечером,Other
-8000 телефон срочно боулинг,Other
-100000 fine утром,Other
-коммуналка вчера 8000,Other
-kiim для дома 20000,Other
-rent дешёвый taxi 25000,Other
-банк online 45000,Other
-телефон weekly 10000,Other
-штраф weekly 10000,Other
-стрижка новый музей 12000,Other
-60000 налог вчера,Other
-100000 банк вечером,Other
-5000 одежда online,Other
-15000 rpeair online,Other
-штраф в городе 15000,Other
-цветы online 100000,Other
-kiyim вчера 15000,Other
-bank дешёвый 10000,Other
-10000 rent,Other
-45000 аренда,Other
-банк большой 12000,Other
-банк книга 5000,Other
-15000 оубвь doctor,Other
-связь новый 20000,Other
-штраф в городе 8000,Other
-haircut 25000,Other
-fine с друзьями 20000,Other
-60000 flowers,Other
-подарок дешёвый 10000,Other
-штраф в городе repair 5000,Other
-8000 обувь дешёвый flowers,Other
-10000 стрижка вечером,Other
-rent 10000,Other
-связь в центре rent 8000,Other
-оувь 12000,Other
-5000 gift с друзьями gift,Other
-12000 аренда срочно,Other
-стрижка большой сок 10000,Other
-цветы online 10000,Other
-repair с друзьями 8000,Other
-gift с друзьями 25000,Other
-одежда 8000,Other
-rent вчера 10000,Other
-стрижка вечером 12000,Other
-25000 цветы дешёвый,Other
-штраф с друзьями 10000,Other
-60000 haircut утром dentist,Other
-clothes новый 30000,Other
-8000 phone в центре олимпиада,Other
-интернет дешёвый 25000,Other
-аренда clothes 20000,Other
-60000 bank weekly,Other
-ремонт 10000,Other
-обувь weekly 60000,Other
-fine в центре 25000,Other
-ремонт вчера 5000,Other
-банк большой 20000,Other
-подарок вечером 30000,Other
-банк срочно врач 20000,Other
-rent новый связь 5000,Other
-5000 стрижка вчера парковка,Other
+text,category,source
+обед в столовой 25k,Food,ai_written
+обед в столовой 20000,Food,ai_written
+обед в столовой 60000,Food,ai_written
+30000 кофе перед лекцией,Food,ai_written
+кофе перед лекцией 80000,Food,ai_written
+кофе перед лекцией 60000,Food,ai_written
+капучино 10к,Food,ai_written
+капучино 60 000,Food,ai_written
+18k капучино,Food,ai_written
+чай с пирожным,Food,ai_written
+чай с пирожным 150к,Food,ai_written
+чай с пирожным 8к,Food,ai_written
+80к пицца,Food,ai_written
+пицца 10к,Food,ai_written
+пицца 80k,Food,ai_written
+бургер и картошка,Food,ai_written
+  бургер  и картошка 7000,Food,ai_written
+бургер и картошка 80000,Food,ai_written
+шаурма 25k,Food,ai_written
+ШАУРМА 60000,Food,ai_written
+шаурма,Food,ai_written
+продукты в магазине 10000,Food,ai_written
+продукты в магазине,Food,ai_written
+15 000 продукты в магазине,Food,ai_written
+хлеб и молоко 5000,Food,ai_written
+хлеб и молоко 7000,Food,ai_written
+хлеб и молоко 15000.,Food,ai_written
+12k овощи на базаре,Food,ai_written
+  3000  овощи на базаре,Food,ai_written
+ОВОЩИ НА БАЗАРЕ 3000,Food,ai_written
+фрукты,Food,ai_written
+ФРУКТЫ 15000,Food,ai_written
+фрукты 30к,Food,ai_written
+мясо 15 000,Food,ai_written
+10k мясо,Food,ai_written
+мясо 40 000!,Food,ai_written
+Курица и рис 150 000,Food,ai_written
+курица и рис 100000,Food,ai_written
+курица и рис,Food,ai_written
+завтрак 20000,Food,ai_written
+завтрак 60000!,Food,ai_written
+завтрак 25к,Food,ai_written
+  ужин  с семьёй 60 000,Food,ai_written
+ужин с семьёй 8к,Food,ai_written
+ужин с семьёй 8000,Food,ai_written
+20k плов,Food,ai_written
+плов 15000,Food,ai_written
+плов 20 000,Food,ai_written
+150000 лагман,Food,ai_written
+лагман 12000,Food,ai_written
+лагман 20000,Food,ai_written
+самса 25к,Food,ai_written
+самса 40k,Food,ai_written
+Самса 15 000,Food,ai_written
+манты 15к!!,Food,ai_written
+манты 10000,Food,ai_written
+манты 18000,Food,ai_written
+доставка еды 100к,Food,ai_written
+доставка еды 7000!!,Food,ai_written
+доставка еды 7000,Food,ai_written
+яндекс еда 150k,Food,ai_written
+100к яндекс еда!!,Food,ai_written
+яндекс еда,Food,ai_written
+кафе с друзьями 8k,Food,ai_written
+кафе с друзьями 10000,Food,ai_written
+кафе с друзьями,Food,ai_written
+ресторан,Food,ai_written
+ресторан 30000,Food,ai_written
+  ресторан  45k,Food,ai_written
+мороженое 20k,Food,ai_written
+мороженое 15k,Food,ai_written
+мороженое 3000 ??,Food,ai_written
+5 000 вода и сок,Food,ai_written
+вода и сок 25 000,Food,ai_written
+ВОДА И СОК 5000,Food,ai_written
+энергетик 100000,Food,ai_written
+энергетик 7000,Food,ai_written
+энергетик 12 000,Food,ai_written
+шоколадка,Food,ai_written
+шоколадка,Food,ai_written
+шоколадка,Food,ai_written
+торт на день рождения 7000,Food,ai_written
+торт на день рождения 15000,Food,ai_written
+торт на день рождения 30000,Food,ai_written
+сладости 5000,Food,ai_written
+сладости 18к,Food,ai_written
+сладости 10000,Food,ai_written
+перекус 10000,Food,ai_written
+перекус 15k,Food,ai_written
+перекус 12000,Food,ai_written
+lunch 60k!,Food,ai_written
+60k lunch,Food,ai_written
+lunch 3000,Food,ai_written
+80k coffee ??,Food,ai_written
+coffee 45 000,Food,ai_written
+coffee,Food,ai_written
+pizza 80000,Food,ai_written
+pizza 8к,Food,ai_written
+pizza 30 000,Food,ai_written
+groceries 20000,Food,ai_written
+20000 groceries,Food,ai_written
+GROCERIES 60K,Food,ai_written
+  20000  dinner at cafe,Food,ai_written
+  dinner  at cafe 150к,Food,ai_written
+dinner at cafe 5к,Food,ai_written
+burger 150к!!,Food,ai_written
+burger 150000,Food,ai_written
+burger 5000,Food,ai_written
+snacks 3 000,Food,ai_written
+snacks 10k,Food,ai_written
+snacks,Food,ai_written
+bread and milk,Food,ai_written
+bread and milk 18000,Food,ai_written
+BREAD AND MILK 80K,Food,ai_written
+breakfast 60000,Food,ai_written
+breakfast 150 000,Food,ai_written
+BREAKFAST 10K,Food,ai_written
+ovqat 10к,Food,ai_written
+  ovqat  60 000,Food,ai_written
+ovqat 8000,Food,ai_written
+tushlik,Food,ai_written
+tushlik,Food,ai_written
+tushlik 7к,Food,ai_written
+non va sut,Food,ai_written
+non va sut,Food,ai_written
+non va sut 45 000,Food,ai_written
+choy 80 000,Food,ai_written
+choy 150k,Food,ai_written
+choy 60000,Food,ai_written
+kafe 25000,Food,ai_written
+kafe 20k,Food,ai_written
+kafe 80к,Food,ai_written
+Mevalar 150к,Food,ai_written
+mevalar 100k,Food,ai_written
+mevalar 7k,Food,ai_written
+ichimlik 150000.,Food,ai_written
+ichimlik,Food,ai_written
+ichimlik 5000,Food,ai_written
+12k obed v stolovoy,Food,ai_written
+obed v stolovoy 30к,Food,ai_written
+obed v stolovoy 30 000,Food,ai_written
+kfae 80000,Food,ai_written
+kfae,Food,ai_written
+kfae 15000.,Food,ai_written
+pitsa 7k!,Food,ai_written
+pitsa 18000,Food,ai_written
+pitsa 3к,Food,ai_written
+20000 sendvich,Food,ai_written
+sendvich 80к,Food,ai_written
+80k sendvich,Food,ai_written
+кола 12000,Food,ai_written
+кола 150k,Food,ai_written
+Кола 10 000,Food,ai_written
+суши 3к,Food,ai_written
+суши 18 000,Food,ai_written
+5000 суши,Food,ai_written
+ролы 15000,Food,ai_written
+ролы,Food,ai_written
+ролы 20 000,Food,ai_written
+Смузи 40000,Food,ai_written
+смузи 30 000!!,Food,ai_written
+смузи 20k,Food,ai_written
+Лепёшка 40 000,Food,ai_written
+45к лепёшка,Food,ai_written
+лепёшка 40000,Food,ai_written
+доставка пиццы,Food,ai_written
+Доставка пиццы 20k,Food,ai_written
+Доставка пиццы 60к,Food,ai_written
+завтрк,Food,ai_written
+завтрк 5k,Food,ai_written
+завтрк 12000,Food,ai_written
+7000 обэд,Food,ai_written
+обэд,Food,ai_written
+обэд 25к,Food,ai_written
+шашлык 150000,Food,ai_written
+60000 шашлык,Food,ai_written
+шашлык,Food,ai_written
+такси до университета,Transport,ai_written
+7000 такси до университета,Transport,ai_written
+такси до университета 60000,Transport,ai_written
+такси 5 000,Transport,ai_written
+150k такси,Transport,ai_written
+Такси 10k,Transport,ai_written
+метро 25 000,Transport,ai_written
+метро 3000,Transport,ai_written
+метро,Transport,ai_written
+автобус 25к,Transport,ai_written
+автобус 10к,Transport,ai_written
+автобус 45к,Transport,ai_written
+Маршрутка 18 000,Transport,ai_written
+Маршрутка 8 000,Transport,ai_written
+маршрутка,Transport,ai_written
+проезд 18k,Transport,ai_written
+проезд 20000,Transport,ai_written
+проезд 80к,Transport,ai_written
+бензин 12000,Transport,ai_written
+бензин 7к,Transport,ai_written
+бензин 25 000,Transport,ai_written
+Заправка 8к,Transport,ai_written
+60 000 заправка,Transport,ai_written
+45000 заправка,Transport,ai_written
+Парковка 40 000,Transport,ai_written
+парковка,Transport,ai_written
+парковка,Transport,ai_written
+яндекс go 30000,Transport,ai_written
+яндекс go,Transport,ai_written
+7000 яндекс go,Transport,ai_written
+убер,Transport,ai_written
+убер,Transport,ai_written
+убер 20000,Transport,ai_written
+билет на поезд 60 000,Transport,ai_written
+билет на поезд 60000,Transport,ai_written
+билет на поезд 5 000,Transport,ai_written
+12k билет на самолёт,Transport,ai_written
+билет на самолёт 45000!,Transport,ai_written
+билет на самолёт 40к,Transport,ai_written
+Каршеринг 60000,Transport,ai_written
+каршеринг 10000,Transport,ai_written
+каршеринг 40 000,Transport,ai_written
+самокат аренда 150000,Transport,ai_written
+самокат аренда,Transport,ai_written
+Самокат аренда 25000,Transport,ai_written
+проездной 80000,Transport,ai_written
+30k проездной,Transport,ai_written
+проездной 5к,Transport,ai_written
+мойка машины 30 000,Transport,ai_written
+мойка машины 60000,Transport,ai_written
+мойка машины 8000,Transport,ai_written
+штраф за парковку 40k,Transport,ai_written
+ШТРАФ ЗА ПАРКОВКУ 15K,Transport,ai_written
+  штраф  за парковку 18к,Transport,ai_written
+Ремонт машины 3 000,Transport,ai_written
+ремонт машины 60к,Transport,ai_written
+80 000 ремонт машины,Transport,ai_written
+ШИНЫ 3 000,Transport,ai_written
+шины,Transport,ai_written
+25к шины,Transport,ai_written
+тех осмотр 12 000,Transport,ai_written
+тех осмотр,Transport,ai_written
+тех осмотр,Transport,ai_written
+электричка,Transport,ai_written
+электричка 80000,Transport,ai_written
+Электричка 60 000,Transport,ai_written
+трамвай 7000,Transport,ai_written
+3k трамвай,Transport,ai_written
+трамвай,Transport,ai_written
+bus ticket 150 000,Transport,ai_written
+bus ticket 5000!!,Transport,ai_written
+25000 bus ticket,Transport,ai_written
+taxi 5к ??,Transport,ai_written
+15000 taxi,Transport,ai_written
+taxi,Transport,ai_written
+25000 uber,Transport,ai_written
+uber 45000,Transport,ai_written
+uber 30k,Transport,ai_written
+8 000 fuel,Transport,ai_written
+  fuel  25000,Transport,ai_written
+fuel 45000,Transport,ai_written
+metro card 15000,Transport,ai_written
+5000 metro card,Transport,ai_written
+metro card 3000,Transport,ai_written
+parking 10 000,Transport,ai_written
+10000 parking,Transport,ai_written
+15000 parking,Transport,ai_written
+train ticket 40000,Transport,ai_written
+train ticket,Transport,ai_written
+train ticket,Transport,ai_written
+  gas  20к,Transport,ai_written
+gas 25k,Transport,ai_written
+gas,Transport,ai_written
+10000 car wash,Transport,ai_written
+  car  wash 150k,Transport,ai_written
+car wash 8000,Transport,ai_written
+yo'l haqi 15k,Transport,ai_written
+yo'l haqi 150000,Transport,ai_written
+5000 yo'l haqi,Transport,ai_written
+taksi 7 000,Transport,ai_written
+taksi 8000,Transport,ai_written
+taksi 10k,Transport,ai_written
+benzin 30000,Transport,ai_written
+100k benzin,Transport,ai_written
+benzin 3к,Transport,ai_written
+Avtobus 100к,Transport,ai_written
+avtobus 80k.,Transport,ai_written
+avtobus,Transport,ai_written
+metro 12 000.,Transport,ai_written
+metro 25000,Transport,ai_written
+Metro 40к,Transport,ai_written
+poezd chiptasi 7к,Transport,ai_written
+poezd chiptasi 8 000,Transport,ai_written
+poezd chiptasi 40000,Transport,ai_written
+samolyot 80 000,Transport,ai_written
+samolyot,Transport,ai_written
+samolyot 15k,Transport,ai_written
+taxsi,Transport,ai_written
+taxsi,Transport,ai_written
+taxsi,Transport,ai_written
+10 000 метр,Transport,ai_written
+МЕТР 3000,Transport,ai_written
+8k метр,Transport,ai_written
+бензн 100 000,Transport,ai_written
+бензн,Transport,ai_written
+бензн 45000,Transport,ai_written
+такси домой 80000,Transport,ai_written
+45000 такси домой,Transport,ai_written
+такси домой 3000,Transport,ai_written
+такси ночью 8000,Transport,ai_written
+8000 такси ночью,Transport,ai_written
+такси ночью 20к,Transport,ai_written
+3000 доплата за такси,Transport,ai_written
+доплата за такси 12000,Transport,ai_written
+60k доплата за такси,Transport,ai_written
+билет на автобус 8k,Transport,ai_written
+билет на автобус 15000,Transport,ai_written
+Билет на автобус 5000,Transport,ai_written
+поездка на работу 12 000,Transport,ai_written
+поездка на работу 25000,Transport,ai_written
+поездка на работу 100 000,Transport,ai_written
+книга по python 30000,Study,ai_written
+8000 книга по python,Study,ai_written
+60000 книга по python,Study,ai_written
+учебник 45к ??,Study,ai_written
+учебник,Study,ai_written
+учебник 18000,Study,ai_written
+тетрадь,Study,ai_written
+тетрадь 60000,Study,ai_written
+тетрадь,Study,ai_written
+РУЧКИ 18K,Study,ai_written
+ручки,Study,ai_written
+  ручки  80000,Study,ai_written
+канцелярия 3000 ??,Study,ai_written
+канцелярия 25k,Study,ai_written
+канцелярия 150к.,Study,ai_written
+печать конспектов 8k,Study,ai_written
+печать конспектов 20000,Study,ai_written
+печать конспектов 8k,Study,ai_written
+ксерокс 10000,Study,ai_written
+ксерокс 12000,Study,ai_written
+ксерокс 12 000,Study,ai_written
+распечатка курсовой 5000.,Study,ai_written
+40k распечатка курсовой,Study,ai_written
+60000 распечатка курсовой,Study,ai_written
+курс английского 25000 ??,Study,ai_written
+курс английского 18 000,Study,ai_written
+курс английского 8k,Study,ai_written
+онлайн курс 45000,Study,ai_written
+3000 онлайн курс,Study,ai_written
+онлайн курс 18000,Study,ai_written
+репетитор,Study,ai_written
+репетитор 8к,Study,ai_written
+репетитор 100 000,Study,ai_written
+подготовка к экзамену,Study,ai_written
+подготовка к экзамену 20 000,Study,ai_written
+подготовка к экзамену,Study,ai_written
+оплата контракта,Study,ai_written
+оплата контракта 25 000,Study,ai_written
+оплата контракта 60000,Study,ai_written
+семестр оплата,Study,ai_written
+семестр оплата 8000,Study,ai_written
+семестр оплата 18000,Study,ai_written
+курсы по программированию,Study,ai_written
+курсы по программированию 8000,Study,ai_written
+курсы по программированию 7 000,Study,ai_written
+udemy 60 000,Study,ai_written
+udemy,Study,ai_written
+UDEMY 80К,Study,ai_written
+coursera,Study,ai_written
+coursera 7000,Study,ai_written
+coursera 10 000,Study,ai_written
+учебные материалы 150000,Study,ai_written
+учебные материалы 20000,Study,ai_written
+учебные материалы 45000,Study,ai_written
+олимпиада взнос 30 000,Study,ai_written
+3000 олимпиада взнос,Study,ai_written
+олимпиада взнос 15000,Study,ai_written
+3000 билет на лекцию,Study,ai_written
+билет на лекцию 45000,Study,ai_written
+билет на лекцию 60 000,Study,ai_written
+семинар 80000,Study,ai_written
+семинар 30k,Study,ai_written
+семинар 7 000,Study,ai_written
+7 000 принтер бумага,Study,ai_written
+принтер бумага,Study,ai_written
+15 000 принтер бумага,Study,ai_written
+флешка для учёбы 80k,Study,ai_written
+флешка для учёбы 150к!,Study,ai_written
+15 000 флешка для учёбы,Study,ai_written
+  30000  калькулятор,Study,ai_written
+калькулятор 20000,Study,ai_written
+калькулятор 45000,Study,ai_written
+12000 ielts,Study,ai_written
+Ielts 12 000,Study,ai_written
+  60000  ielts,Study,ai_written
+ielts registration,Study,ai_written
+ielts registration,Study,ai_written
+ielts registration,Study,ai_written
+textbook 100000,Study,ai_written
+  textbook  60000,Study,ai_written
+textbook 15k,Study,ai_written
+notebook 8к,Study,ai_written
+notebook 25000,Study,ai_written
+notebook 80000,Study,ai_written
+30000 printing,Study,ai_written
+printing 45к,Study,ai_written
+printing 60000,Study,ai_written
+tuition 25000,Study,ai_written
+tuition 12000,Study,ai_written
+Tuition 5к,Study,ai_written
+course fee 18000,Study,ai_written
+  course  fee 3к,Study,ai_written
+course fee,Study,ai_written
+exam fee 15к,Study,ai_written
+exam fee 80к,Study,ai_written
+exam fee 60к,Study,ai_written
+stationery,Study,ai_written
+stationery 10к,Study,ai_written
+stationery 30k,Study,ai_written
+kitob,Study,ai_written
+kitob 15k,Study,ai_written
+kitob 18k,Study,ai_written
+daftar 7000,Study,ai_written
+daftar,Study,ai_written
+daftar 10000,Study,ai_written
+kurs to'lovi 45к,Study,ai_written
+kurs to'lovi 25k,Study,ai_written
+kurs to'lovi 45k,Study,ai_written
+repetitor 45000,Study,ai_written
+12k repetitor,Study,ai_written
+3к repetitor,Study,ai_written
+chop etish 12000,Study,ai_written
+chop etish 30000,Study,ai_written
+8 000 chop etish,Study,ai_written
+universitet kontrakt 12к.,Study,ai_written
+universitet kontrakt 25000,Study,ai_written
+universitet kontrakt 18000,Study,ai_written
+KONSPEKT 5000,Study,ai_written
+konspekt,Study,ai_written
+konspekt 15к,Study,ai_written
+печать 8k,Study,ai_written
+печать 45к,Study,ai_written
+печать 60 000,Study,ai_written
+учебная литература 80000,Study,ai_written
+учебная литература,Study,ai_written
+учебная литература 100000,Study,ai_written
+5k словарь,Study,ai_written
+словарь 12к,Study,ai_written
+словарь,Study,ai_written
+тренинг 15000,Study,ai_written
+тренинг 5000,Study,ai_written
+тренинг 3к,Study,ai_written
+мастер-класс по дизайну 3000,Study,ai_written
+мастер-класс по дизайну,Study,ai_written
+мастер-класс по дизайну 30k,Study,ai_written
+аптека 40k.,Health,ai_written
+аптека 12000,Health,ai_written
+аптека 8k,Health,ai_written
+лекарство от простуды 10000,Health,ai_written
+лекарство от простуды 40 000,Health,ai_written
+лекарство от простуды 7k,Health,ai_written
+таблетки 20 000,Health,ai_written
+таблетки 40k,Health,ai_written
+таблетки,Health,ai_written
+витамины 7000,Health,ai_written
+витамины 30000,Health,ai_written
+витамины 5000,Health,ai_written
+10000 врач,Health,ai_written
+врач 7000,Health,ai_written
+врач 60k,Health,ai_written
+приём у терапевта 150000,Health,ai_written
+приём у терапевта,Health,ai_written
+3000 приём у терапевта!!,Health,ai_written
+стоматолог,Health,ai_written
+стоматолог 150 000,Health,ai_written
+стоматолог 150000,Health,ai_written
+анализы 60к,Health,ai_written
+анализы 25k,Health,ai_written
+80k анализы.,Health,ai_written
+  узи  10k,Health,ai_written
+узи,Health,ai_written
+узи 25000,Health,ai_written
+массаж 100к,Health,ai_written
+массаж 3 000,Health,ai_written
+массаж 7000,Health,ai_written
+спортзал абонемент 5000,Health,ai_written
+спортзал абонемент 7000,Health,ai_written
+  150  000 спортзал абонемент,Health,ai_written
+фитнес 30000,Health,ai_written
+фитнес 40000,Health,ai_written
+Фитнес 15 000,Health,ai_written
+бассейн 30к,Health,ai_written
+бассейн 12 000,Health,ai_written
+бассейн 7000,Health,ai_written
+Йога 7k,Health,ai_written
+йога 15 000,Health,ai_written
+йога,Health,ai_written
+очки 7000!!,Health,ai_written
+очки 30000,Health,ai_written
+ОЧКИ 3000,Health,ai_written
+150к линзы,Health,ai_written
+линзы 30000,Health,ai_written
+ЛИНЗЫ 3 000,Health,ai_written
+прививка 5000,Health,ai_written
+прививка,Health,ai_written
+прививка 7000,Health,ai_written
+больница 18000,Health,ai_written
+больница,Health,ai_written
+больница,Health,ai_written
+60 000 СКОРАЯ,Health,ai_written
+скорая,Health,ai_written
+3000 скорая,Health,ai_written
+бинт и пластырь,Health,ai_written
+7к бинт и пластырь,Health,ai_written
+бинт и пластырь 10к,Health,ai_written
+сироп от кашля 18k,Health,ai_written
+сироп от кашля 3000,Health,ai_written
+СИРОП ОТ КАШЛЯ 10 000,Health,ai_written
+Капли для глаз 30000,Health,ai_written
+капли для глаз 25000,Health,ai_written
+капли для глаз 15000,Health,ai_written
+тренажёрный зал 7000,Health,ai_written
+тренажёрный зал,Health,ai_written
+100k тренажёрный зал,Health,ai_written
+протеин,Health,ai_written
+150 000 протеин!!,Health,ai_written
+5k протеин,Health,ai_written
+pharmacy 150к,Health,ai_written
+Pharmacy 30000,Health,ai_written
+pharmacy 7k,Health,ai_written
+medicine 45к,Health,ai_written
+medicine,Health,ai_written
+20k medicine,Health,ai_written
+doctor,Health,ai_written
+doctor 20k,Health,ai_written
+doctor 40000,Health,ai_written
+dentist,Health,ai_written
+dentist 60000,Health,ai_written
+dentist 100000,Health,ai_written
+gym membership 20000,Health,ai_written
+gym membership 12000,Health,ai_written
+gym membership 12000,Health,ai_written
+vitamins 18000,Health,ai_written
+vitamins 15k,Health,ai_written
+vitamins 18к,Health,ai_written
+checkup 3000,Health,ai_written
+checkup,Health,ai_written
+  checkup  45000,Health,ai_written
+  clinic  60 000,Health,ai_written
+clinic 5k,Health,ai_written
+clinic 20000,Health,ai_written
+dori 20к,Health,ai_written
+dori 10к,Health,ai_written
+Dori 80000,Health,ai_written
+18000 shifokor,Health,ai_written
+shifokor,Health,ai_written
+shifokor 25к,Health,ai_written
+45000 apteka,Health,ai_written
+apteka 150000,Health,ai_written
+apteka 60000,Health,ai_written
+tish shifokori 15 000,Health,ai_written
+80000 tish shifokori,Health,ai_written
+tish shifokori 12 000,Health,ai_written
+60k sport zal,Health,ai_written
+sport zal 30000,Health,ai_written
+sport zal 10000,Health,ai_written
+vrach,Health,ai_written
+vrach 60 000,Health,ai_written
+3k vrach,Health,ai_written
+Aptek 8k,Health,ai_written
+aptek 100000,Health,ai_written
+Aptek 100000,Health,ai_written
+анализ крови 18к,Health,ai_written
+анализ крови 12000,Health,ai_written
+анализ крови,Health,ai_written
+мрт 25000.,Health,ai_written
+100к мрт,Health,ai_written
+мрт 12000,Health,ai_written
+5000 психолог,Health,ai_written
+психолог 18k,Health,ai_written
+психолог,Health,ai_written
+5 000 кардиолог,Health,ai_written
+кардиолог 100k ??,Health,ai_written
+кардиолог,Health,ai_written
+тренер 60k,Health,ai_written
+15к тренер,Health,ai_written
+150к тренер,Health,ai_written
+SPA МАССАЖ 25K,Health,ai_written
+spa массаж 8k,Health,ai_written
+spa массаж 40к,Health,ai_written
+лекарсво 3k,Health,ai_written
+лекарсво 20k,Health,ai_written
+лекарсво 12000,Health,ai_written
+кино 80k,Entertainment,ai_written
+кино 5k,Entertainment,ai_written
+кино,Entertainment,ai_written
+билеты в кино 5000,Entertainment,ai_written
+билеты в кино 12 000,Entertainment,ai_written
+билеты в кино 10 000,Entertainment,ai_written
+netflix 10000,Entertainment,ai_written
+netflix 100000,Entertainment,ai_written
+NETFLIX 7К,Entertainment,ai_written
+подписка spotify 15 000,Entertainment,ai_written
+подписка spotify 5000,Entertainment,ai_written
+подписка spotify,Entertainment,ai_written
+youtube premium 8000,Entertainment,ai_written
+youtube premium 7000,Entertainment,ai_written
+15k youtube premium,Entertainment,ai_written
+40000 игра в стиме,Entertainment,ai_written
+игра в стиме 3000,Entertainment,ai_written
+игра в стиме,Entertainment,ai_written
+80000 steam,Entertainment,ai_written
+steam 15000,Entertainment,ai_written
+30k steam,Entertainment,ai_written
+playstation 30000,Entertainment,ai_written
+playstation,Entertainment,ai_written
+playstation 150000,Entertainment,ai_written
+Боулинг 20000,Entertainment,ai_written
+боулинг 12k,Entertainment,ai_written
+боулинг 5000,Entertainment,ai_written
+150k караоке,Entertainment,ai_written
+караоке,Entertainment,ai_written
+караоке 25k,Entertainment,ai_written
+концерт 18k,Entertainment,ai_written
+100000 концерт,Entertainment,ai_written
+концерт 30000.,Entertainment,ai_written
+театр 45 000,Entertainment,ai_written
+театр 20000,Entertainment,ai_written
+театр,Entertainment,ai_written
+музей 40000!!,Entertainment,ai_written
+100000 музей,Entertainment,ai_written
+150к музей,Entertainment,ai_written
+квест,Entertainment,ai_written
+квест,Entertainment,ai_written
+7 000 КВЕСТ,Entertainment,ai_written
+150к аквапарк,Entertainment,ai_written
+аквапарк 15000,Entertainment,ai_written
+аквапарк 60000,Entertainment,ai_written
+Парк аттракционов 150k,Entertainment,ai_written
+парк аттракционов 30к,Entertainment,ai_written
+парк аттракционов,Entertainment,ai_written
+клуб,Entertainment,ai_written
+клуб 10к,Entertainment,ai_written
+80 000 клуб,Entertainment,ai_written
+вечеринка 10000,Entertainment,ai_written
+Вечеринка 5k,Entertainment,ai_written
+вечеринка 30k,Entertainment,ai_written
+100к поездка на выходные,Entertainment,ai_written
+12000 поездка на выходные,Entertainment,ai_written
+поездка на выходные 12 000,Entertainment,ai_written
+80k билет в горы,Entertainment,ai_written
+10 000 билет в горы,Entertainment,ai_written
+билет в горы,Entertainment,ai_written
+отель на море 80к,Entertainment,ai_written
+Отель на море 8k,Entertainment,ai_written
+Отель на море 3 000,Entertainment,ai_written
+экскурсия 100k,Entertainment,ai_written
+экскурсия,Entertainment,ai_written
+ЭКСКУРСИЯ 30К,Entertainment,ai_written
+настолки 8000,Entertainment,ai_written
+настолки 5000,Entertainment,ai_written
+настолки,Entertainment,ai_written
+Бильярд 5к,Entertainment,ai_written
+25k бильярд,Entertainment,ai_written
+бильярд 100000,Entertainment,ai_written
+стрим донат 3000,Entertainment,ai_written
+стрим донат 40000,Entertainment,ai_written
+стрим донат,Entertainment,ai_written
+movie ticket 3к,Entertainment,ai_written
+10 000 movie ticket,Entertainment,ai_written
+movie ticket 25к,Entertainment,ai_written
+cinema 15000,Entertainment,ai_written
+Cinema 20000,Entertainment,ai_written
+cinema 80k,Entertainment,ai_written
+game,Entertainment,ai_written
+7000 game,Entertainment,ai_written
+game 45к,Entertainment,ai_written
+concert,Entertainment,ai_written
+concert 40k,Entertainment,ai_written
+150K CONCERT,Entertainment,ai_written
+trip 8000,Entertainment,ai_written
+Trip 18 000,Entertainment,ai_written
+trip 18000,Entertainment,ai_written
+  theatre  8000,Entertainment,ai_written
+theatre 150k,Entertainment,ai_written
+theatre,Entertainment,ai_written
+amusement park 100000,Entertainment,ai_written
+amusement park 15000,Entertainment,ai_written
+amusement park,Entertainment,ai_written
+netflix subscription 25k.,Entertainment,ai_written
+netflix subscription 150к,Entertainment,ai_written
+80 000 NETFLIX SUBSCRIPTION,Entertainment,ai_written
+karaoke 25000,Entertainment,ai_written
+karaoke,Entertainment,ai_written
+karaoke 45k,Entertainment,ai_written
+party 30000,Entertainment,ai_written
+party 5000,Entertainment,ai_written
+party 100000,Entertainment,ai_written
+kino 10000,Entertainment,ai_written
+kino 60000,Entertainment,ai_written
+kino 45к,Entertainment,ai_written
+o'yin 45k,Entertainment,ai_written
+o'yin,Entertainment,ai_written
+o'yin 10k!!,Entertainment,ai_written
+konsert 15k,Entertainment,ai_written
+konsert,Entertainment,ai_written
+7k konsert!!,Entertainment,ai_written
+teatr 18к,Entertainment,ai_written
+teatr 15k,Entertainment,ai_written
+Teatr 30к,Entertainment,ai_written
+sayohat 20 000,Entertainment,ai_written
+sayohat 18000,Entertainment,ai_written
+sayohat,Entertainment,ai_written
+dam olish 8 000,Entertainment,ai_written
+dam olish 3 000,Entertainment,ai_written
+dam olish 10k ??,Entertainment,ai_written
+kinoga 18 000,Entertainment,ai_written
+kinoga 10000,Entertainment,ai_written
+kinoga 18 000,Entertainment,ai_written
+Кино с друзьями 8000,Entertainment,ai_written
+100000 кино с друзьями,Entertainment,ai_written
+8000 кино с друзьями,Entertainment,ai_written
+80000 поход,Entertainment,ai_written
+поход 60000,Entertainment,ai_written
+поход 100000,Entertainment,ai_written
+кальян,Entertainment,ai_written
+кальян 12000,Entertainment,ai_written
+кальян 3k!,Entertainment,ai_written
+30000 игровой клуб,Entertainment,ai_written
+игровой клуб 7 000.,Entertainment,ai_written
+  игровой  клуб 20000,Entertainment,ai_written
+пикник 100000,Entertainment,ai_written
+3 000 ПИКНИК,Entertainment,ai_written
+пикник 10000,Entertainment,ai_written
+Поездка в самарканд 150000,Entertainment,ai_written
+поездка в Самарканд,Entertainment,ai_written
+поездка в Самарканд 3к,Entertainment,ai_written
+фестиваль,Entertainment,ai_written
+фестиваль 10к,Entertainment,ai_written
+фестиваль,Entertainment,ai_written
+подарок на день рождения 10 000,Other,ai_written
+подарок на день рождения 8000,Other,ai_written
+подарок на день рождения 45000,Other,ai_written
+подарок маме 150000,Other,ai_written
+100000 подарок маме,Other,ai_written
+подарок маме,Other,ai_written
+одежда,Other,ai_written
+одежда 100к,Other,ai_written
+одежда 18k,Other,ai_written
+футболка 30к,Other,ai_written
+8000 футболка,Other,ai_written
+  футболка  100000,Other,ai_written
+КРОССОВКИ 30000,Other,ai_written
+кроссовки 60000,Other,ai_written
+кроссовки 5000,Other,ai_written
+куртка 100 000,Other,ai_written
+20k куртка,Other,ai_written
+куртка 20к,Other,ai_written
+телефон 80000,Other,ai_written
+  телефон  60k,Other,ai_written
+телефон 100к,Other,ai_written
+  чехол  для телефона 12к,Other,ai_written
+чехол для телефона 150000,Other,ai_written
+чехол для телефона,Other,ai_written
+3000 наушники,Other,ai_written
+наушники 60000,Other,ai_written
+8k наушники,Other,ai_written
+интернет 15 000,Other,ai_written
+интернет 60000,Other,ai_written
+интернет 5000,Other,ai_written
+Мобильная связь 30000,Other,ai_written
+мобильная связь 18000,Other,ai_written
+мобильная связь 10 000,Other,ai_written
+пополнение баланса 15k,Other,ai_written
+ПОПОЛНЕНИЕ БАЛАНСА 25000,Other,ai_written
+пополнение баланса 150k,Other,ai_written
+аренда комнаты 7000,Other,ai_written
+аренда комнаты 12 000,Other,ai_written
+аренда комнаты 3000,Other,ai_written
+коммунальные услуги 15 000,Other,ai_written
+коммунальные услуги 20k,Other,ai_written
+25000 коммунальные услуги,Other,ai_written
+80000 свет и газ,Other,ai_written
+свет и газ,Other,ai_written
+Свет и газ 20000,Other,ai_written
+ремонт 3000,Other,ai_written
+РЕМОНТ 30 000,Other,ai_written
+30000 ремонт,Other,ai_written
+мебель 3000,Other,ai_written
+мебель 7k,Other,ai_written
+мебель 7000,Other,ai_written
+стрижка 60k,Other,ai_written
+СТРИЖКА 7000,Other,ai_written
+стрижка 12 000,Other,ai_written
+парикмахер 80000,Other,ai_written
+парикмахер,Other,ai_written
+парикмахер 5000,Other,ai_written
+150000 маникюр,Other,ai_written
+маникюр 25к,Other,ai_written
+маникюр 150k,Other,ai_written
+цветы 45 000,Other,ai_written
+цветы 10000,Other,ai_written
+8000 цветы,Other,ai_written
+налог 150 000,Other,ai_written
+налог 30000,Other,ai_written
+налог,Other,ai_written
+штраф,Other,ai_written
+8000 штраф,Other,ai_written
+штраф,Other,ai_written
+банковская комиссия 30000,Other,ai_written
+банковская комиссия,Other,ai_written
+банковская комиссия 7000,Other,ai_written
+перевод другу 3000,Other,ai_written
+перевод другу 10k,Other,ai_written
+перевод другу 25к,Other,ai_written
+помощь родителям,Other,ai_written
+5 000 помощь родителям,Other,ai_written
+15k помощь родителям,Other,ai_written
+5k благотворительность,Other,ai_written
+благотворительность 80 000,Other,ai_written
+благотворительность 8000.,Other,ai_written
+хозтовары 18к,Other,ai_written
+  хозтовары  3000,Other,ai_written
+хозтовары 15к!,Other,ai_written
+СТИРАЛЬНЫЙ ПОРОШОК 20000,Other,ai_written
+стиральный порошок 20 000,Other,ai_written
+стиральный порошок 3000,Other,ai_written
+8 000 игрушка,Other,ai_written
+игрушка 30000,Other,ai_written
+игрушка 60000,Other,ai_written
+gift 8000,Other,ai_written
+gift 60000,Other,ai_written
+gift 45000,Other,ai_written
+clothes 8 000,Other,ai_written
+clothes 7000,Other,ai_written
+clothes 3000,Other,ai_written
+40k phone case,Other,ai_written
+phone case,Other,ai_written
+phone case 18000,Other,ai_written
+Rent 40к,Other,ai_written
+rent,Other,ai_written
+rent 20000,Other,ai_written
+haircut 20k!!,Other,ai_written
+haircut 5000,Other,ai_written
+15000 haircut,Other,ai_written
+utilities 30000,Other,ai_written
+utilities 45000,Other,ai_written
+Utilities 10000,Other,ai_written
+internet bill,Other,ai_written
+internet bill 12к,Other,ai_written
+Internet bill 80000,Other,ai_written
+shoes 20000 ??,Other,ai_written
+shoes 8 000,Other,ai_written
+12к shoes,Other,ai_written
+flowers 40000,Other,ai_written
+flowers 5 000,Other,ai_written
+flowers 100000,Other,ai_written
+Bank fee 30 000,Other,ai_written
+bank fee 18000,Other,ai_written
+bank fee 20000,Other,ai_written
+sovg'a 7k,Other,ai_written
+sovg'a,Other,ai_written
+sovg'a 40000,Other,ai_written
+kiyim 80000,Other,ai_written
+kiyim 8000,Other,ai_written
+kiyim 5k,Other,ai_written
+ijara 12000,Other,ai_written
+ijara 30000,Other,ai_written
+ijara 80 000,Other,ai_written
+telefon 12000,Other,ai_written
+Telefon 20000,Other,ai_written
+telefon 60к.,Other,ai_written
+45к soch olish,Other,ai_written
+soch olish 80000,Other,ai_written
+soch olish 3000.,Other,ai_written
+8k gul,Other,ai_written
+12 000 gul,Other,ai_written
+gul 30000,Other,ai_written
+kommunalka 18000,Other,ai_written
+kommunalka 20 000,Other,ai_written
+25к kommunalka,Other,ai_written
+интернет дома,Other,ai_written
+  8  000 интернет дома,Other,ai_written
+интернет дома 3000,Other,ai_written
+40000 одежа,Other,ai_written
+Одежа 8000,Other,ai_written
+5000 одежа,Other,ai_written
+подарк 25000,Other,ai_written
+подарк 15000!,Other,ai_written
+  подарк  8000,Other,ai_written
+занял другу 25000,Other,ai_written
+ЗАНЯЛ ДРУГУ 12K,Other,ai_written
+занял другу 30000,Other,ai_written
+Долг 18k,Other,ai_written
+долг 100k,Other,ai_written
+долг 60 000,Other,ai_written
+разное 8000,Other,ai_written
+разное 20 000,Other,ai_written
+разное,Other,ai_written
+прочее 7000,Other,ai_written
+30k прочее,Other,ai_written
+прочее 150к,Other,ai_written
+непонятно 25к,Other,ai_written
+непонятно 8 000,Other,ai_written
+непонятно,Other,ai_written
+кафе утром,Food,synthetic
+плов 10k,Food,synthetic
+  coffee  с друзьями 5 000,Food,synthetic
+ovqat вчера 40000 ??,Food,synthetic
+  моллоко  боулинг 18 000,Food,synthetic
+ovqat для дома,Food,synthetic
+продуты 7000,Food,synthetic
+мясо 8 000,Food,synthetic
+150000 молоко online,Food,synthetic
+fod вечером 18к,Food,synthetic
+кофе утром 80000,Food,synthetic
+45000 ovqat вечером,Food,synthetic
+продукты yana 45к,Food,synthetic
+бургр с друзьями book,Food,synthetic
+обед для дома 60000,Food,synthetic
+12000 lunch с друзьями,Food,synthetic
+млоко bugun концерт 3000,Food,synthetic
+25 000 сок для дома,Food,synthetic
+30K ЧАЙ СРОЧНО,Food,synthetic
+food в центре 7000,Food,synthetic
+кфе утром телефон 20000,Food,synthetic
+OVQAT AGAIN 45K,Food,synthetic
+coffee today,Food,synthetic
+ужн 7000,Food,synthetic
+продукты online 3к,Food,synthetic
+ужин bugun,Food,synthetic
+бргер 30 000,Food,synthetic
+150000 хлеб вечером pharmacy,Food,synthetic
+lunch утром 8000 ??,Food,synthetic
+мясо 150k,Food,synthetic
+обед 8000,Food,synthetic
+coffee сегодня 5000,Food,synthetic
+7к овощи online,Food,synthetic
+плов вчера экзамен 5000,Food,synthetic
+food для дома 40к,Food,synthetic
+плов утром 30k,Food,synthetic
+lunch 20000,Food,synthetic
+сок с друзьями 3 000,Food,synthetic
+кфе yana кофе 100 000,Food,synthetic
+Хллеб срочно 100 000,Food,synthetic
+овощи today 18000,Food,synthetic
+25к мясо в центре,Food,synthetic
+овощи,Food,synthetic
+оввощи для дома 8000,Food,synthetic
+продукты again 45000,Food,synthetic
+молоко сегодня,Food,synthetic
+кфое online 30000,Food,synthetic
+ovqat в центре 8 000,Food,synthetic
+хлеб для дома,Food,synthetic
+18k овощи вчера,Food,synthetic
+20k обед,Food,synthetic
+плов online 15 000,Food,synthetic
+20000 coffee,Food,synthetic
+ovat bugun 100к,Food,synthetic
+кафе yana автобус 25000,Food,synthetic
+мсо вчера 150000,Food,synthetic
+чай 80000,Food,synthetic
+bus again 20000,Transport,synthetic
+12 000 ткси вечером аренда,Transport,synthetic
+15000 y'ol срочно,Transport,synthetic
+такси вчера 40000.,Transport,synthetic
+yo'l срочно 100 000,Transport,synthetic
+bus ovqat,Transport,synthetic
+Проезд вчера 20000,Transport,synthetic
+бензиин сегодня 10000,Transport,synthetic
+bus срочно 15к,Transport,synthetic
+bus today bus 40000,Transport,synthetic
+Проезд сегодня подписка 18000,Transport,synthetic
+Проезд 25k,Transport,synthetic
+поезд сегодня 60000,Transport,synthetic
+10 000 биллет bugun,Transport,synthetic
+12к поезд bugun,Transport,synthetic
+yol вчера 15k,Transport,synthetic
+yo''l с друзьями 100000,Transport,synthetic
+поезд в центре 150000,Transport,synthetic
+FUEL СРОЧНО 8 000,Transport,synthetic
+uber online 45 000,Transport,synthetic
+5к uer сегодня,Transport,synthetic
+uber 100k,Transport,synthetic
+поезд yana 20k,Transport,synthetic
+бензин в центре 40к,Transport,synthetic
+  поезд  для дома 8000,Transport,synthetic
+18k поезд,Transport,synthetic
+fuel утром 8 000,Transport,synthetic
+метро online,Transport,synthetic
+прооезд для дома 12000,Transport,synthetic
+15k uebr вечером,Transport,synthetic
+такси в центре 100000,Transport,synthetic
+безнин yana 7000,Transport,synthetic
+метро today,Transport,synthetic
+бензин аренда 15 000,Transport,synthetic
+парковка,Transport,synthetic
+такси again одежда 8000!!,Transport,synthetic
+5000 билет с друзьями витамины,Transport,synthetic
+150k проезд для дома одежда,Transport,synthetic
+30к бензин,Transport,synthetic
+автообус today 10000,Transport,synthetic
+8000 uber утром,Transport,synthetic
+проезд bugun проезд 3 000,Transport,synthetic
+автобус вечером 20k,Transport,synthetic
+5 000 метро срочно,Transport,synthetic
+taaxi 3k,Transport,synthetic
+bus в центре 100000,Transport,synthetic
+парковка 18к,Transport,synthetic
+taxi bugun 3000,Transport,synthetic
+150000 такси срочно,Transport,synthetic
+uber срочно 45000,Transport,synthetic
+60k проезд с друзьями врач!,Transport,synthetic
+uber срочно 80k,Transport,synthetic
+150000 паркоовка online,Transport,synthetic
+15 000 билет сегодня,Transport,synthetic
+проезд срочно автобус 3 000,Transport,synthetic
+uber вчера экзамен 12к,Transport,synthetic
+txai 45k,Transport,synthetic
+course 12000,Study,synthetic
+тетрадь срочно 80000,Study,synthetic
+куурс в центре,Study,synthetic
+book вчера 5000,Study,synthetic
+репетитоор с друзьями 15000!,Study,synthetic
+книга 5 000,Study,synthetic
+book today game 60 000,Study,synthetic
+8k курс утром,Study,synthetic
+репетитор yana 15k,Study,synthetic
+лекция срочно лекарство 7k,Study,synthetic
+book 100000,Study,synthetic
+учеебник для дома 18000,Study,synthetic
+7 000 book bugun,Study,synthetic
+150 000 лекция сегодня,Study,synthetic
+печать вечером 3000,Study,synthetic
+экзамен срочно 150 000,Study,synthetic
+учебник вечером 7к,Study,synthetic
+coure again 45k.,Study,synthetic
+Exam online 45000,Study,synthetic
+exm сегодня 20k,Study,synthetic
+curse для дома 18 000,Study,synthetic
+репетитор again 12k,Study,synthetic
+Book 40 000,Study,synthetic
+12к экзамен сегодня,Study,synthetic
+40 000 ТЕТРАДЬ AGAIN,Study,synthetic
+kitob again 80k,Study,synthetic
+куррс срочно 20000,Study,synthetic
+45 000 exxam today book,Study,synthetic
+лекция bugun аренда,Study,synthetic
+course утром 45 000,Study,synthetic
+exam today 25000,Study,synthetic
+ТЕЕТРАДЬ ВЕЧЕРОМ 5K,Study,synthetic
+учебник вечером 30к,Study,synthetic
+kitob с друзьями 3000,Study,synthetic
+экамен 80000,Study,synthetic
+150k экзамен,Study,synthetic
+course online 45000,Study,synthetic
+courrse today 3 000,Study,synthetic
+книга 100000,Study,synthetic
+курс для дома аренда,Study,synthetic
+book 3000,Study,synthetic
+лекция в центре билет 20000,Study,synthetic
+Учебник в центре 60к,Study,synthetic
+7000 репетитор yana yo'l,Study,synthetic
+лекия для дома 12k,Study,synthetic
+печать today билет 40к,Study,synthetic
+book для дома,Study,synthetic
+book again,Study,synthetic
+25000 репетитор yana обед,Study,synthetic
+150000 exam вечером!!,Study,synthetic
+book today подписка 60000,Study,synthetic
+печать online плов 100000,Study,synthetic
+45 000 печать online,Study,synthetic
+60k exam bugun,Study,synthetic
+лекция again 150k,Study,synthetic
+kitob срочно 5000,Study,synthetic
+учебник 5k,Study,synthetic
+леарство online 80000,Health,synthetic
+массаж утром 20000,Health,synthetic
+doctor bugun,Health,synthetic
+стоматоллог yana 8000,Health,synthetic
+Pharmacy 100k,Health,synthetic
+табетки bugun 45k,Health,synthetic
+45k лекарство today,Health,synthetic
+витамины online,Health,synthetic
+doctor 25000,Health,synthetic
+20 000 витамины для дома,Health,synthetic
+массаж 3 000,Health,synthetic
+витамины yana,Health,synthetic
+стоматолог 7000,Health,synthetic
+аптека вчера 45000!!,Health,synthetic
+80000 dori again,Health,synthetic
+массаж утром 10000,Health,synthetic
+стоматолог yana 25k,Health,synthetic
+врач одежда,Health,synthetic
+витамины,Health,synthetic
+pharmcay 40000,Health,synthetic
+аптека срочно 60000,Health,synthetic
+shifokor сегодня 150000,Health,synthetic
+7к pharmacy again,Health,synthetic
+аптека в центре 3000,Health,synthetic
+  витамины  again 45000,Health,synthetic
+таблети вечером 150 000,Health,synthetic
+30 000 doctor online,Health,synthetic
+стоматолог 20000,Health,synthetic
+таблетки вечером 12000,Health,synthetic
+pharmacy again 25000,Health,synthetic
+лекарство вчера 12000,Health,synthetic
+витамины вечером 80k!!,Health,synthetic
+10к витамины вечером,Health,synthetic
+врач вчера 8k,Health,synthetic
+10000 витмаины yana,Health,synthetic
+15000 аптека today,Health,synthetic
+10 000 стоматолог утром,Health,synthetic
+врч вечером 7000!,Health,synthetic
+shifokor 18k,Health,synthetic
+витамины 8000,Health,synthetic
+  массаж  в центре netflix 40000,Health,synthetic
+pharacy с друзьями,Health,synthetic
+Аптека для дома 18000,Health,synthetic
+стомаатолог для дома 150к,Health,synthetic
+стоматолог today 12000,Health,synthetic
+аптека yana 15к,Health,synthetic
+dcotor again 40000,Health,synthetic
+pharmacy вечером,Health,synthetic
+80000 лекарство yana тетрадь,Health,synthetic
+витамины сегодня,Health,synthetic
+doctor с друзьями 30к,Health,synthetic
+pharmacy в центре 45к,Health,synthetic
+80к shifokor вчера,Health,synthetic
+pharmacy срочно поезд 40k,Health,synthetic
+  pahrmacy  bugun 8000,Health,synthetic
+  dooctor  bugun 15000,Health,synthetic
+таблетки в центре 40000,Health,synthetic
+cinema сегодня стоматолог 18000,Entertainment,synthetic
+cinema вечером учебник 12к,Entertainment,synthetic
+игра 15000,Entertainment,synthetic
+game today такси,Entertainment,synthetic
+kino again таблетки 15k,Entertainment,synthetic
+кино срочно 150000,Entertainment,synthetic
+квест yana 5000,Entertainment,synthetic
+cinmea again 40000,Entertainment,synthetic
+подписка 10000,Entertainment,synthetic
+татр 80000,Entertainment,synthetic
+18000 cinema today одежда,Entertainment,synthetic
+концерт сегодня 7 000,Entertainment,synthetic
+КИНО 80К,Entertainment,synthetic
+подписка утром 7 000,Entertainment,synthetic
+концерт bugun,Entertainment,synthetic
+боулинг сегодня лекарство 20к,Entertainment,synthetic
+боулниг 8000 ??,Entertainment,synthetic
+60000 netflix again netflix,Entertainment,synthetic
+cinema 45000,Entertainment,synthetic
+netflix 7000,Entertainment,synthetic
+подписка yana 40k,Entertainment,synthetic
+80000 kino bugun поезд,Entertainment,synthetic
+kinno в центре штраф,Entertainment,synthetic
+cinema 20 000,Entertainment,synthetic
+kno игра 80000,Entertainment,synthetic
+боулинг в центре 25000,Entertainment,synthetic
+боулинг вечером 45k,Entertainment,synthetic
+квсет online,Entertainment,synthetic
+боуулинг again,Entertainment,synthetic
+игра сегодня 7 000,Entertainment,synthetic
+cinema 7000,Entertainment,synthetic
+cinema again 18k,Entertainment,synthetic
+NETTFLIX 45K,Entertainment,synthetic
+театр again 7к,Entertainment,synthetic
+театр с друзьями,Entertainment,synthetic
+3000 квест,Entertainment,synthetic
+25000 боулинг,Entertainment,synthetic
+квест again подарок 10000,Entertainment,synthetic
+kino в центре 100000,Entertainment,synthetic
+cinema online 150к,Entertainment,synthetic
+концерт bugun 150000,Entertainment,synthetic
+ciinema online 20000,Entertainment,synthetic
+cinema сегодня концерт 7000 ??,Entertainment,synthetic
+cinema утром подписка 100000,Entertainment,synthetic
+боулиинг в центре 40000,Entertainment,synthetic
+ciinema online 18к,Entertainment,synthetic
+  netflix  bugun 10к,Entertainment,synthetic
+квест вечером 60k,Entertainment,synthetic
+kino 20000,Entertainment,synthetic
+netflix сегодня 7000,Entertainment,synthetic
+30k cinema утром врач,Entertainment,synthetic
+концерт 15000,Entertainment,synthetic
+концерт again театр 12k,Entertainment,synthetic
+подписка today,Entertainment,synthetic
+театтр в центре 40000,Entertainment,synthetic
+кино today 80k,Entertainment,synthetic
+игра утром 3к,Entertainment,synthetic
+haircut утром 12000,Other,synthetic
+  15000  штрааф,Other,synthetic
+45 000 аренда again,Other,synthetic
+подарок в центре 5к,Other,synthetic
+45 000 REENT С ДРУЗЬЯМИ,Other,synthetic
+штраф вечером 10000,Other,synthetic
+rent вечером квест 30000,Other,synthetic
+одежда срочно 60000.,Other,synthetic
+Rent сегодня 150k,Other,synthetic
+hairrcut срочно,Other,synthetic
+телефон срочно,Other,synthetic
+цветы 7000,Other,synthetic
+аренда bugun 60000,Other,synthetic
+  gift  сегодня 12 000,Other,synthetic
+стрижка в центре метро 18000,Other,synthetic
+подарок в центре 100к,Other,synthetic
+clothes вечером 150 000,Other,synthetic
+30к clothes с друзьями,Other,synthetic
+rent again врач 45к,Other,synthetic
+аренда вчера uber 25000,Other,synthetic
+25000 одежда вечером,Other,synthetic
+АРЕНДА ВЧЕРА 80 000,Other,synthetic
+аренда срочно,Other,synthetic
+haircut сегодня 40000,Other,synthetic
+интерет вчера,Other,synthetic
+стррижка с друзьями бензин 3k,Other,synthetic
+80000 git для дома,Other,synthetic
+gift в центре 15к,Other,synthetic
+аренда again,Other,synthetic
+150000 gfit утром,Other,synthetic
+подаорк online 3 000,Other,synthetic
+аенда врач 10к,Other,synthetic
+rent вечером 100000,Other,synthetic
+10к стржика,Other,synthetic
+ret сегодня 30к,Other,synthetic
+  rent  сегодня 5к,Other,synthetic
+одежда,Other,synthetic
+10 000 ret вчера,Other,synthetic
+цветы yana kitob 80 000,Other,synthetic
+оддежда сегодня 20000.,Other,synthetic
+одежда вчера,Other,synthetic
+цветы утром театр 10000,Other,synthetic
+стрижка вечером лекарство 150000,Other,synthetic
+аренда утром 18к,Other,synthetic
+clothes сегодня,Other,synthetic
+clothes 15k,Other,synthetic
+15k интернет для дома,Other,synthetic
+30k clothes today,Other,synthetic
+АРЕНДА BUGUN ОДЕЖДА 40К,Other,synthetic
+аренда в центре печать 7000,Other,synthetic
+одежда в центре 25 000,Other,synthetic
+телефон срочно 25000,Other,synthetic
+одежда 25к,Other,synthetic
+аренда 18 000,Other,synthetic
+5000 rent yana shifokor,Other,synthetic
+подарок again 40 000,Other,synthetic
+интернет 25k,Other,synthetic
