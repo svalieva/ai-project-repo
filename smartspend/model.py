@@ -1,13 +1,9 @@
 """load_model() и predict(): интерфейс между моделью и приложением.
 
-Контракт модели (согласовать с участницей 3): объект с методом
-    predict_proba(words) -> список из 6 вероятностей в порядке CATEGORIES
-где words = clean(text). Необязательно: атрибут `vocab` (множество известных слов),
-по нему приложение предупреждает про незнакомые слова.
-"""
+Модель (models/model.pkl) = smartspend.models.Pipeline: метод predict_proba(text) возвращает
+6 вероятностей в порядке CATEGORIES. Обучения здесь нет, только загрузка файла."""
 import pickle
 
-from .text import clean
 from . import CATEGORIES
 
 
@@ -17,8 +13,8 @@ def load_model(path="models/model.pkl"):
 
 
 def predict(model, text):
-    probs = list(model.predict_proba(clean(text)))
-    total = float(sum(probs)) or 1.0
+    probs = [float(p) for p in model.predict_proba(text)]
+    total = sum(probs) or 1.0
     ranked = sorted(zip(CATEGORIES, (p / total for p in probs)), key=lambda x: -x[1])
     top3 = [[c, round(p, 2)] for c, p in ranked[:3]]
     return {"category": ranked[0][0], "confidence": round(ranked[0][1], 2), "top3": top3}

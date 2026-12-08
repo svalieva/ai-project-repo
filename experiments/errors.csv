@@ -1,0 +1,65 @@
+text,true,predicted,confidence
+лепёшка 40000,Food,Other,0.49
+45k лепёшка,Food,Other,0.49
+ролы 15000,Food,Other,0.39
+ролы,Food,Other,0.39
+ролы 20000,Food,Other,0.39
+20000 sendvich,Food,Health,0.53
+sendvich 80k,Food,Health,0.53
+80k sendvich,Food,Health,0.53
+бургер и картошка,Food,Other,0.3
+бургер и картошка 7000,Food,Other,0.3
+бургер и картошка 80000,Food,Other,0.3
+choy 80000,Food,Study,0.53
+choy 150k,Food,Study,0.53
+choy 60000,Food,Study,0.53
+kafe 25000,Food,Other,0.37
+kafe 20k,Food,Other,0.37
+kafe 80k,Food,Other,0.37
+samolyot 80000,Transport,Entertainment,0.67
+samolyot,Transport,Entertainment,0.67
+samolyot 15k,Transport,Entertainment,0.67
+yo l с друзьями 100000,Transport,Entertainment,0.28
+яндекс go 30000,Transport,Food,0.87
+яндекс go,Transport,Food,0.87
+7000 яндекс go,Transport,Food,0.87
+12000 ткси вечером аренда,Transport,Other,0.91
+тренинг 15000,Study,Health,0.56
+тренинг 5000,Study,Health,0.56
+тренинг 3k,Study,Health,0.56
+universitet kontrakt 12k,Study,Other,0.53
+universitet kontrakt 25000,Study,Other,0.53
+universitet kontrakt 18000,Study,Other,0.53
+7000 принтер бумага,Study,Other,0.64
+принтер бумага,Study,Other,0.64
+15000 принтер бумага,Study,Other,0.64
+сироп от кашля 18k,Health,Study,0.36
+сироп от кашля 3000,Health,Study,0.36
+сироп от кашля 10000,Health,Study,0.36
+60k sport zal,Health,Entertainment,0.4
+sport zal 30000,Health,Entertainment,0.4
+sport zal 10000,Health,Entertainment,0.4
+приём у терапевта 150000,Health,Other,0.34
+приём у терапевта,Health,Other,0.34
+3000 приём у терапевта,Health,Other,0.34
+o'yin 45k,Entertainment,Transport,0.28
+o'yin,Entertainment,Transport,0.28
+o'yin 10k,Entertainment,Transport,0.28
+квсет online,Entertainment,Study,0.37
+party 30000,Entertainment,Transport,0.3
+party 5000,Entertainment,Transport,0.3
+party 100000,Entertainment,Transport,0.3
+парк аттракционов 150k,Entertainment,Other,0.46
+парк аттракционов 30k,Entertainment,Other,0.46
+парк аттракционов,Entertainment,Other,0.46
+playstation 30000,Entertainment,Study,0.52
+playstation,Entertainment,Study,0.52
+playstation 150000,Entertainment,Study,0.52
+kino again таблетки 15k,Entertainment,Health,0.7
+45k soch olish,Other,Entertainment,0.52
+soch olish 80000,Other,Entertainment,0.52
+soch olish 3000,Other,Entertainment,0.52
+rent again врач 45k,Other,Health,0.73
+долг 18k,Other,Food,0.36
+долг 100k,Other,Food,0.36
+долг 60000,Other,Food,0.36
