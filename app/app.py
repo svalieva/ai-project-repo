@@ -10,7 +10,7 @@ from flask import Flask, render_template, request, session  # noqa: E402
 
 from smartspend.amount import parse_amount  # noqa: E402
 from smartspend.model import load_model, predict  # noqa: E402
-from smartspend.stub import StubModel  # noqa: E402
+from smartspend.models import RulesModel  # noqa: E402
 from smartspend.text import clean  # noqa: E402
 
 MAX_LEN = 200
@@ -22,7 +22,7 @@ MODEL_PATH = ROOT / "models" / "model.pkl"
 def get_model(path=MODEL_PATH):
     if Path(path).exists():
         return load_model(path), False
-    return StubModel(), True
+    return RulesModel(), True
 
 
 def analyze(model, text, threshold=THRESHOLD):

@@ -3,7 +3,7 @@ import pytest
 
 from app.app import create_app
 from smartspend.amount import parse_amount
-from smartspend.stub import StubModel
+from smartspend.models import RulesModel
 
 CASES = [
     "такси 15000", "обед в кафе 25 000", "аптека 8000", "кино 12000", "книга по python 45000",
@@ -15,7 +15,7 @@ CASES = [
 
 @pytest.fixture
 def client():
-    return create_app(StubModel(), True).test_client()
+    return create_app(RulesModel(), True).test_client()
 
 
 @pytest.mark.parametrize("text", CASES)
