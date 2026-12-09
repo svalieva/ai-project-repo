@@ -2,14 +2,13 @@
 from pathlib import Path
 
 from .amount import parse_amount
-from .model import load_model, predict
+from .model import THRESHOLD, load_model, predict
 from .models import RulesModel
 from .text import clean
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL_PATH = ROOT / "models" / "model.pkl"
 MAX_LEN = 200
-THRESHOLD = 0.5  # ниже этого уверенность считается низкой
 
 
 def get_model(path=MODEL_PATH):
@@ -31,7 +30,7 @@ def analyze(model, text, threshold=THRESHOLD):
         return {"error": "В тексте нет слов, только числа или символы. Опишите, на что потрачено."}
     res = predict(model, text)
     res["amount"] = parse_amount(text)
-    res["uncertain"] = res["confidence"] < threshold
+    res["uncertain"] = res["low_confidence"] if threshold == THRESHOLD else res["confidence"] < threshold
     vocab = getattr(model, "vocab", None)
     if vocab is not None and not any(w in vocab for w in words):
         res["warning"] = "Модель не знает этих слов, ответ может быть неточным."

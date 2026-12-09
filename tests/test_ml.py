@@ -38,3 +38,11 @@ def test_saved_model_contract():
     r = predict(m, "такси 15000")
     assert r["category"] in CATEGORIES and len(r["top3"]) == 3
     assert 0 <= r["confidence"] <= 1 and r["top3"][0][0] == r["category"]
+
+
+def test_predict_has_low_confidence_flag():
+    m = load_model(ROOT / "models" / "model.pkl")
+    r = predict(m, "asdfghjkl")
+    assert set(r) == {"category", "confidence", "top3", "low_confidence"}
+    assert r["low_confidence"] == (r["confidence"] < 0.5)
+    assert predict(m, "asdfghjkl", threshold=0.0)["low_confidence"] is False
