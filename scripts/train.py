@@ -1,142 +1,210 @@
-"""Одна команда: python scripts/train.py
-Прогоняет все эксперименты, подбирает гиперпараметры ТОЛЬКО по val, пишет experiments/log.csv,
-выбирает финальную модель по macro-F1 на val и сохраняет её в models/model.pkl.
-test.csv используется только для итоговых цифр (accuracy, macro-F1) в таблице."""
+"""Run every experiment, write experiments/log.csv, save the best model.
+
+    python scripts/train.py                      # real data in data/processed/
+    python scripts/train.py --data data/sample   # synthetic data, code check only
+
+Rules this script follows:
+  * hyper-parameters and the final choice are decided ONLY on val.csv;
+  * test.csv is used once per experiment to fill the table, never to tune;
+  * every model is measured with smartspend.evaluate.evaluate;
+  * fixed seeds, so running it again gives the same table and the same model.
+"""
+import argparse
 import csv
-import pickle
+import itertools
+import os
 import sys
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
-from smartspend import CATEGORIES  # noqa: E402
-from smartspend.evaluate import evaluate  # noqa: E402
-from smartspend.features import Vectorizer  # noqa: E402
-from smartspend.models import MLP, MajorityBaseline, NaiveBayes, Pipeline, RulesModel, SoftmaxRegression  # noqa: E402
-from smartspend.text import clean  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-D = ROOT / "data" / "processed"
+from smartspend import CATEGORIES                                          # noqa: E402
+from smartspend.evaluate import evaluate, format_confusion                 # noqa: E402
+from smartspend.model import Pipeline, save_model                          # noqa: E402
+from smartspend.models import (MLP, KeywordRules, MajorityBaseline,        # noqa: E402
+                               NaiveBayes, SoftmaxRegression)
 
-
-def read(split):
-    """Строки одного разбиения из all_with_source.csv: (тексты, категории, источники)."""
-    with open(D / "all_with_source.csv", encoding="utf-8", newline="") as f:
-        rows = [r for r in csv.DictReader(f) if r["split"] == split]
-    return [r["text"] for r in rows], [r["category"] for r in rows], [r["source"] for r in rows]
+LOG_COLUMNS = ["id", "approach", "what_changed", "data", "params",
+               "val_macro_f1", "accuracy", "macro_f1", "selected", "conclusion"]
 
 
-def score(model, texts, labels):
-    if hasattr(model, "proba_many"):
-        P = model.proba_many(texts)
-        pred = [CATEGORIES[int(i)] for i in P.argmax(axis=1)]
+def read_csv(path):
+    """Rows of one split. If the folder has all_with_source.csv (participant 2's file with
+    a source column), take the split from there so the data experiment can use `source`."""
+    folder, name = os.path.split(path)
+    combined = os.path.join(folder, "all_with_source.csv")
+    if os.path.exists(combined):
+        split = name.removesuffix(".csv")
+        with open(combined, encoding="utf-8") as f:
+            rows = [r for r in csv.DictReader(f) if r["split"] == split]
     else:
-        pred = [CATEGORIES[max(range(6), key=lambda i: p[i])] for p in map(model.predict_proba, texts)]
-    return evaluate(labels, pred)
+        with open(path, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+    bad = {r["category"] for r in rows} - set(CATEGORIES)
+    if bad:
+        raise SystemExit(f"{path}: unknown categories {bad}")
+    return rows
 
 
-def build(vec_kw, family, params, Xt, yt, Xv, yv):
-    vec = Vectorizer(**vec_kw).fit(Xt)
-    A, B = vec.transform(Xt), vec.transform(Xv)
-    if family == "nb":
-        clf = NaiveBayes(**params).fit(A, yt)
-    elif family == "softmax":
-        clf = SoftmaxRegression(**params).fit(A, yt, B, yv)
-    else:
-        clf = MLP(**params).fit(A, yt, B, yv)
-    pipe = Pipeline(vec, clf)
-    pipe.vocab = {w for t in Xt for w in clean(t)}
-    return pipe
+def texts(rows):
+    return [r["text"] for r in rows]
 
 
-class _Base:
-    """Обёртка baseline под общий интерфейс (оценка по тексту)."""
-    vocab = None
+def labels(rows):
+    return [r["category"] for r in rows]
 
-    def __init__(self, m):
-        self.m = m
 
-    def predict_proba(self, text):
-        return self.m.predict_proba(text)
+# Each experiment: (approach, what_changed, text settings, model factory, grid)
+EXPERIMENTS = [
+    ("baseline", "always the most frequent class", dict(units="words"),
+     lambda: MajorityBaseline(), {}),
+    ("keyword rules", "hand-made keyword dictionary, no learning", dict(units="words"),
+     lambda: KeywordRules(), {}),
+    ("naive bayes", "bag of words", dict(units="words"),
+     lambda alpha: NaiveBayes(alpha=alpha), {"alpha": [0.1, 0.5, 1.0]}),
+    ("naive bayes", "words, digits removed", dict(units="words", drop_digits=True),
+     lambda alpha: NaiveBayes(alpha=alpha), {"alpha": [0.1, 0.5, 1.0]}),
+    ("naive bayes", "words, rare words (<2) dropped", dict(units="words"),
+     lambda alpha: NaiveBayes(alpha=alpha, min_count=2), {"alpha": [0.1, 0.5, 1.0]}),
+    ("naive bayes", "character 2-4-grams", dict(units="chars", drop_digits=True),
+     lambda alpha: NaiveBayes(alpha=alpha), {"alpha": [0.1, 0.5, 1.0]}),
+    ("naive bayes", "character 2-4-grams, money words (k, сум, ming) removed",
+     dict(units="chars", drop_digits=True, drop_amounts=True),
+     lambda alpha: NaiveBayes(alpha=alpha), {"alpha": [0.1, 0.5, 1.0]}),
+    ("softmax regression", "TF-IDF words", dict(units="words", drop_digits=True),
+     lambda lr, l2: SoftmaxRegression(lr=lr, l2=l2), {"lr": [1.0, 4.0], "l2": [0.0, 1e-3]}),
+    ("softmax regression", "TF-IDF character 2-4-grams", dict(units="chars", drop_digits=True),
+     lambda lr, l2: SoftmaxRegression(lr=lr, l2=l2), {"lr": [1.0, 4.0], "l2": [0.0, 1e-3]}),
+    ("softmax regression", "TF-IDF character 2-4-grams + class weights",
+     dict(units="chars", drop_digits=True),
+     lambda lr, l2: SoftmaxRegression(lr=lr, l2=l2, class_weight=True),
+     {"lr": [1.0, 4.0], "l2": [0.0, 1e-3]}),
+    ("neural network", "TF-IDF words, 1 hidden ReLU layer", dict(units="words", drop_digits=True),
+     lambda hidden, lr: MLP(hidden=hidden, lr=lr), {"hidden": [32, 128], "lr": [0.1, 0.5]}),
+    ("neural network", "TF-IDF character 2-4-grams, 1 hidden ReLU layer",
+     dict(units="chars", drop_digits=True),
+     lambda hidden, lr: MLP(hidden=hidden, lr=lr), {"hidden": [32, 128], "lr": [0.1, 0.5]}),
+    ("neural network", "TF-IDF character 2-4-grams + class weights",
+     dict(units="chars", drop_digits=True),
+     lambda hidden, lr: MLP(hidden=hidden, lr=lr, class_weight=True),
+     {"hidden": [32, 128], "lr": [0.1, 0.5]}),
+    ("neural network", "TF-IDF character 2-4-grams, money words removed",
+     dict(units="chars", drop_digits=True, drop_amounts=True),
+     lambda hidden, lr: MLP(hidden=hidden, lr=lr), {"hidden": [32, 128], "lr": [0.1, 0.5]}),
+]
+
+
+def run(spec, train, val):
+    """Fit every grid point on train, keep the one with the best val macro-F1."""
+    approach, _, text_cfg, factory, grid = spec
+    best = None
+    keys = list(grid)
+    for values in itertools.product(*grid.values()) if keys else [()]:
+        params = dict(zip(keys, values))
+        pipe = Pipeline(factory(**params), name=approach, **text_cfg)
+        pipe.fit(texts(train), labels(train), val=(texts(val), labels(val)))
+        score = evaluate(labels(val), pipe.predict_labels(texts(val)))["macro_f1"]
+        if best is None or score > best[0]:
+            best = (score, params, pipe)
+    return best
+
+
+def save_curve(pipe, path):
+    curve = getattr(pipe.model, "curve", None)
+    if not curve:
+        return
+    with open(path + ".csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["epoch", "train_loss", "val_loss"])
+        w.writerows(curve)
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        e, tr, va = zip(*curve)
+        plt.figure(figsize=(5, 3.2))
+        plt.plot(e, tr, label="train")
+        plt.plot(e, va, label="val")
+        plt.xlabel("epoch"); plt.ylabel("cross-entropy loss"); plt.legend()
+        plt.title(pipe.name); plt.tight_layout()
+        plt.savefig(path + ".png", dpi=120); plt.close()
+    except ImportError:
+        pass
 
 
 def main():
-    Xt, yt, st = read("train")
-    Xv, yv, _ = read("val")
-    Xe, ye, _ = read("test")
-    rows, cache = [], {}
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", default="data/processed")
+    ap.add_argument("--log", default="experiments/log.csv")
+    ap.add_argument("--out", default="models/model.pkl")
+    ap.add_argument("--added-source", default="participant2",
+                    help="value of the source column for data added by participant 2")
+    args = ap.parse_args()
 
-    def log(approach, change, data, params, model, selectable=True, config=None):
-        v, t = score(model, Xv, yv), score(model, Xe, ye)
-        rows.append(dict(id=len(rows) + 1, approach=approach, what_changed=change, data=data, params=params,
-                         accuracy=round(t["accuracy"], 3), macro_f1=round(t["macro_f1"], 3),
-                         val_macro_f1=round(v["macro_f1"], 3), selected="", conclusion=""))
-        cache[len(rows)] = (model, v["macro_f1"], selectable, config)
-        print(f"{len(rows):2d} {approach:24s} {change:45s} val_f1={v['macro_f1']:.3f} test_f1={t['macro_f1']:.3f}")
+    train = read_csv(os.path.join(args.data, "train.csv"))
+    val = read_csv(os.path.join(args.data, "val.csv"))
+    test = read_csv(os.path.join(args.data, "test.csv"))
+    os.makedirs(os.path.dirname(args.log), exist_ok=True)
+    os.makedirs("experiments/curves", exist_ok=True)
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    data_name = f"{os.path.basename(args.data.rstrip('/'))} train={len(train)}"
+    print(f"train {len(train)}  val {len(val)}  test {len(test)}\n")
 
-    def tune(approach, change, vec_kw, family, grid, data="train", Xtr=Xt, ytr=yt, selectable=True):
-        best = None
-        for params in grid:
-            m = build(vec_kw, family, params, Xtr, ytr, Xv, yv)
-            f = score(m, Xv, yv)["macro_f1"]
-            if best is None or f > best[0]:
-                best = (f, params, m)
-        log(approach, change, data, str(best[1]), best[2], selectable, (vec_kw, family))
-        return best
+    rows, pipes = [], {}
+    for i, spec in enumerate(EXPERIMENTS, start=1):
+        val_f1, params, pipe = run(spec, train, val)
+        res = evaluate(labels(test), pipe.predict_labels(texts(test)))
+        save_curve(pipe, f"experiments/curves/{i:02d}")
+        rows.append({"id": i, "approach": spec[0], "what_changed": spec[1],
+                     "data": data_name, "params": params or "-",
+                     "val_macro_f1": round(val_f1, 4), "accuracy": round(res["accuracy"], 4),
+                     "macro_f1": round(res["macro_f1"], 4), "selected": "", "conclusion": ""})
+        pipes[i] = (spec, params, pipe)
+        print(f"{i:2d} {spec[0]:20s} {spec[1]:45s} val F1 {val_f1:.3f}  "
+              f"test acc {res['accuracy']:.3f}  test F1 {res['macro_f1']:.3f}")
 
-    log("Baseline", "всегда самая частая категория", "train", "-", _Base(MajorityBaseline().fit(Xt, yt)), False)
-    log("Правила", "словарь ключевых слов вручную, без обучения", "train", "-", RulesModel(), False)
-
-    nb_grid = [{"alpha": a} for a in (1.0, 0.5, 0.1, 0.05)]
-    W = dict(words=True)
-    tune("Naive Bayes", "слова, без цифр", W, "nb", nb_grid)
-    tune("Naive Bayes", "слова + токен порядка суммы", dict(W, numbers=True), "nb", nb_grid)
-    tune("Naive Bayes", "символьные 3-граммы + слова", dict(W, char_range=(3, 3)), "nb", nb_grid)
-    tune("Naive Bayes", "слова+3-граммы, отброшены редкие (min_df=2)", dict(W, char_range=(3, 3), min_df=2), "nb", nb_grid)
-    sm_grid = [{"lr": lr, "l2": l2, "epochs": 300} for lr in (1.0, 3.0) for l2 in (1e-4, 1e-3)]
-    tune("Softmax + TF-IDF", "TF-IDF по словам", dict(W, tfidf=True), "softmax", sm_grid)
-    tune("Softmax + TF-IDF", "TF-IDF по словам + 2-4-граммы", dict(W, char_range=(2, 4), tfidf=True), "softmax", sm_grid)
-    mlp_grid = [{"hidden": h, "lr": lr, "epochs": 40} for h in (32, 128) for lr in (0.3, 1.0)]
-    tune("MLP (1 скрытый слой)", "TF-IDF слова + 2-4-граммы", dict(W, char_range=(2, 4), tfidf=True), "mlp", mlp_grid)
-
-    # выбор по val среди обучаемых моделей
-    sel = max((i for i, (m, f, ok, _) in cache.items() if ok), key=lambda i: cache[i][1])
-    best_model = cache[sel][0]
-    kw_row = rows[sel - 1]
-
-    # эксперимент с данными: та же лучшая конфигурация на разных источниках
-    vec_kw, family = cache[sel][3]
-    params = eval(kw_row["params"])
-    present = sorted(set(st))
-    src_sets = {f"только {src}": {src} for src in present}
-    real = {"own", "survey"} & set(present)
-    if real and len(real) > 1:
-        src_sets["только реальные (own+survey)"] = real
-    for name, keep in src_sets.items():
-        idx = [i for i, s in enumerate(st) if s in keep]
-        m = build(vec_kw, family, params, [Xt[i] for i in idx], [yt[i] for i in idx], Xv, yv)
-        log("Эксперимент с данными", f"лучшая модель, обучение: {name} ({len(idx)} строк)", name, str(params), m, False)
-    log("Эксперимент с данными", f"лучшая модель, обучение: все источники ({len(Xt)} строк)", "все источники", str(params), best_model, False)
-
-    base = rows[2]["macro_f1"]
+    # Final choice: best validation macro-F1 among learned models (ties -> simpler = earlier)
+    learned = [r for r in rows if r["approach"] not in ("baseline", "keyword rules")]
+    chosen = max(learned, key=lambda r: r["val_macro_f1"])
+    chosen["selected"] = "yes"
+    spec, params, final = pipes[chosen["id"]]
+    base_f1 = rows[0]["macro_f1"]
     for r in rows:
-        r["conclusion"] = f"macro-F1 {r['macro_f1']:.3f} ({r['macro_f1'] - base:+.3f} к NB по словам)"
-    rows[sel - 1]["selected"] = "yes"
-    rows[sel - 1]["conclusion"] += "; ВЫБРАНА по val"
-    (ROOT / "experiments").mkdir(exist_ok=True)
-    with open(ROOT / "experiments" / "log.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["id", "approach", "what_changed", "accuracy", "macro_f1", "selected",
-                                          "data", "params", "val_macro_f1", "conclusion"])
+        r["conclusion"] = (f"test macro-F1 {r['macro_f1'] - base_f1:+.3f} vs baseline"
+                           + ("; chosen: best on val" if r["selected"] else ""))
+
+    # Data experiment: chosen setup trained before vs after adding participant 2's data
+    if "source" in train[0]:
+        before = [r for r in train if r.get("source") != args.added_source]
+        if 0 < len(before) < len(train):
+            pipe = Pipeline(spec[3](**params), name=spec[0], **spec[2])
+            pipe.fit(texts(before), labels(before), val=(texts(val), labels(val)))
+            vres = evaluate(labels(val), pipe.predict_labels(texts(val)))
+            res = evaluate(labels(test), pipe.predict_labels(texts(test)))
+            diff = chosen["macro_f1"] - res["macro_f1"]
+            rows.append({"id": len(rows) + 1, "approach": spec[0],
+                         "what_changed": f"same as #{chosen['id']} but WITHOUT "
+                                         f"source={args.added_source} data",
+                         "data": f"train={len(before)}", "params": params,
+                         "val_macro_f1": round(vres["macro_f1"], 4),
+                         "accuracy": round(res["accuracy"], 4),
+                         "macro_f1": round(res["macro_f1"], 4), "selected": "",
+                         "conclusion": f"adding participant 2 data changes test macro-F1 by {diff:+.3f}"})
+            print(f"{len(rows):2d} data experiment: without added data test F1 {res['macro_f1']:.3f}")
+        else:
+            print(f"(data experiment skipped: no rows with source={args.added_source})")
+
+    with open(args.log, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=LOG_COLUMNS)
         w.writeheader()
         w.writerows(rows)
-    sm = cache[[i for i, r in enumerate(rows, 1) if r["what_changed"].endswith("2-4-граммы") and r["approach"].startswith("Softmax")][0]][0]
-    with open(ROOT / "experiments" / "loss_curve_softmax.csv", "w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["epoch", "train_loss", "val_loss"])
-        w.writerows(sm.clf.curve)
-    (ROOT / "models").mkdir(exist_ok=True)
-    with open(ROOT / "models" / "model.pkl", "wb") as f:
-        pickle.dump(best_model, f)
-    print(f"\nВыбрана #{sel}: {kw_row['approach']}, {kw_row['what_changed']}, {kw_row['params']} -> models/model.pkl")
+    save_model(final, args.out)
+
+    res = evaluate(labels(test), final.predict_labels(texts(test)))
+    print(f"\nChosen: #{chosen['id']} {chosen['approach']} ({chosen['what_changed']}), "
+          f"params {params}")
+    print(f"test accuracy {res['accuracy']:.3f}  macro-F1 {res['macro_f1']:.3f}")
+    print(format_confusion(res))
+    print(f"\nSaved {args.out}, wrote {args.log}")
 
 
 if __name__ == "__main__":
