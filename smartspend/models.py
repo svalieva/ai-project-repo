@@ -15,6 +15,12 @@ def _y(labels):
     return np.array([IDX[c] for c in labels])
 
 
+def class_weights(y):
+    """Вес примера = n / (K * число примеров его класса): редкие категории не тонут среди частых."""
+    cnt = np.bincount(y, minlength=K).astype(float)
+    return len(y) / (K * np.maximum(cnt, 1))[y]
+
+
 def softmax(z):
     z = z - z.max(axis=1, keepdims=True)
     e = np.exp(z)
@@ -69,7 +75,7 @@ class NaiveBayes:
 
     def fit(self, X, labels):
         y = _y(labels)
-        self.log_prior = np.log(np.array([(y == k).sum() + 1 for k in range(K)]) / (len(y) + K))
+        self.log_prior = np.full(K, -np.log(K))  # равные априорные вероятности: перекос классов в данных не влияет
         counts = np.array([X[y == k].sum(axis=0) for k in range(K)]) + self.alpha
         self.log_lik = np.log(counts / counts.sum(axis=1, keepdims=True))
         return self
@@ -87,11 +93,12 @@ class SoftmaxRegression:
     def fit(self, X, labels, Xval=None, val_labels=None):
         y = _y(labels)
         Y = np.eye(K)[y]
+        sw = class_weights(y)[:, None]
         self.W, self.b = np.zeros((X.shape[1], K)), np.zeros(K)
         best, self.curve = (np.inf, self.W.copy(), self.b.copy()), []
         for ep in range(self.epochs):
             P = softmax(X @ self.W + self.b)
-            G = (P - Y) / len(y)
+            G = (P - Y) * sw / len(y)
             self.W -= self.lr * (X.T @ G + self.l2 * self.W)
             self.b -= self.lr * G.sum(axis=0)
             tr = -np.log(P[np.arange(len(y)), y] + 1e-12).mean()
@@ -122,6 +129,7 @@ class MLP:
     def fit(self, X, labels, Xval=None, val_labels=None):
         rng = np.random.default_rng(self.seed)
         y = _y(labels)
+        sw = class_weights(y)
         d = X.shape[1]
         self.W1 = rng.normal(0, np.sqrt(2 / d), (d, self.hidden))
         self.b1 = np.zeros(self.hidden)
@@ -134,7 +142,7 @@ class MLP:
                 i = order[s:s + self.batch]
                 Xb, Yb = X[i], np.eye(K)[y[i]]
                 H, P = self._forward(Xb)
-                dZ2 = (P - Yb) / len(i)
+                dZ2 = (P - Yb) * sw[i][:, None] / len(i)
                 dW2, db2 = H.T @ dZ2 + self.l2 * self.W2, dZ2.sum(axis=0)
                 dH = dZ2 @ self.W2.T
                 dH[H <= 0] = 0  # производная ReLU

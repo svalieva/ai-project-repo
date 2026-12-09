@@ -54,7 +54,7 @@ tests/                   тесты приложения
 python scripts\train.py      # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 35 секунд)
 python scripts\evaluate.py   # метрики, матрица ошибок и список ошибок на test
 ```
-Данные уже подготовлены в `data\processed\`. Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
+Данные уже подготовлены в `data\processed\` (в train добавлен словарь Food/Health: `scripts\add_vocab_data.py`). Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
 тест не меняется). Не запускайте `prepare_data.py --force` с текущим `smartspend/text.py`: эта `clean()` убирает числа из текста.
 
 **Важно:** в текущих данных нет реальных расходов (только `synthetic` и `ai_draft`). Для сдачи нужно добавить `own` и `survey`.

@@ -1,23 +1,15 @@
 text,true,predicted,confidence
-12k рис,Food,Study,0.64
-debt 1350к sum,Other,Study,0.51
-takeaway,Food,Transport,0.91
-kosmetika 68000,Other,Study,0.47
-перекус,Food,Study,0.96
-stand up show 200 k,Entertainment,Food,0.96
-rice 130 k,Food,Entertainment,0.54
-70k сум лепёшки,Food,Other,0.29
-kvest,Entertainment,Food,0.7
-vegetables 69000 sum,Food,Health,0.9
-jacket 210000 sum,Other,Transport,0.38
-термометр 30к,Health,Transport,0.7
-книгга,Study,Entertainment,0.58
-870000 lug'at,Study,Other,0.87
-terapevt qabuli 220k,Health,Food,0.68
-словарь 40000,Study,Food,0.95
-зарядка,Other,Transport,0.56
-220000 muqova,Study,Food,0.47
-party 43000,Entertainment,Other,0.58
-23k нетфликс,Entertainment,Health,0.42
-49к ko'zoynak,Health,Food,0.35
-sneakers 149000,Other,Study,0.41
+debt 1350к sum,Other,Study,0.38
+kosmetika 68000,Other,Study,0.36
+stand up show 200 k,Entertainment,Food,0.71
+kvest,Entertainment,Food,0.82
+jacket 210000 sum,Other,Transport,0.4
+книгга,Study,Food,0.42
+870000 lug'at,Study,Food,0.47
+словарь 40000,Study,Food,0.96
+зарядка,Other,Food,0.58
+зал 200к,Health,Food,0.53
+220000 muqova,Study,Food,0.94
+party 43000,Entertainment,Other,0.5
+23k нетфликс,Entertainment,Health,0.5
+sneakers 149000,Other,Food,0.69
