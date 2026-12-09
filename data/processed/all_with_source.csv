@@ -1234,3 +1234,1213 @@ batareyka 1060k,Other,synthetic,test
 study materials 280k,Study,synthetic,test
 sneakers 149000,Other,synthetic,test
 ovqat,Food,synthetic,test
+заказал борщ 80000,Food,ai_draft,train
+заказал борщ 15k,Food,ai_draft,train
+купил борщ 12000,Food,ai_draft,train
+суп 7000,Food,ai_draft,train
+в магазине суп 5000,Food,ai_draft,train
+купил суп 12000,Food,ai_draft,train
+щи,Food,ai_draft,train
+щи 5k,Food,ai_draft,train
+заказал щи 3000,Food,ai_draft,train
+заказал солянка 15000,Food,ai_draft,train
+солянка 120000,Food,ai_draft,train
+купил солянка 20000,Food,ai_draft,train
+харчо 20k,Food,ai_draft,train
+заказал харчо 25000,Food,ai_draft,train
+харчо,Food,ai_draft,train
+купил уха 8k,Food,ai_draft,train
+уха 3k,Food,ai_draft,train
+уха 120000,Food,ai_draft,train
+купил окрошка 60000,Food,ai_draft,train
+окрошка 20k,Food,ai_draft,train
+окрошка,Food,ai_draft,train
+купил пельмени 8k,Food,ai_draft,train
+пельмени 3000,Food,ai_draft,train
+купил пельмени 12000,Food,ai_draft,train
+заказал вареники 15k,Food,ai_draft,train
+купил вареники 8000,Food,ai_draft,train
+вареники 3k,Food,ai_draft,train
+заказал голубцы 25000,Food,ai_draft,train
+купил голубцы 8000,Food,ai_draft,train
+голубцы 80k,Food,ai_draft,train
+котлета,Food,ai_draft,train
+котлета 45000,Food,ai_draft,train
+в магазине котлеты 18000,Food,ai_draft,train
+котлеты 80k,Food,ai_draft,train
+купил котлеты 10000,Food,ai_draft,train
+плов 25k,Food,ai_draft,train
+плов 15k,Food,ai_draft,train
+заказал плов 15000,Food,ai_draft,train
+заказал лагман 7000,Food,ai_draft,train
+манты 18000,Food,ai_draft,train
+заказал манты 120k,Food,ai_draft,train
+в магазине манты 7k,Food,ai_draft,train
+заказал самса 7k,Food,ai_draft,train
+самса 3000,Food,ai_draft,train
+купил самса 18000,Food,ai_draft,train
+шашлык,Food,ai_draft,train
+заказал шашлык 10000,Food,ai_draft,train
+купил шашлык 30000,Food,ai_draft,train
+шаурма 5000,Food,ai_draft,train
+шаурма 25000,Food,ai_draft,train
+купил бургер 7k,Food,ai_draft,train
+бургер 7000,Food,ai_draft,train
+в магазине бургер 5k,Food,ai_draft,train
+чизбургер 40000,Food,ai_draft,train
+чизбургер 60000,Food,ai_draft,train
+заказал чизбургер 3000,Food,ai_draft,train
+купил пицца 3000,Food,ai_draft,train
+пицца,Food,ai_draft,train
+паста,Food,ai_draft,train
+купил паста 30000,Food,ai_draft,train
+в магазине паста 80000,Food,ai_draft,train
+заказал спагетти 7000,Food,ai_draft,train
+спагетти 25000,Food,ai_draft,train
+спагетти,Food,ai_draft,train
+макароны 120000,Food,ai_draft,train
+купил макароны 20000,Food,ai_draft,train
+гречка 15000,Food,ai_draft,train
+гречка 80000,Food,ai_draft,train
+гречка 45k,Food,ai_draft,train
+купил рис 15k,Food,ai_draft,train
+заказал рис 30k,Food,ai_draft,train
+рис,Food,ai_draft,train
+картошка 7k,Food,ai_draft,train
+картошка 80000,Food,ai_draft,train
+картошка 60000,Food,ai_draft,train
+купил картошка фри 30000,Food,ai_draft,train
+картошка фри 5k,Food,ai_draft,train
+картошка фри 20000,Food,ai_draft,train
+в магазине пюре 3k,Food,ai_draft,train
+пюре 3k,Food,ai_draft,train
+пюре 5000,Food,ai_draft,train
+в магазине омлет 40000,Food,ai_draft,train
+омлет 120k,Food,ai_draft,train
+омлет 120000,Food,ai_draft,train
+яичница 18k,Food,ai_draft,train
+заказал яичница 150000,Food,ai_draft,train
+яичница 45k,Food,ai_draft,train
+блины,Food,ai_draft,train
+в магазине блины 45k,Food,ai_draft,train
+блины 3000,Food,ai_draft,train
+в магазине оладьи 150k,Food,ai_draft,train
+в магазине оладьи 15000,Food,ai_draft,train
+в магазине оладьи 8k,Food,ai_draft,train
+купил сырники 7k,Food,ai_draft,train
+сырники 20000,Food,ai_draft,train
+сырники 5000,Food,ai_draft,train
+купил каша 20000,Food,ai_draft,train
+каша 7000,Food,ai_draft,train
+каша 30k,Food,ai_draft,train
+заказал овсянка 150000,Food,ai_draft,train
+купил овсянка 7k,Food,ai_draft,train
+заказал овсянка 25000,Food,ai_draft,train
+заказал салат 150000,Food,ai_draft,train
+в магазине салат 45000,Food,ai_draft,train
+салат 150k,Food,ai_draft,train
+оливье 60000,Food,ai_draft,train
+оливье,Food,ai_draft,train
+заказал цезарь 5000,Food,ai_draft,train
+заказал цезарь 8000,Food,ai_draft,train
+цезарь,Food,ai_draft,train
+заказал сэндвич 80000,Food,ai_draft,train
+купил сэндвич 20k,Food,ai_draft,train
+сэндвич 30000,Food,ai_draft,train
+купил хот дог 150k,Food,ai_draft,train
+хот дог,Food,ai_draft,train
+хот дог 20k,Food,ai_draft,train
+суши 5k,Food,ai_draft,train
+суши 25k,Food,ai_draft,train
+суши 120000,Food,ai_draft,train
+заказал роллы 8000,Food,ai_draft,train
+в магазине роллы 15000,Food,ai_draft,train
+роллы 45000,Food,ai_draft,train
+заказал лепёшка 12000,Food,ai_draft,train
+в магазине лепёшка 15000,Food,ai_draft,train
+заказал лепёшка 10k,Food,ai_draft,train
+в магазине хинкали 40k,Food,ai_draft,train
+хинкали 15k,Food,ai_draft,train
+хинкали 8k,Food,ai_draft,train
+чебурек 7k,Food,ai_draft,train
+купил чебурек 60000,Food,ai_draft,train
+чебурек 15000,Food,ai_draft,train
+беляш 8k,Food,ai_draft,train
+беляш 40000,Food,ai_draft,train
+в магазине беляш 30000,Food,ai_draft,train
+пирожок 7000,Food,ai_draft,train
+пирожок,Food,ai_draft,train
+заказал булочка 120k,Food,ai_draft,train
+булочка 15k,Food,ai_draft,train
+булочка 8000,Food,ai_draft,train
+круассан,Food,ai_draft,train
+купил круассан 7000,Food,ai_draft,train
+купил круассан 60000,Food,ai_draft,train
+торт 40000,Food,ai_draft,train
+торт 15k,Food,ai_draft,train
+заказал пирожное 12000,Food,ai_draft,train
+пирожное 30000,Food,ai_draft,train
+в магазине пирожное 45000,Food,ai_draft,train
+заказал мороженое 30k,Food,ai_draft,train
+мороженое 12000,Food,ai_draft,train
+мороженое,Food,ai_draft,train
+заказал шоколад 40000,Food,ai_draft,train
+купил шоколад 15k,Food,ai_draft,train
+шоколад,Food,ai_draft,train
+купил печенье 8000,Food,ai_draft,train
+в магазине печенье 5k,Food,ai_draft,train
+в магазине печенье 25k,Food,ai_draft,train
+купил конфеты 12000,Food,ai_draft,train
+конфеты,Food,ai_draft,train
+купил конфеты 15000,Food,ai_draft,train
+заказал чизкейк 3000,Food,ai_draft,train
+в магазине чизкейк 18k,Food,ai_draft,train
+заказал чизкейк 5k,Food,ai_draft,train
+тирамису 8k,Food,ai_draft,train
+тирамису 150000,Food,ai_draft,train
+заказал тирамису 8000,Food,ai_draft,train
+кофе 5000,Food,ai_draft,train
+кофе 45000,Food,ai_draft,train
+купил кофе 5000,Food,ai_draft,train
+купил капучино 25000,Food,ai_draft,train
+капучино 40000,Food,ai_draft,train
+в магазине капучино 20000,Food,ai_draft,train
+в магазине латте 25000,Food,ai_draft,train
+латте,Food,ai_draft,train
+латте 12000,Food,ai_draft,train
+купил эспрессо 5k,Food,ai_draft,train
+эспрессо 30000,Food,ai_draft,train
+эспрессо 60000,Food,ai_draft,train
+чай 5000,Food,ai_draft,train
+купил чай 10k,Food,ai_draft,train
+сок 5000,Food,ai_draft,train
+сок 15000,Food,ai_draft,train
+сок 8k,Food,ai_draft,train
+в магазине компот 60000,Food,ai_draft,train
+в магазине компот 60k,Food,ai_draft,train
+заказал компот 10k,Food,ai_draft,train
+лимонад 120000,Food,ai_draft,train
+лимонад 150000,Food,ai_draft,train
+лимонад 20000,Food,ai_draft,train
+заказал кола 15k,Food,ai_draft,train
+кола 18000,Food,ai_draft,train
+кола 5000,Food,ai_draft,train
+смузи,Food,ai_draft,train
+смузи 5000,Food,ai_draft,train
+смузи 7000,Food,ai_draft,train
+молочный коктейль 18k,Food,ai_draft,train
+молочный коктейль 15k,Food,ai_draft,train
+в магазине молочный коктейль 10000,Food,ai_draft,train
+купил стейк 15000,Food,ai_draft,train
+стейк 45k,Food,ai_draft,train
+в магазине стейк 30k,Food,ai_draft,train
+в магазине курица 12000,Food,ai_draft,train
+заказал курица 8000,Food,ai_draft,train
+курица 7000,Food,ai_draft,train
+купил колбаса 80k,Food,ai_draft,train
+колбаса 7k,Food,ai_draft,train
+в магазине колбаса 7k,Food,ai_draft,train
+в магазине сосиски 30k,Food,ai_draft,train
+сосиски 40k,Food,ai_draft,train
+сосиски 30000,Food,ai_draft,train
+в магазине бутерброд 20000,Food,ai_draft,train
+бутерброд 80k,Food,ai_draft,train
+в магазине бутерброд 150k,Food,ai_draft,train
+шурпа,Food,ai_draft,train
+шурпа 40000,Food,ai_draft,train
+заказал мампар 12k,Food,ai_draft,train
+мампар,Food,ai_draft,train
+мампар 3k,Food,ai_draft,train
+заказал димлама 12000,Food,ai_draft,train
+димлама 60000,Food,ai_draft,train
+димлама 7k,Food,ai_draft,train
+кебаб,Food,ai_draft,train
+кебаб 7000,Food,ai_draft,train
+кебаб 8000,Food,ai_draft,train
+наггетсы 120000,Food,ai_draft,train
+купил наггетсы 45k,Food,ai_draft,train
+наггетсы 10000,Food,ai_draft,train
+в магазине крылышки 7000,Food,ai_draft,train
+купил крылышки 40000,Food,ai_draft,train
+крылышки 80000,Food,ai_draft,train
+заказал фастфуд 40000,Food,ai_draft,train
+купил фастфуд 60k,Food,ai_draft,train
+фастфуд 45k,Food,ai_draft,train
+купил десерт 60000,Food,ai_draft,train
+десерт 120k,Food,ai_draft,train
+десерт 10k,Food,ai_draft,train
+купил перекус 3000,Food,ai_draft,train
+перекус 30000,Food,ai_draft,train
+перекус 15000,Food,ai_draft,train
+в магазине завтрак 120000,Food,ai_draft,train
+купил завтрак 12k,Food,ai_draft,train
+завтрак 120k,Food,ai_draft,train
+купил обед 30000,Food,ai_draft,train
+обед 120k,Food,ai_draft,train
+обед 10000,Food,ai_draft,train
+заказал ужин 20000,Food,ai_draft,train
+ужин 3000,Food,ai_draft,train
+купил ужин 18000,Food,ai_draft,train
+бизнес ланч 60k,Food,ai_draft,train
+бизнес ланч 20000,Food,ai_draft,train
+бизнес ланч,Food,ai_draft,train
+заказал хлеб 20000,Food,ai_draft,train
+хлеб 12000,Food,ai_draft,train
+хлеб 10000,Food,ai_draft,train
+заказал молоко 150000,Food,ai_draft,train
+в магазине молоко 80000,Food,ai_draft,train
+заказал молоко 150k,Food,ai_draft,train
+сыр,Food,ai_draft,train
+сыр 7000,Food,ai_draft,train
+заказал сыр 60000,Food,ai_draft,train
+яйца 30k,Food,ai_draft,train
+заказал яйца 25000,Food,ai_draft,train
+яйца 40000,Food,ai_draft,train
+масло 45000,Food,ai_draft,train
+масло 80000,Food,ai_draft,train
+в магазине масло 120k,Food,ai_draft,train
+мясо 80000,Food,ai_draft,train
+в магазине мясо 15000,Food,ai_draft,train
+в магазине мясо 45000,Food,ai_draft,train
+рыба 45000,Food,ai_draft,train
+рыба 15k,Food,ai_draft,train
+рыба 30k,Food,ai_draft,train
+заказал овощи 120k,Food,ai_draft,train
+купил овощи 7000,Food,ai_draft,train
+овощи,Food,ai_draft,train
+в магазине фрукты 12k,Food,ai_draft,train
+фрукты 80000,Food,ai_draft,train
+яблоки 18000,Food,ai_draft,train
+яблоки 60000,Food,ai_draft,train
+бананы,Food,ai_draft,train
+бананы 45000,Food,ai_draft,train
+купил бананы 3000,Food,ai_draft,train
+продукты 18000,Food,ai_draft,train
+продукты 30k,Food,ai_draft,train
+в магазине продукты 80000,Food,ai_draft,train
+вода 150k,Food,ai_draft,train
+вода 12k,Food,ai_draft,train
+вода 18k,Food,ai_draft,train
+заказал минералка 10000,Food,ai_draft,train
+заказал минералка 15000,Food,ai_draft,train
+в магазине минералка 15000,Food,ai_draft,train
+энергетик,Food,ai_draft,train
+купил энергетик 30k,Food,ai_draft,train
+пиво 80000,Food,ai_draft,train
+в магазине пиво 10k,Food,ai_draft,train
+заказал пиво 7000,Food,ai_draft,train
+йогурт 30000,Food,ai_draft,train
+йогурт,Food,ai_draft,train
+йогурт 25k,Food,ai_draft,train
+заказал творог 40k,Food,ai_draft,train
+заказал творог 7000,Food,ai_draft,train
+творог,Food,ai_draft,train
+в магазине кефир 10k,Food,ai_draft,train
+в магазине кефир 45000,Food,ai_draft,train
+кефир 12k,Food,ai_draft,train
+варенье 10000,Food,ai_draft,train
+заказал варенье 45k,Food,ai_draft,train
+варенье 20k,Food,ai_draft,train
+мёд 5000,Food,ai_draft,train
+мёд 45000,Food,ai_draft,train
+купил мёд 40000,Food,ai_draft,train
+oldim osh 60k,Food,ai_draft,train
+sotib oldim osh 60000,Food,ai_draft,train
+osh,Food,ai_draft,train
+palov,Food,ai_draft,train
+palov 150000,Food,ai_draft,train
+palov 30000,Food,ai_draft,train
+oldim lagmon 60000,Food,ai_draft,train
+lagmon 7k,Food,ai_draft,train
+lagmon,Food,ai_draft,train
+oldim manti 45000,Food,ai_draft,train
+manti 150k,Food,ai_draft,train
+sotib oldim manti 18000,Food,ai_draft,train
+somsa 60000,Food,ai_draft,train
+somsa,Food,ai_draft,train
+shashlik,Food,ai_draft,train
+shashlik 8000,Food,ai_draft,train
+sotib oldim shashlik 3k,Food,ai_draft,train
+shurva 3k,Food,ai_draft,train
+sotib oldim shurva 80000,Food,ai_draft,train
+shurva 18000,Food,ai_draft,train
+sotib oldim mastava 30k,Food,ai_draft,train
+mastava 120k,Food,ai_draft,train
+mastava 15k,Food,ai_draft,train
+norin 120000,Food,ai_draft,train
+oldim norin 15000,Food,ai_draft,train
+norin 5000,Food,ai_draft,train
+dimlama 20000,Food,ai_draft,train
+dimlama 30000,Food,ai_draft,train
+dimlama 18k,Food,ai_draft,train
+chuchvara,Food,ai_draft,train
+chuchvara 12k,Food,ai_draft,train
+chuchvara 20k,Food,ai_draft,train
+oldim non 8000,Food,ai_draft,train
+non 12k,Food,ai_draft,train
+non 80000,Food,ai_draft,train
+oldim patir 7000,Food,ai_draft,train
+patir 25000,Food,ai_draft,train
+oldim patir 7k,Food,ai_draft,train
+kabob 18k,Food,ai_draft,train
+oldim kabob 3k,Food,ai_draft,train
+kabob 5000,Food,ai_draft,train
+oldim qovurma 45000,Food,ai_draft,train
+sotib oldim qovurma 5k,Food,ai_draft,train
+qovurma,Food,ai_draft,train
+tuxum 30000,Food,ai_draft,train
+oldim tuxum 25000,Food,ai_draft,train
+oldim tuxum 12000,Food,ai_draft,train
+kotlet 8000,Food,ai_draft,train
+sotib oldim kotlet 20k,Food,ai_draft,train
+oldim kotlet 18000,Food,ai_draft,train
+pirog 5k,Food,ai_draft,train
+pirog 80k,Food,ai_draft,train
+oldim pirog 3000,Food,ai_draft,train
+sotib oldim tort 150000,Food,ai_draft,train
+tort 7000,Food,ai_draft,train
+oldim tort 18000,Food,ai_draft,train
+shirinlik,Food,ai_draft,train
+shirinlik 30000,Food,ai_draft,train
+shirinlik 120000,Food,ai_draft,train
+oldim muzqaymoq 12000,Food,ai_draft,train
+muzqaymoq 120000,Food,ai_draft,train
+muzqaymoq 30000,Food,ai_draft,train
+choy 5k,Food,ai_draft,train
+oldim choy 10k,Food,ai_draft,train
+oldim choy 5000,Food,ai_draft,train
+oldim qahva 10000,Food,ai_draft,train
+qahva 120000,Food,ai_draft,train
+qahva 18k,Food,ai_draft,train
+oldim sharbat 18000,Food,ai_draft,train
+sharbat 40k,Food,ai_draft,train
+oldim sharbat 15000,Food,ai_draft,train
+oldim kola 5k,Food,ai_draft,train
+oldim kola 12000,Food,ai_draft,train
+kola 45000,Food,ai_draft,train
+limonad 60k,Food,ai_draft,train
+oldim limonad 12000,Food,ai_draft,train
+limonad 80k,Food,ai_draft,train
+sotib oldim lavash 12000,Food,ai_draft,train
+sotib oldim lavash 60000,Food,ai_draft,train
+lavash,Food,ai_draft,train
+xotdog 3000,Food,ai_draft,train
+xotdog 150000,Food,ai_draft,train
+xotdog 20000,Food,ai_draft,train
+burger 40k,Food,ai_draft,train
+burger 3k,Food,ai_draft,train
+sotib oldim burger 7000,Food,ai_draft,train
+oldim pitsa 5k,Food,ai_draft,train
+pitsa 120000,Food,ai_draft,train
+oldim pitsa 10000,Food,ai_draft,train
+sotib oldim makaron 60000,Food,ai_draft,train
+makaron 150000,Food,ai_draft,train
+sotib oldim makaron 45k,Food,ai_draft,train
+salat 80000,Food,ai_draft,train
+salat,Food,ai_draft,train
+salat 18000,Food,ai_draft,train
+sut 15k,Food,ai_draft,train
+sut,Food,ai_draft,train
+oldim qatiq 3k,Food,ai_draft,train
+qatiq 15000,Food,ai_draft,train
+qatiq 40k,Food,ai_draft,train
+suzma 7000,Food,ai_draft,train
+suzma,Food,ai_draft,train
+sotib oldim suzma 45k,Food,ai_draft,train
+kefir 18k,Food,ai_draft,train
+kefir 120k,Food,ai_draft,train
+kefir 150000,Food,ai_draft,train
+sotib oldim halim 10000,Food,ai_draft,train
+oldim halim 25000,Food,ai_draft,train
+halim 40000,Food,ai_draft,train
+chak chak 5000,Food,ai_draft,train
+oldim chak chak 25000,Food,ai_draft,train
+chak chak 7000,Food,ai_draft,train
+ovqat 25k,Food,ai_draft,train
+ovqat 120000,Food,ai_draft,train
+tushlik 3000,Food,ai_draft,train
+tushlik 7000,Food,ai_draft,train
+sotib oldim tushlik 60000,Food,ai_draft,train
+sotib oldim nonushta 80000,Food,ai_draft,train
+sotib oldim nonushta 5k,Food,ai_draft,train
+nonushta 25000,Food,ai_draft,train
+kechki ovqat 10000,Food,ai_draft,train
+kechki ovqat 20k,Food,ai_draft,train
+kechki ovqat 45000,Food,ai_draft,train
+sotib oldim taom 7000,Food,ai_draft,train
+taom 20k,Food,ai_draft,train
+taom,Food,ai_draft,train
+go'sht,Food,ai_draft,train
+go'sht 45k,Food,ai_draft,train
+go'sht 12k,Food,ai_draft,train
+sotib oldim baliq 25k,Food,ai_draft,train
+baliq 120k,Food,ai_draft,train
+baliq 30k,Food,ai_draft,train
+sabzavot 7000,Food,ai_draft,train
+sabzavot 8000,Food,ai_draft,train
+sotib oldim sabzavot 5k,Food,ai_draft,train
+sotib oldim meva 120000,Food,ai_draft,train
+sotib oldim meva 150000,Food,ai_draft,train
+meva 40k,Food,ai_draft,train
+olma 10000,Food,ai_draft,train
+olma 20k,Food,ai_draft,train
+olma,Food,ai_draft,train
+banan 18k,Food,ai_draft,train
+sotib oldim banan 10k,Food,ai_draft,train
+sotib oldim banan 20000,Food,ai_draft,train
+mahsulotlar 5k,Food,ai_draft,train
+oldim mahsulotlar 8000,Food,ai_draft,train
+suv 120k,Food,ai_draft,train
+suv 80k,Food,ai_draft,train
+oldim suv 60k,Food,ai_draft,train
+sotib oldim pivo 15000,Food,ai_draft,train
+pivo 80k,Food,ai_draft,train
+oldim pivo 20000,Food,ai_draft,train
+yogurt 30000,Food,ai_draft,train
+oldim yogurt 10k,Food,ai_draft,train
+yogurt 30k,Food,ai_draft,train
+tvorog,Food,ai_draft,train
+oldim tvorog 20000,Food,ai_draft,train
+asal,Food,ai_draft,train
+asal 7000,Food,ai_draft,train
+sotib oldim asal 10k,Food,ai_draft,train
+sotib oldim murabbo 120000,Food,ai_draft,train
+oldim murabbo 45000,Food,ai_draft,train
+murabbo,Food,ai_draft,train
+oldim fast food 20k,Food,ai_draft,train
+fast food 18000,Food,ai_draft,train
+fast food 12000,Food,ai_draft,train
+oldim shashlik non 8000,Food,ai_draft,train
+shashlik non 25000,Food,ai_draft,train
+shashlik non 15000,Food,ai_draft,train
+kabob go'sht 150k,Food,ai_draft,train
+sotib oldim kabob go'sht 45k,Food,ai_draft,train
+kabob go'sht 120000,Food,ai_draft,train
+sotib oldim xonim 20000,Food,ai_draft,train
+xonim,Food,ai_draft,train
+xonim 30000,Food,ai_draft,train
+oldim hasip 20k,Food,ai_draft,train
+sotib oldim hasip 40k,Food,ai_draft,train
+hasip 8k,Food,ai_draft,train
+sho'rva 15000,Food,ai_draft,train
+oldim sho'rva 25k,Food,ai_draft,train
+sho'rva 10k,Food,ai_draft,train
+bulochka 60000,Food,ai_draft,train
+bulochka,Food,ai_draft,train
+sotib oldim bulochka 8k,Food,ai_draft,train
+pirojniy 3k,Food,ai_draft,train
+oldim pirojniy 8000,Food,ai_draft,train
+sotib oldim pirojniy 120k,Food,ai_draft,train
+shokolad 20000,Food,ai_draft,train
+shokolad 12k,Food,ai_draft,train
+shokolad 10000,Food,ai_draft,train
+pechenye 15000,Food,ai_draft,train
+sotib oldim pechenye 60000,Food,ai_draft,train
+pechenye 8000,Food,ai_draft,train
+sotib oldim konfet 60000,Food,ai_draft,train
+sotib oldim konfet 5000,Food,ai_draft,train
+oldim konfet 80000,Food,ai_draft,train
+soup 5k,Food,ai_draft,train
+bought soup 30k,Food,ai_draft,train
+soup 15000,Food,ai_draft,train
+bought salad 5k,Food,ai_draft,train
+bought salad 8k,Food,ai_draft,train
+salad 8000,Food,ai_draft,train
+steak 7k,Food,ai_draft,train
+steak 20000,Food,ai_draft,train
+bought steak 15000,Food,ai_draft,train
+burger,Food,ai_draft,train
+bought burger 20k,Food,ai_draft,train
+bought cheeseburger 18000,Food,ai_draft,train
+cheeseburger 7k,Food,ai_draft,train
+cheeseburger 8k,Food,ai_draft,train
+pizza,Food,ai_draft,train
+pizza 25000,Food,ai_draft,train
+ordered pizza 45000,Food,ai_draft,train
+ordered pasta 80000,Food,ai_draft,train
+pasta 30k,Food,ai_draft,train
+bought spaghetti 45000,Food,ai_draft,train
+spaghetti 20000,Food,ai_draft,train
+spaghetti 12k,Food,ai_draft,train
+ordered noodles 80000,Food,ai_draft,train
+noodles,Food,ai_draft,train
+ordered rice 40k,Food,ai_draft,train
+rice 15k,Food,ai_draft,train
+bought rice 15k,Food,ai_draft,train
+fries,Food,ai_draft,train
+fries 60k,Food,ai_draft,train
+ordered fries 8000,Food,ai_draft,train
+bought sandwich 18000,Food,ai_draft,train
+sandwich 8k,Food,ai_draft,train
+sandwich 80k,Food,ai_draft,train
+bought hot dog 15000,Food,ai_draft,train
+bought hot dog 7k,Food,ai_draft,train
+hot dog 80k,Food,ai_draft,train
+sushi 18000,Food,ai_draft,train
+sushi 20000,Food,ai_draft,train
+sushi 8000,Food,ai_draft,train
+ramen,Food,ai_draft,train
+bought ramen 15000,Food,ai_draft,train
+ramen 40000,Food,ai_draft,train
+tacos 3k,Food,ai_draft,train
+tacos 12000,Food,ai_draft,train
+bought tacos 5k,Food,ai_draft,train
+bought burrito 60k,Food,ai_draft,train
+burrito 5000,Food,ai_draft,train
+bought burrito 15000,Food,ai_draft,train
+pancakes 120k,Food,ai_draft,train
+ordered pancakes 45000,Food,ai_draft,train
+pancakes 3k,Food,ai_draft,train
+ordered waffles 20000,Food,ai_draft,train
+waffles 60000,Food,ai_draft,train
+waffles 40000,Food,ai_draft,train
+omelette,Food,ai_draft,train
+ordered omelette 8000,Food,ai_draft,train
+eggs 7000,Food,ai_draft,train
+eggs 40k,Food,ai_draft,train
+bought eggs 80000,Food,ai_draft,train
+ordered toast 80k,Food,ai_draft,train
+bought toast 10000,Food,ai_draft,train
+ordered toast 10k,Food,ai_draft,train
+ordered bagel 12000,Food,ai_draft,train
+bagel 60000,Food,ai_draft,train
+bagel 45k,Food,ai_draft,train
+ordered croissant 3000,Food,ai_draft,train
+croissant,Food,ai_draft,train
+ordered croissant 5000,Food,ai_draft,train
+cake 15k,Food,ai_draft,train
+bought cake 30000,Food,ai_draft,train
+ordered cake 10000,Food,ai_draft,train
+cupcake 45k,Food,ai_draft,train
+ordered cupcake 20k,Food,ai_draft,train
+bought cupcake 120000,Food,ai_draft,train
+bought donut 30000,Food,ai_draft,train
+donut,Food,ai_draft,train
+ordered donut 5k,Food,ai_draft,train
+ordered cookie 30000,Food,ai_draft,train
+cookie 40000,Food,ai_draft,train
+bought cookie 18000,Food,ai_draft,train
+bought ice cream 3k,Food,ai_draft,train
+ice cream 3000,Food,ai_draft,train
+ice cream 40000,Food,ai_draft,train
+chocolate 15000,Food,ai_draft,train
+chocolate 30k,Food,ai_draft,train
+ordered chocolate 40000,Food,ai_draft,train
+cheesecake 20000,Food,ai_draft,train
+bought cheesecake 40000,Food,ai_draft,train
+cheesecake,Food,ai_draft,train
+latte 7000,Food,ai_draft,train
+latte 30000,Food,ai_draft,train
+latte 25k,Food,ai_draft,train
+cappuccino,Food,ai_draft,train
+cappuccino 45000,Food,ai_draft,train
+espresso,Food,ai_draft,train
+espresso 15000,Food,ai_draft,train
+bought espresso 60k,Food,ai_draft,train
+coffee 12000,Food,ai_draft,train
+coffee 45000,Food,ai_draft,train
+coffee 80k,Food,ai_draft,train
+tea 8k,Food,ai_draft,train
+ordered tea 8000,Food,ai_draft,train
+ordered tea 8k,Food,ai_draft,train
+smoothie,Food,ai_draft,train
+smoothie 8k,Food,ai_draft,train
+bought smoothie 60000,Food,ai_draft,train
+bought milkshake 15000,Food,ai_draft,train
+bought milkshake 150000,Food,ai_draft,train
+milkshake,Food,ai_draft,train
+juice 30k,Food,ai_draft,train
+juice,Food,ai_draft,train
+juice 45000,Food,ai_draft,train
+bought soda 80000,Food,ai_draft,train
+bought soda 40000,Food,ai_draft,train
+soda,Food,ai_draft,train
+bought cola 30000,Food,ai_draft,train
+cola 20k,Food,ai_draft,train
+ordered cola 5k,Food,ai_draft,train
+lemonade 45k,Food,ai_draft,train
+bought lemonade 7000,Food,ai_draft,train
+bought lemonade 150000,Food,ai_draft,train
+chicken wings 18k,Food,ai_draft,train
+chicken wings 25000,Food,ai_draft,train
+chicken wings 40000,Food,ai_draft,train
+bought nuggets 30000,Food,ai_draft,train
+nuggets 25000,Food,ai_draft,train
+nuggets 15k,Food,ai_draft,train
+ordered kebab 40000,Food,ai_draft,train
+kebab 12k,Food,ai_draft,train
+kebab 8k,Food,ai_draft,train
+shawarma 8k,Food,ai_draft,train
+shawarma 20k,Food,ai_draft,train
+ordered shawarma 10k,Food,ai_draft,train
+falafel 3k,Food,ai_draft,train
+ordered falafel 10000,Food,ai_draft,train
+pilaf,Food,ai_draft,train
+pilaf 20k,Food,ai_draft,train
+dumplings 18000,Food,ai_draft,train
+dumplings 40k,Food,ai_draft,train
+ordered dumplings 20000,Food,ai_draft,train
+fried chicken 7000,Food,ai_draft,train
+fried chicken,Food,ai_draft,train
+fried chicken 25000,Food,ai_draft,train
+bbq,Food,ai_draft,train
+bbq 15k,Food,ai_draft,train
+bbq 5000,Food,ai_draft,train
+brunch,Food,ai_draft,train
+brunch 150000,Food,ai_draft,train
+breakfast 7000,Food,ai_draft,train
+ordered breakfast 120k,Food,ai_draft,train
+breakfast 60k,Food,ai_draft,train
+lunch 120000,Food,ai_draft,train
+ordered lunch 7k,Food,ai_draft,train
+lunch 30k,Food,ai_draft,train
+dinner 10000,Food,ai_draft,train
+dinner 120000,Food,ai_draft,train
+ordered dinner 30k,Food,ai_draft,train
+snack 8000,Food,ai_draft,train
+snack 3000,Food,ai_draft,train
+dessert,Food,ai_draft,train
+ordered dessert 150000,Food,ai_draft,train
+dessert 3k,Food,ai_draft,train
+bread,Food,ai_draft,train
+bought bread 18000,Food,ai_draft,train
+bread 40000,Food,ai_draft,train
+milk,Food,ai_draft,train
+milk 5000,Food,ai_draft,train
+milk 150k,Food,ai_draft,train
+cheese 60k,Food,ai_draft,train
+cheese 20000,Food,ai_draft,train
+cheese 12k,Food,ai_draft,train
+ordered butter 20000,Food,ai_draft,train
+butter 3k,Food,ai_draft,train
+butter 25000,Food,ai_draft,train
+meat 5k,Food,ai_draft,train
+meat 150k,Food,ai_draft,train
+meat 60000,Food,ai_draft,train
+fish 40000,Food,ai_draft,train
+bought fish 10000,Food,ai_draft,train
+fish 30k,Food,ai_draft,train
+vegetables 7000,Food,ai_draft,train
+vegetables 5000,Food,ai_draft,train
+vegetables,Food,ai_draft,train
+bought fruits 12k,Food,ai_draft,train
+fruits,Food,ai_draft,train
+bought fruits 18k,Food,ai_draft,train
+apples 10k,Food,ai_draft,train
+apples 18k,Food,ai_draft,train
+apples 80k,Food,ai_draft,train
+bananas 20k,Food,ai_draft,train
+bananas 12k,Food,ai_draft,train
+bananas 25k,Food,ai_draft,train
+groceries 20000,Food,ai_draft,train
+ordered groceries 80000,Food,ai_draft,train
+groceries 7k,Food,ai_draft,train
+water,Food,ai_draft,train
+ordered water 12k,Food,ai_draft,train
+ordered water 8k,Food,ai_draft,train
+ordered beer 80k,Food,ai_draft,train
+bought beer 80000,Food,ai_draft,train
+bought beer 3000,Food,ai_draft,train
+bought yogurt 5k,Food,ai_draft,train
+yogurt 45k,Food,ai_draft,train
+yogurt 18000,Food,ai_draft,train
+bought honey 7000,Food,ai_draft,train
+honey,Food,ai_draft,train
+honey 25000,Food,ai_draft,train
+ordered takeaway 40000,Food,ai_draft,train
+takeaway 12k,Food,ai_draft,train
+ordered fast food 60000,Food,ai_draft,train
+bought fast food 20k,Food,ai_draft,train
+bought fast food 18000,Food,ai_draft,train
+pastry 80000,Food,ai_draft,train
+pastry 12k,Food,ai_draft,train
+ordered pastry 45k,Food,ai_draft,train
+muffin 25000,Food,ai_draft,train
+muffin 40000,Food,ai_draft,train
+bought muffin 150000,Food,ai_draft,train
+bought sausage 45k,Food,ai_draft,train
+ordered sausage 80000,Food,ai_draft,train
+sausage,Food,ai_draft,train
+bought bacon 5k,Food,ai_draft,train
+bacon 80000,Food,ai_draft,train
+bacon,Food,ai_draft,train
+salmon 45000,Food,ai_draft,train
+ordered salmon 8000,Food,ai_draft,train
+salmon 7000,Food,ai_draft,train
+curry 25k,Food,ai_draft,train
+ordered curry 150k,Food,ai_draft,train
+curry 80k,Food,ai_draft,train
+burger and fries 18k,Food,ai_draft,train
+burger and fries 8000,Food,ai_draft,train
+burger and fries 5000,Food,ai_draft,train
+в магазине таблетки 30000,Health,ai_draft,train
+заказал таблетки 45000,Health,ai_draft,train
+таблетки 8k,Health,ai_draft,train
+купил таблетка 25k,Health,ai_draft,train
+в магазине таблетка 20000,Health,ai_draft,train
+в магазине таблетка 5000,Health,ai_draft,train
+купил лекарство 3000,Health,ai_draft,train
+купил лекарство 120k,Health,ai_draft,train
+лекарство 5000,Health,ai_draft,train
+купил лекарства 18k,Health,ai_draft,train
+лекарства 10000,Health,ai_draft,train
+купил лекарства 20k,Health,ai_draft,train
+витамины 30k,Health,ai_draft,train
+витамины 25000,Health,ai_draft,train
+заказал антибиотик 25000,Health,ai_draft,train
+антибиотик 8k,Health,ai_draft,train
+купил антибиотик 7000,Health,ai_draft,train
+обезболивающее,Health,ai_draft,train
+обезболивающее 120000,Health,ai_draft,train
+обезболивающее 40k,Health,ai_draft,train
+купил анальгин 7k,Health,ai_draft,train
+анальгин,Health,ai_draft,train
+заказал анальгин 60k,Health,ai_draft,train
+парацетамол 120000,Health,ai_draft,train
+парацетамол,Health,ai_draft,train
+в магазине парацетамол 60000,Health,ai_draft,train
+заказал ибупрофен 20000,Health,ai_draft,train
+ибупрофен 150000,Health,ai_draft,train
+ибупрофен 10k,Health,ai_draft,train
+аспирин 30k,Health,ai_draft,train
+в магазине аспирин 5000,Health,ai_draft,train
+купил аспирин 8000,Health,ai_draft,train
+нурофен 5000,Health,ai_draft,train
+нурофен,Health,ai_draft,train
+в магазине нурофен 80k,Health,ai_draft,train
+купил цитрамон 18000,Health,ai_draft,train
+цитрамон 60000,Health,ai_draft,train
+цитрамон,Health,ai_draft,train
+активированный уголь 5000,Health,ai_draft,train
+активированный уголь 45000,Health,ai_draft,train
+в магазине активированный уголь 80000,Health,ai_draft,train
+сироп от кашля,Health,ai_draft,train
+в магазине сироп от кашля 120000,Health,ai_draft,train
+в магазине сироп от кашля 8k,Health,ai_draft,train
+капли в нос 150000,Health,ai_draft,train
+купил капли в нос 15k,Health,ai_draft,train
+капли в нос,Health,ai_draft,train
+капли для глаз,Health,ai_draft,train
+капли для глаз 40000,Health,ai_draft,train
+купил капли для глаз 30k,Health,ai_draft,train
+купил мазь 25000,Health,ai_draft,train
+купил мазь 120000,Health,ai_draft,train
+купил мазь 150000,Health,ai_draft,train
+пластырь 18k,Health,ai_draft,train
+заказал пластырь 80000,Health,ai_draft,train
+пластырь 18000,Health,ai_draft,train
+заказал бинт 30000,Health,ai_draft,train
+бинт 60k,Health,ai_draft,train
+бинт 7000,Health,ai_draft,train
+купил йод 25k,Health,ai_draft,train
+купил йод 5000,Health,ai_draft,train
+йод 45000,Health,ai_draft,train
+в магазине перекись 30k,Health,ai_draft,train
+перекись 20000,Health,ai_draft,train
+перекись 3k,Health,ai_draft,train
+заказал градусник 30000,Health,ai_draft,train
+градусник 30000,Health,ai_draft,train
+градусник 12000,Health,ai_draft,train
+тонометр 60k,Health,ai_draft,train
+тонометр,Health,ai_draft,train
+заказал медицинская маска 80000,Health,ai_draft,train
+медицинская маска,Health,ai_draft,train
+купил медицинская маска 5000,Health,ai_draft,train
+анализы,Health,ai_draft,train
+анализы 40k,Health,ai_draft,train
+анализы 10k,Health,ai_draft,train
+заказал анализ крови 3000,Health,ai_draft,train
+в магазине анализ крови 45k,Health,ai_draft,train
+в магазине анализ крови 18k,Health,ai_draft,train
+узи 7000,Health,ai_draft,train
+узи 3000,Health,ai_draft,train
+в магазине мрт 25k,Health,ai_draft,train
+в магазине мрт 40k,Health,ai_draft,train
+мрт 120k,Health,ai_draft,train
+заказал рентген 25000,Health,ai_draft,train
+рентген 18000,Health,ai_draft,train
+заказал флюорография 30k,Health,ai_draft,train
+флюорография 80000,Health,ai_draft,train
+флюорография 12000,Health,ai_draft,train
+в магазине врач 40k,Health,ai_draft,train
+врач 120000,Health,ai_draft,train
+в магазине приём врача 7000,Health,ai_draft,train
+приём врача 8k,Health,ai_draft,train
+приём врача,Health,ai_draft,train
+купил стоматолог 45000,Health,ai_draft,train
+купил стоматолог 3000,Health,ai_draft,train
+стоматолог 5k,Health,ai_draft,train
+пломба 5000,Health,ai_draft,train
+пломба 3k,Health,ai_draft,train
+пломба 18k,Health,ai_draft,train
+терапевт 3k,Health,ai_draft,train
+заказал терапевт 12k,Health,ai_draft,train
+терапевт 8000,Health,ai_draft,train
+педиатр 25000,Health,ai_draft,train
+заказал педиатр 80000,Health,ai_draft,train
+купил педиатр 40000,Health,ai_draft,train
+купил невролог 150000,Health,ai_draft,train
+невролог 25000,Health,ai_draft,train
+купил невролог 5000,Health,ai_draft,train
+окулист 150k,Health,ai_draft,train
+заказал окулист 80k,Health,ai_draft,train
+купил окулист 7000,Health,ai_draft,train
+кардиолог 15000,Health,ai_draft,train
+кардиолог,Health,ai_draft,train
+кардиолог 60000,Health,ai_draft,train
+гинеколог 25000,Health,ai_draft,train
+гинеколог 8000,Health,ai_draft,train
+купил гинеколог 8000,Health,ai_draft,train
+купил массаж 5000,Health,ai_draft,train
+массаж 80k,Health,ai_draft,train
+массаж 80000,Health,ai_draft,train
+заказал физиотерапия 3000,Health,ai_draft,train
+в магазине физиотерапия 15000,Health,ai_draft,train
+физиотерапия,Health,ai_draft,train
+капельница 12000,Health,ai_draft,train
+в магазине капельница 12k,Health,ai_draft,train
+в магазине капельница 18k,Health,ai_draft,train
+прививка,Health,ai_draft,train
+прививка 15000,Health,ai_draft,train
+купил больница 30k,Health,ai_draft,train
+в магазине больница 12k,Health,ai_draft,train
+заказал больница 3000,Health,ai_draft,train
+поликлиника 45k,Health,ai_draft,train
+в магазине поликлиника 12000,Health,ai_draft,train
+поликлиника 18000,Health,ai_draft,train
+скорая 7000,Health,ai_draft,train
+в магазине скорая 18000,Health,ai_draft,train
+в магазине скорая 8000,Health,ai_draft,train
+аптека 120000,Health,ai_draft,train
+аптека,Health,ai_draft,train
+купил аптека 8000,Health,ai_draft,train
+очки 3k,Health,ai_draft,train
+очки 30000,Health,ai_draft,train
+очки,Health,ai_draft,train
+заказал линзы 12k,Health,ai_draft,train
+купил линзы 18000,Health,ai_draft,train
+в магазине линзы 5000,Health,ai_draft,train
+бад 10k,Health,ai_draft,train
+бад 60000,Health,ai_draft,train
+бад 40000,Health,ai_draft,train
+от температуры 10k,Health,ai_draft,train
+от температуры 3k,Health,ai_draft,train
+купил от температуры 10000,Health,ai_draft,train
+от головной боли 30000,Health,ai_draft,train
+от головной боли 8k,Health,ai_draft,train
+от головной боли 80000,Health,ai_draft,train
+от простуды 150k,Health,ai_draft,train
+от простуды,Health,ai_draft,train
+купил от простуды 60k,Health,ai_draft,train
+в магазине средство от аллергии 150000,Health,ai_draft,train
+купил средство от аллергии 25000,Health,ai_draft,train
+средство от аллергии 15k,Health,ai_draft,train
+купил жаропонижающее 45k,Health,ai_draft,train
+в магазине жаропонижающее 10k,Health,ai_draft,train
+в магазине жаропонижающее 40000,Health,ai_draft,train
+спрей для горла 20k,Health,ai_draft,train
+спрей для горла 8k,Health,ai_draft,train
+спрей для горла 20000,Health,ai_draft,train
+леденцы от кашля 60k,Health,ai_draft,train
+в магазине леденцы от кашля 20k,Health,ai_draft,train
+в магазине леденцы от кашля 20000,Health,ai_draft,train
+антисептик,Health,ai_draft,train
+заказал антисептик 7k,Health,ai_draft,train
+в магазине антисептик 5000,Health,ai_draft,train
+аптечка 15k,Health,ai_draft,train
+купил аптечка 15k,Health,ai_draft,train
+аптечка 20k,Health,ai_draft,train
+в магазине лечение зубов 15000,Health,ai_draft,train
+лечение зубов 45000,Health,ai_draft,train
+в магазине лечение зубов 3000,Health,ai_draft,train
+психолог,Health,ai_draft,train
+психолог 120000,Health,ai_draft,train
+тренер 60k,Health,ai_draft,train
+тренер 80000,Health,ai_draft,train
+купил тренер 20k,Health,ai_draft,train
+абонемент в зал 30000,Health,ai_draft,train
+заказал абонемент в зал 10k,Health,ai_draft,train
+абонемент в зал,Health,ai_draft,train
+tabletka 60000,Health,ai_draft,train
+oldim tabletka 15000,Health,ai_draft,train
+tabletka 5k,Health,ai_draft,train
+tabletkalar,Health,ai_draft,train
+tabletkalar 20000,Health,ai_draft,train
+dori 8000,Health,ai_draft,train
+dori 120k,Health,ai_draft,train
+dori,Health,ai_draft,train
+dorilar 12000,Health,ai_draft,train
+dorilar 40000,Health,ai_draft,train
+dorilar 60000,Health,ai_draft,train
+dorixona 5000,Health,ai_draft,train
+dorixona 80k,Health,ai_draft,train
+sotib oldim dorixona 15000,Health,ai_draft,train
+apteka 120000,Health,ai_draft,train
+apteka 150k,Health,ai_draft,train
+apteka,Health,ai_draft,train
+vitamin,Health,ai_draft,train
+vitamin 25000,Health,ai_draft,train
+oldim vitamin 60k,Health,ai_draft,train
+sotib oldim vitaminlar 45000,Health,ai_draft,train
+vitaminlar 8000,Health,ai_draft,train
+oldim vitaminlar 7k,Health,ai_draft,train
+oldim shifokor 60000,Health,ai_draft,train
+shifokor 80k,Health,ai_draft,train
+sotib oldim shifokor 15000,Health,ai_draft,train
+vrach,Health,ai_draft,train
+vrach 10k,Health,ai_draft,train
+shifoxona 10k,Health,ai_draft,train
+shifoxona 5k,Health,ai_draft,train
+shifoxona 10000,Health,ai_draft,train
+kasalxona 5k,Health,ai_draft,train
+kasalxona 5000,Health,ai_draft,train
+sotib oldim kasalxona 25k,Health,ai_draft,train
+poliklinika 7000,Health,ai_draft,train
+sotib oldim poliklinika 12k,Health,ai_draft,train
+poliklinika,Health,ai_draft,train
+tish shifokori 150k,Health,ai_draft,train
+tish shifokori,Health,ai_draft,train
+oldim tish shifokori 25k,Health,ai_draft,train
+oldim tish davolash 30k,Health,ai_draft,train
+tish davolash 18k,Health,ai_draft,train
+tish davolash 80000,Health,ai_draft,train
+ukol,Health,ai_draft,train
+sotib oldim ukol 120000,Health,ai_draft,train
+sirop 7k,Health,ai_draft,train
+oldim sirop 18k,Health,ai_draft,train
+sirop,Health,ai_draft,train
+oldim malham 60000,Health,ai_draft,train
+malham 60k,Health,ai_draft,train
+malham,Health,ai_draft,train
+sotib oldim plastir 40000,Health,ai_draft,train
+plastir 25000,Health,ai_draft,train
+plastir 20000,Health,ai_draft,train
+bint 12k,Health,ai_draft,train
+bint 10000,Health,ai_draft,train
+bint 20000,Health,ai_draft,train
+termometr 40000,Health,ai_draft,train
+termometr 60k,Health,ai_draft,train
+sotib oldim termometr 3k,Health,ai_draft,train
+tonometr 120k,Health,ai_draft,train
+tonometr,Health,ai_draft,train
+tonometr 3k,Health,ai_draft,train
+oldim tahlil 120k,Health,ai_draft,train
+oldim tahlil 60000,Health,ai_draft,train
+tahlil 40000,Health,ai_draft,train
+oldim qon tahlili 8k,Health,ai_draft,train
+qon tahlili 12000,Health,ai_draft,train
+oldim qon tahlili 7k,Health,ai_draft,train
+uzi 25k,Health,ai_draft,train
+uzi 7000,Health,ai_draft,train
+sotib oldim uzi 10k,Health,ai_draft,train
+mrt 150000,Health,ai_draft,train
+oldim mrt 80000,Health,ai_draft,train
+mrt 12k,Health,ai_draft,train
+rentgen,Health,ai_draft,train
+oldim rentgen 20000,Health,ai_draft,train
+massaj 60000,Health,ai_draft,train
+sotib oldim massaj 7k,Health,ai_draft,train
+massaj,Health,ai_draft,train
+oldim ko'zoynak 12000,Health,ai_draft,train
+ko'zoynak 60000,Health,ai_draft,train
+ko'zoynak,Health,ai_draft,train
+linza,Health,ai_draft,train
+oldim linza 10000,Health,ai_draft,train
+oldim linza 120000,Health,ai_draft,train
+emlash 45k,Health,ai_draft,train
+sotib oldim emlash 12000,Health,ai_draft,train
+emlash 8k,Health,ai_draft,train
+tez yordam 7000,Health,ai_draft,train
+tez yordam 40000,Health,ai_draft,train
+oldim tez yordam 40000,Health,ai_draft,train
+bosh og'rig'i dorisi 80k,Health,ai_draft,train
+oldim bosh og'rig'i dorisi 30000,Health,ai_draft,train
+bosh og'rig'i dorisi 5000,Health,ai_draft,train
+shamollash dorisi 5000,Health,ai_draft,train
+shamollash dorisi,Health,ai_draft,train
+shamollash dorisi 40000,Health,ai_draft,train
+antibiotik,Health,ai_draft,train
+antibiotik 25k,Health,ai_draft,train
+oldim og'riq qoldiruvchi 45k,Health,ai_draft,train
+og'riq qoldiruvchi 30000,Health,ai_draft,train
+og'riq qoldiruvchi 12000,Health,ai_draft,train
+sotib oldim tomchi 30000,Health,ai_draft,train
+tomchi 5000,Health,ai_draft,train
+tomchi 120000,Health,ai_draft,train
+burun tomchisi 7k,Health,ai_draft,train
+oldim burun tomchisi 8k,Health,ai_draft,train
+burun tomchisi 15k,Health,ai_draft,train
+yo'tal sirobi,Health,ai_draft,train
+sotib oldim yo'tal sirobi 7000,Health,ai_draft,train
+yo'tal sirobi 7000,Health,ai_draft,train
+oldim isitma dorisi 5000,Health,ai_draft,train
+isitma dorisi 60000,Health,ai_draft,train
+oldim isitma dorisi 60000,Health,ai_draft,train
+sotib oldim allergiya dorisi 30000,Health,ai_draft,train
+allergiya dorisi 5k,Health,ai_draft,train
+oldim allergiya dorisi 25000,Health,ai_draft,train
+oldim davolanish 25k,Health,ai_draft,train
+davolanish,Health,ai_draft,train
+davolanish 120000,Health,ai_draft,train
+davolash,Health,ai_draft,train
+davolash 25k,Health,ai_draft,train
+davolash 3000,Health,ai_draft,train
+davolanish uchun 40000,Health,ai_draft,train
+oldim davolanish uchun 12000,Health,ai_draft,train
+sotib oldim davolanish uchun 120000,Health,ai_draft,train
+kasal 150000,Health,ai_draft,train
+kasal 25000,Health,ai_draft,train
+oldim kasal 150000,Health,ai_draft,train
+og'riq 5000,Health,ai_draft,train
+sotib oldim og'riq 3000,Health,ai_draft,train
+oldim og'riq 20k,Health,ai_draft,train
+sotib oldim dori darmon 8k,Health,ai_draft,train
+sotib oldim dori darmon 3k,Health,ai_draft,train
+sotib oldim dori darmon 20000,Health,ai_draft,train
+sotib oldim vrachga borish 5000,Health,ai_draft,train
+oldim vrachga borish 7000,Health,ai_draft,train
+vrachga borish 30k,Health,ai_draft,train
+terapevt,Health,ai_draft,train
+sotib oldim terapevt 8000,Health,ai_draft,train
+oldim psixolog 8k,Health,ai_draft,train
+sotib oldim psixolog 150000,Health,ai_draft,train
+psixolog 25000,Health,ai_draft,train
+ordered pills 18k,Health,ai_draft,train
+bought pills 40k,Health,ai_draft,train
+pills 10000,Health,ai_draft,train
+tablets 18000,Health,ai_draft,train
+tablets 20000,Health,ai_draft,train
+tablets,Health,ai_draft,train
+ordered medicine 120k,Health,ai_draft,train
+ordered medicine 20000,Health,ai_draft,train
+medicine 10k,Health,ai_draft,train
+medication 12k,Health,ai_draft,train
+medication 5000,Health,ai_draft,train
+medication 7000,Health,ai_draft,train
+bought painkillers 5000,Health,ai_draft,train
+bought ibuprofen 15k,Health,ai_draft,train
+ibuprofen 5000,Health,ai_draft,train
+bought ibuprofen 45000,Health,ai_draft,train
+paracetamol 80000,Health,ai_draft,train
+ordered paracetamol 8k,Health,ai_draft,train
+paracetamol,Health,ai_draft,train
+aspirin 18k,Health,ai_draft,train
+bought aspirin 10000,Health,ai_draft,train
+ordered aspirin 12k,Health,ai_draft,train
+antibiotics 7k,Health,ai_draft,train
+antibiotics 5000,Health,ai_draft,train
+bought antibiotics 120000,Health,ai_draft,train
+bought vitamins 80000,Health,ai_draft,train
+ordered vitamins 12000,Health,ai_draft,train
+vitamins 3k,Health,ai_draft,train
+bought supplements 15000,Health,ai_draft,train
+supplements 80000,Health,ai_draft,train
+ordered supplements 30k,Health,ai_draft,train
+cough syrup,Health,ai_draft,train
+cough syrup 20000,Health,ai_draft,train
+cough syrup 25000,Health,ai_draft,train
+nasal spray 150000,Health,ai_draft,train
+nasal spray 30000,Health,ai_draft,train
+nasal spray 150k,Health,ai_draft,train
+eye drops 150k,Health,ai_draft,train
+eye drops 30000,Health,ai_draft,train
+ordered eye drops 20000,Health,ai_draft,train
+bought ointment 40k,Health,ai_draft,train
+ordered ointment 10k,Health,ai_draft,train
+ointment 40k,Health,ai_draft,train
+band aid 12000,Health,ai_draft,train
+band aid,Health,ai_draft,train
+bought band aid 10000,Health,ai_draft,train
+ordered bandage 20000,Health,ai_draft,train
+bought bandage 7000,Health,ai_draft,train
+bandage 12k,Health,ai_draft,train
+bought thermometer 30000,Health,ai_draft,train
+thermometer 40000,Health,ai_draft,train
+thermometer 120000,Health,ai_draft,train
+blood pressure monitor 18000,Health,ai_draft,train
+blood pressure monitor 5000,Health,ai_draft,train
+bought blood pressure monitor 3000,Health,ai_draft,train
+blood test 150000,Health,ai_draft,train
+blood test 30k,Health,ai_draft,train
+blood test 10000,Health,ai_draft,train
+x ray 25k,Health,ai_draft,train
+bought x ray 40k,Health,ai_draft,train
+x ray 8000,Health,ai_draft,train
+ordered mri 120000,Health,ai_draft,train
+mri 30000,Health,ai_draft,train
+mri 20k,Health,ai_draft,train
+ultrasound,Health,ai_draft,train
+ultrasound 120000,Health,ai_draft,train
+doctor visit 30k,Health,ai_draft,train
+ordered doctor visit 60000,Health,ai_draft,train
+doctor visit 150000,Health,ai_draft,train
+doctor 18k,Health,ai_draft,train
+bought doctor 8k,Health,ai_draft,train
+dentist 40k,Health,ai_draft,train
+dentist,Health,ai_draft,train
+dentist 3k,Health,ai_draft,train
+filling 5k,Health,ai_draft,train
+filling 18000,Health,ai_draft,train
+therapist 80000,Health,ai_draft,train
+bought therapist 20000,Health,ai_draft,train
+bought therapist 18000,Health,ai_draft,train
+bought eye doctor 18k,Health,ai_draft,train
+eye doctor,Health,ai_draft,train
+eye doctor 7000,Health,ai_draft,train
+bought physiotherapy 5000,Health,ai_draft,train
+physiotherapy,Health,ai_draft,train
+bought physiotherapy 45k,Health,ai_draft,train
+bought massage 15000,Health,ai_draft,train
+bought massage 7k,Health,ai_draft,train
+ordered massage 120000,Health,ai_draft,train
+vaccine,Health,ai_draft,train
+vaccine 25k,Health,ai_draft,train
+ordered hospital 10000,Health,ai_draft,train
+hospital 45000,Health,ai_draft,train
+hospital 120k,Health,ai_draft,train
+clinic 30k,Health,ai_draft,train
+bought clinic 80000,Health,ai_draft,train
+clinic 25k,Health,ai_draft,train
+ambulance 15k,Health,ai_draft,train
+ordered ambulance 7000,Health,ai_draft,train
+ambulance 7k,Health,ai_draft,train
+pharmacy 60000,Health,ai_draft,train
+pharmacy 45000,Health,ai_draft,train
+pharmacy 8000,Health,ai_draft,train
+glasses 80000,Health,ai_draft,train
+glasses,Health,ai_draft,train
+bought glasses 8k,Health,ai_draft,train
+contact lenses,Health,ai_draft,train
+first aid kit 20000,Health,ai_draft,train
+ordered first aid kit 5000,Health,ai_draft,train
+bought first aid kit 8k,Health,ai_draft,train
+face mask 12000,Health,ai_draft,train
+face mask 60000,Health,ai_draft,train
+face mask 15000,Health,ai_draft,train
+allergy pills 45k,Health,ai_draft,train
+allergy pills 30k,Health,ai_draft,train
+allergy pills 150k,Health,ai_draft,train
+ordered fever medicine 25k,Health,ai_draft,train
+fever medicine 15000,Health,ai_draft,train
+ordered fever medicine 3k,Health,ai_draft,train
+throat spray 25000,Health,ai_draft,train
+ordered throat spray 18k,Health,ai_draft,train
+throat spray,Health,ai_draft,train
+cold medicine 80k,Health,ai_draft,train
+cold medicine 12000,Health,ai_draft,train
+cold medicine 18000,Health,ai_draft,train
+antiseptic 45000,Health,ai_draft,train
+antiseptic 45k,Health,ai_draft,train
+antiseptic 3k,Health,ai_draft,train
+bought checkup 10000,Health,ai_draft,train
+ordered checkup 5k,Health,ai_draft,train
+ordered checkup 18k,Health,ai_draft,train
+prescription,Health,ai_draft,train
+prescription 25000,Health,ai_draft,train
+ordered prescription 80000,Health,ai_draft,train
+ordered psychologist 7k,Health,ai_draft,train
+psychologist 3k,Health,ai_draft,train
+psychologist 150k,Health,ai_draft,train
+ordered gym membership 120000,Health,ai_draft,train
+gym membership 150000,Health,ai_draft,train
+ordered gym membership 15k,Health,ai_draft,train
