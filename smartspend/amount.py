@@ -1,19 +1,25 @@
 """parse_amount: достаёт сумму из текста расхода."""
 import re
 
-_NUM = re.compile(r"(?<![\w.,])(\d{1,3}(?:[  ,]\d{3})+|\d+)(?:[.,](\d{1,2}))?(?:(?=\s*[kк]\b)|(?!\w))")
-_K = re.compile(r"\s*[kк]\b", re.IGNORECASE)
+_UNIT = r"(?:[kк]|ming|тыс|млн|mln)"
+_NUM = re.compile(
+    r"(?<![\w.,])(\d{1,3}(?:[  ,]\d{3})+|\d+)(?:[.,](\d{1,2}))?"
+    rf"(?:(?=\s*{_UNIT}(?![\w]))|(?!\w))", re.IGNORECASE)
+_UNIT_AT = re.compile(rf"\s*({_UNIT})(?![\w])", re.IGNORECASE)
+_MULT = {"k": 1e3, "к": 1e3, "ming": 1e3, "тыс": 1e3, "млн": 1e6, "mln": 1e6}
+MAX_AMOUNT = 1e12
 
 
 def parse_amount(text):
-    """'такси 15000' -> 15000.0; '15 000' -> 15000.0; '5k' -> 5000.0; нет суммы -> None.
-    Если чисел несколько, берётся последнее (обычно сумма стоит в конце)."""
+    """'такси 15000' -> 15000.0; '15 000' -> 15000.0; '5k'/'5к'/'5 ming'/'5 тыс' -> 5000.0; '2 млн' -> 2000000.0;
+    нет суммы (или она абсурдно большая) -> None. Если чисел несколько, берётся последнее."""
     text = text or ""
     found = None
     for m in _NUM.finditer(text):
         whole = re.sub(r"[  ,]", "", m.group(1))
         value = float(whole + ("." + m.group(2) if m.group(2) else ""))
-        if _K.match(text, m.end()):
-            value *= 1000
-        found = value
+        u = _UNIT_AT.match(text, m.end())
+        if u:
+            value *= _MULT[u.group(1).lower()]
+        found = value if 0 < value <= MAX_AMOUNT else found
     return found

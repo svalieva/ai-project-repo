@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from flask import Flask, render_template, request, session  # noqa: E402
+from flask import Flask, redirect, render_template, request, session, url_for  # noqa: E402
 
 from smartspend.amount import parse_amount  # noqa: E402
 from smartspend.model import load_model, predict  # noqa: E402
@@ -52,18 +52,32 @@ def create_app(model=None, stub=None):
         model, stub = get_model()
     app.config.update(MODEL=model, IS_STUB=bool(stub))
 
+    @app.template_filter("money")
+    def money(v):
+        v = float(v)
+        txt = f"{v:,.0f}" if v == int(v) else f"{v:,.2f}"
+        return txt.replace(",", " ")
+
+    @app.template_filter("pct")
+    def pct(p):
+        """Не показываем «100%» и «0%»: модель не бывает абсолютно уверена."""
+        n = round(p * 100)
+        return "99%+" if n >= 100 else "<1%" if n < 1 else f"{n}%"
+
     @app.route("/", methods=["GET", "POST"])
     def index():
-        result, text = None, ""
-        if request.method == "POST":
+        if request.method == "POST":  # POST -> redirect -> GET: обновление страницы не шлёт форму повторно
             text = request.form.get("text", "")
             result = analyze(app.config["MODEL"], text)
             if "error" not in result:
                 hist = session.get("history", [])
-                hist.insert(0, {"text": text.strip(), "category": result["category"],
+                hist.insert(0, {"text": text.strip()[:80], "category": result["category"],
                                 "amount": result["amount"], "uncertain": result["uncertain"]})
                 session["history"] = hist[:HISTORY_SIZE]
-        return render_template("index.html", result=result, text=text, max_len=MAX_LEN,
+            session["last"] = {"text": text[:MAX_LEN + 50], "result": result}
+            return redirect(url_for("index"))
+        last = session.pop("last", None) or {}
+        return render_template("index.html", result=last.get("result"), text=last.get("text", ""), max_len=MAX_LEN,
                                history=session.get("history", []), is_stub=app.config["IS_STUB"],
                                threshold=int(THRESHOLD * 100))
 
