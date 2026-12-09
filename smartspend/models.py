@@ -1,179 +1,280 @@
-"""Модели, написанные с нуля (NumPy + стандартная библиотека). Готовых классификаторов нет.
-Общий интерфейс: fit(texts, labels), predict_proba(text) -> список из 6 вероятностей (порядок CATEGORIES)."""
-from collections import Counter
+"""All models, written from scratch. Only NumPy and the standard library.
 
+Every model has the same interface:
+    fit(token_docs, y, val=None)  y = list of class indices
+    predict_proba(token_docs) -> (n_docs, n_classes) array of probabilities
+"""
 import numpy as np
 
 from . import CATEGORIES
-from .text import clean
+from .features import Vectorizer, tokenize
 
-K = len(CATEGORIES)
-IDX = {c: i for i, c in enumerate(CATEGORIES)}
-
-
-def _y(labels):
-    return np.array([IDX[c] for c in labels])
+N_CLASSES = len(CATEGORIES)
 
 
-def class_weights(y):
-    """Вес примера = n / (K * число примеров его класса): редкие категории не тонут среди частых."""
-    cnt = np.bincount(y, minlength=K).astype(float)
-    return len(y) / (K * np.maximum(cnt, 1))[y]
+def softmax(Z):
+    Z = Z - Z.max(axis=1, keepdims=True)   # stability: avoid exp overflow
+    E = np.exp(Z)
+    return E / E.sum(axis=1, keepdims=True)
 
 
-def softmax(z):
-    z = z - z.max(axis=1, keepdims=True)
-    e = np.exp(z)
-    return e / e.sum(axis=1, keepdims=True)
+def cross_entropy(P, y):
+    return float(-np.mean(np.log(P[np.arange(len(y)), y] + 1e-12)))
 
 
+def balanced_weights(y, k=N_CLASSES):
+    """Per-example weights n / (k * count(class)): every class gets the same total weight,
+    so a big class (e.g. Food) does not drown the small ones during training."""
+    counts = np.bincount(y, minlength=k).astype(float)
+    w = len(y) / (k * np.maximum(counts, 1))
+    return w[y]
+
+
+def one_hot(y, k=N_CLASSES):
+    Y = np.zeros((len(y), k))
+    Y[np.arange(len(y)), y] = 1
+    return Y
+
+
+# ---------------------------------------------------------------- baseline
 class MajorityBaseline:
-    """Всегда самая частая категория обучающей выборки."""
-    vocab = None
+    """Always answers the most frequent class in the training data."""
 
-    def fit(self, texts, labels):
-        self.top = IDX[Counter(labels).most_common(1)[0][0]]
+    def fit(self, docs, y, val=None):
+        counts = np.bincount(y, minlength=N_CLASSES)
+        self.p = counts / counts.sum()
         return self
 
-    def predict_proba(self, text):
-        return [1.0 if i == self.top else 0.0 for i in range(K)]
+    def predict_proba(self, docs):
+        P = np.zeros((len(docs), N_CLASSES))
+        P[:, int(np.argmax(self.p))] = 1.0
+        return P
 
 
-RULES = {  # словарь, составленный вручную
-    "Food": "еда обед ужин завтрак кофе капучино чай пицца бургер шаурма хлеб молоко мясо овощи фрукты продукты кафе ресторан плов самса лагман манты сок вода мороженое торт сладости перекус суши шашлык lunch dinner breakfast coffee pizza burger groceries snacks food ovqat tushlik choy kafe non",
-    "Transport": "такси метро автобус маршрутка бензин заправка проезд парковка билет поезд самолёт электричка каршеринг самокат uber taxi bus fuel gas parking train metro taksi benzin avtobus",
-    "Study": "книга учебник тетрадь ручки канцелярия печать ксерокс курс курсы репетитор экзамен лекция семестр контракт udemy coursera ielts textbook notebook printing tuition exam course kitob daftar kurs",
-    "Health": "аптека лекарство таблетки витамины врач стоматолог анализы массаж спортзал фитнес бассейн йога очки прививка больница pharmacy medicine doctor dentist gym vitamins clinic dori shifokor apteka",
-    "Entertainment": "кино netflix spotify steam игра игры боулинг караоке концерт театр музей квест аквапарк клуб вечеринка экскурсия поездка отель cinema movie game concert trip theatre karaoke party kino konsert teatr",
-    "Other": "подарок одежда футболка кроссовки куртка телефон интернет связь аренда ремонт мебель стрижка маникюр цветы налог штраф комиссия gift clothes rent haircut utilities shoes flowers sovg'a kiyim ijara",
+# ---------------------------------------------------------------- rules
+KEYWORDS = {
+    "Food": ["еда", "обед", "ужин", "завтрак", "кафе", "ресторан", "продукт", "хлеб",
+             "молок", "кофе", "чай", "пицц", "бургер", "плов", "самс", "шаурм",
+             "магазин", "супермаркет", "korzinka", "makro", "фрукт", "овощ", "мяс",
+             "ovqat", "non", "tushlik", "nonushta", "kechki", "choy", "qahva", "osh",
+             "food", "lunch", "dinner", "breakfast", "coffee", "groceries", "snack",
+             "evos", "kfc", "lavash", "вода", "suv"],
+    "Transport": ["такси", "taksi", "taxi", "yandex", "яндекс", "метро", "metro",
+                  "автобус", "avtobus", "bus", "бензин", "benzin", "fuel", "газ",
+                  "заправк", "проезд", "маршрутк", "поезд", "poyezd", "train",
+                  "самолет", "билет на", "парковк", "uber", "mytaxi", "transport",
+                  "yo'l", "проездной", "карта метро"],
+    "Study": ["книг", "kitob", "book", "учебник", "тетрад", "daftar", "ручк", "ruchka",
+              "курс", "kurs", "course", "контракт", "kontrakt", "tuition", "печать",
+              "распечат", "print", "принтер", "ксерокс", "репетитор", "repetitor",
+              "udemy", "coursera", "экзамен", "imtihon", "exam", "ielts", "учеб",
+              "o'qish", "university", "universitet", "канцеляр", "notebook"],
+    "Health": ["аптек", "apteka", "pharmacy", "лекарств", "dori", "medicine", "врач",
+               "shifokor", "doctor", "больниц", "kasalxona", "hospital", "клиник",
+               "klinika", "clinic", "стоматолог", "tish", "dentist", "анализ", "tahlil",
+               "витамин", "vitamin", "таблет", "tabletka", "pills", "спортзал", "gym",
+               "zal", "массаж", "очки", "линз"],
+    "Entertainment": ["кино", "kino", "cinema", "movie", "фильм", "концерт", "konsert",
+                      "concert", "игр", "o'yin", "game", "steam", "playstation",
+                      "netflix", "spotify", "подписк", "obuna", "subscription", "клуб",
+                      "боулинг", "bowling", "караоке", "karaoke", "театр", "teatr",
+                      "парк", "park", "аттракцион", "вечеринк", "party", "музей"],
 }
-_RULE_INDEX = {w: IDX[c] for c, ws in RULES.items() for w in ws.split()}
 
 
-class RulesModel:
-    """Правила по ключевым словам: без обучения. Нет совпадений -> Other."""
-    vocab = set(_RULE_INDEX)
+class KeywordRules:
+    """Hand-written dictionary. A word matches if it starts with a keyword
+    (so 'аптеке', 'аптека' both match 'аптек'). Most matches wins; no match -> Other."""
 
-    def fit(self, texts, labels):
-        return self
+    def __init__(self, keywords=KEYWORDS):
+        self.keywords = keywords
 
-    def predict_proba(self, text):
-        score = np.zeros(K)
-        for w in clean(text):
-            if w in _RULE_INDEX:
-                score[_RULE_INDEX[w]] += 1
-        if score.sum() == 0:
-            score[IDX["Other"]] = 1
-        return list(0.9 * score / score.sum() + 0.1 / K)
+    def fit(self, docs, y, val=None):
+        return self   # nothing to learn
+
+    def predict_proba(self, docs):
+        other = CATEGORIES.index("Other")
+        P = np.zeros((len(docs), N_CLASSES))
+        for r, words in enumerate(docs):
+            text = " ".join(words)
+            scores = np.zeros(N_CLASSES)
+            for c, kws in self.keywords.items():
+                ci = CATEGORIES.index(c)
+                for kw in kws:
+                    if " " in kw:
+                        scores[ci] += kw in text
+                    else:
+                        scores[ci] += sum(w.startswith(kw) for w in words)
+            if scores.max() == 0:
+                P[r, other] = 1.0
+            else:
+                P[r] = scores / scores.sum()
+        return P
 
 
+# ---------------------------------------------------------------- naive bayes
 class NaiveBayes:
-    """Мультиномиальный наивный Байес: частоты признаков по категориям + сглаживание Лапласа."""
+    """Multinomial Naive Bayes with Laplace (add-alpha) smoothing.
 
-    def __init__(self, alpha=1.0):
+    P(class | words) is proportional to P(class) * product of P(word | class).
+    P(word | class) = (count(word, class) + alpha) / (total words in class + alpha * |V|)
+    We work with logarithms so the product of many small numbers does not underflow.
+    """
+
+    def __init__(self, alpha=1.0, min_count=1):
         self.alpha = alpha
+        self.min_count = min_count
 
-    def fit(self, X, labels):
-        y = _y(labels)
-        self.log_prior = np.full(K, -np.log(K))  # равные априорные вероятности: перекос классов в данных не влияет
-        counts = np.array([X[y == k].sum(axis=0) for k in range(K)]) + self.alpha
-        self.log_lik = np.log(counts / counts.sum(axis=1, keepdims=True))
+    def fit(self, docs, y, val=None):
+        self.vec = Vectorizer(min_count=self.min_count).fit(docs)
+        X = self.vec.counts(docs)
+        y = np.asarray(y)
+        class_counts = np.bincount(y, minlength=N_CLASSES)
+        # +1 so a class missing from train does not give log(0)
+        self.log_prior = np.log((class_counts + 1) / (class_counts.sum() + N_CLASSES))
+        word_counts = np.zeros((N_CLASSES, X.shape[1]))
+        for c in range(N_CLASSES):
+            word_counts[c] = X[y == c].sum(axis=0)
+        smoothed = word_counts + self.alpha
+        self.log_likelihood = np.log(smoothed / smoothed.sum(axis=1, keepdims=True))
         return self
 
-    def proba(self, X):
-        return softmax(X @ self.log_lik.T + self.log_prior)
+    def predict_proba(self, docs):
+        X = self.vec.counts(docs)
+        return softmax(X @ self.log_likelihood.T + self.log_prior)
 
 
+# ---------------------------------------------------------------- softmax regression
 class SoftmaxRegression:
-    """Мультиклассовая логистическая регрессия: градиентный спуск, L2, ранняя остановка по val."""
+    """Multiclass logistic regression on TF-IDF, trained with full-batch gradient descent.
 
-    def __init__(self, lr=1.0, epochs=300, l2=1e-4):
-        self.lr, self.epochs, self.l2 = lr, epochs, l2
+    scores = X W + b ; P = softmax(scores) ; loss = cross-entropy + l2/2 * |W|^2
+    gradient: dW = X^T (P - Y) / n + l2 * W ,  db = mean(P - Y)
+    Keeps the weights from the epoch with the lowest validation loss (early stopping).
+    class_weight=True multiplies each example's gradient by its class weight.
+    """
 
-    def fit(self, X, labels, Xval=None, val_labels=None):
-        y = _y(labels)
-        Y = np.eye(K)[y]
-        sw = class_weights(y)[:, None]
-        self.W, self.b = np.zeros((X.shape[1], K)), np.zeros(K)
-        best, self.curve = (np.inf, self.W.copy(), self.b.copy()), []
-        for ep in range(self.epochs):
-            P = softmax(X @ self.W + self.b)
-            G = (P - Y) * sw / len(y)
-            self.W -= self.lr * (X.T @ G + self.l2 * self.W)
-            self.b -= self.lr * G.sum(axis=0)
-            tr = -np.log(P[np.arange(len(y)), y] + 1e-12).mean()
-            if Xval is not None:
-                Pv = softmax(Xval @ self.W + self.b)
-                vl = -np.log(Pv[np.arange(len(val_labels)), _y(val_labels)] + 1e-12).mean()
-                self.curve.append((ep, tr, vl))
-                if vl < best[0]:
-                    best = (vl, self.W.copy(), self.b.copy())
-        if Xval is not None:
-            _, self.W, self.b = best  # веса с минимальной ошибкой на val
+    def __init__(self, lr=1.0, l2=1e-4, epochs=400, min_count=1, seed=42, class_weight=False):
+        self.lr, self.l2, self.epochs = lr, l2, epochs
+        self.min_count, self.seed = min_count, seed
+        self.class_weight = class_weight
+
+    def fit(self, docs, y, val=None):
+        self.vec = Vectorizer(min_count=self.min_count, tfidf=True).fit(docs)
+        X, y = self.vec.transform(docs), np.asarray(y)
+        Y = one_hot(y)
+        rng = np.random.default_rng(self.seed)
+        W = rng.normal(0, 0.01, (X.shape[1], N_CLASSES))
+        b = np.zeros(N_CLASSES)
+        sw = balanced_weights(y) if self.class_weight else np.ones(len(y))
+        Xv = yv = None
+        if val is not None:
+            Xv, yv = self.vec.transform(val[0]), np.asarray(val[1])
+        self.curve = []
+        best = (np.inf, W.copy(), b.copy())
+        for epoch in range(self.epochs):
+            P = softmax(X @ W + b)
+            G = (P - Y) * sw[:, None] / len(y)
+            W -= self.lr * (X.T @ G + self.l2 * W)
+            b -= self.lr * G.sum(axis=0)
+            train_loss = cross_entropy(P, y) + 0.5 * self.l2 * float((W ** 2).sum())
+            val_loss = cross_entropy(softmax(Xv @ W + b), yv) if Xv is not None else np.nan
+            self.curve.append((epoch + 1, train_loss, val_loss))
+            if Xv is not None and val_loss < best[0]:
+                best = (val_loss, W.copy(), b.copy())
+        self.W, self.b = (best[1], best[2]) if Xv is not None else (W, b)
         return self
 
-    def proba(self, X):
-        return softmax(X @ self.W + self.b)
+    def predict_proba(self, docs):
+        return softmax(self.vec.transform(docs) @ self.W + self.b)
 
 
+# ---------------------------------------------------------------- neural network
 class MLP:
-    """Нейросеть: вход -> скрытый слой (ReLU) -> softmax. Обратное распространение вручную, мини-батчи."""
+    """One hidden layer neural network: TF-IDF -> Linear -> ReLU -> Linear -> softmax.
 
-    def __init__(self, hidden=64, lr=0.5, epochs=60, l2=1e-4, batch=32, seed=0):
-        self.hidden, self.lr, self.epochs, self.l2, self.batch, self.seed = hidden, lr, epochs, l2, batch, seed
+    Backpropagation by hand:
+        dZ2 = (P - Y) / n
+        dW2 = H^T dZ2            db2 = sum(dZ2)
+        dH  = dZ2 W2^T           dZ1 = dH * (Z1 > 0)     # ReLU derivative
+        dW1 = X^T dZ1            db1 = sum(dZ1)
+    Mini-batch gradient descent, early stopping on validation loss.
+    class_weight=True multiplies each example's gradient by its class weight.
+    """
+
+    def __init__(self, hidden=64, lr=0.5, l2=1e-4, epochs=60, batch=32,
+                 min_count=1, seed=42, class_weight=False):
+        self.class_weight = class_weight
+        self.hidden, self.lr, self.l2 = hidden, lr, l2
+        self.epochs, self.batch = epochs, batch
+        self.min_count, self.seed = min_count, seed
 
     def _forward(self, X):
-        H = np.maximum(0, X @ self.W1 + self.b1)
-        return H, softmax(H @ self.W2 + self.b2)
+        Z1 = X @ self.W1 + self.b1
+        H = np.maximum(Z1, 0)
+        return Z1, H, softmax(H @ self.W2 + self.b2)
 
-    def fit(self, X, labels, Xval=None, val_labels=None):
+    def fit(self, docs, y, val=None):
+        self.vec = Vectorizer(min_count=self.min_count, tfidf=True).fit(docs)
+        X, y = self.vec.transform(docs), np.asarray(y)
+        Y = one_hot(y)
+        sw = balanced_weights(y) if self.class_weight else np.ones(len(y))
         rng = np.random.default_rng(self.seed)
-        y = _y(labels)
-        sw = class_weights(y)
         d = X.shape[1]
-        self.W1 = rng.normal(0, np.sqrt(2 / d), (d, self.hidden))
+        self.W1 = rng.normal(0, np.sqrt(2.0 / d), (d, self.hidden))   # He init for ReLU
         self.b1 = np.zeros(self.hidden)
-        self.W2 = rng.normal(0, np.sqrt(2 / self.hidden), (self.hidden, K))
-        self.b2 = np.zeros(K)
-        best, self.curve = (np.inf, None), []
-        for ep in range(self.epochs):
+        self.W2 = rng.normal(0, np.sqrt(1.0 / self.hidden), (self.hidden, N_CLASSES))
+        self.b2 = np.zeros(N_CLASSES)
+        Xv = yv = None
+        if val is not None:
+            Xv, yv = self.vec.transform(val[0]), np.asarray(val[1])
+
+        self.curve = []
+        best = (np.inf, None)
+        for epoch in range(self.epochs):
             order = rng.permutation(len(y))
             for s in range(0, len(y), self.batch):
                 i = order[s:s + self.batch]
-                Xb, Yb = X[i], np.eye(K)[y[i]]
-                H, P = self._forward(Xb)
+                Xb, Yb = X[i], Y[i]
+                Z1, H, P = self._forward(Xb)
                 dZ2 = (P - Yb) * sw[i][:, None] / len(i)
-                dW2, db2 = H.T @ dZ2 + self.l2 * self.W2, dZ2.sum(axis=0)
-                dH = dZ2 @ self.W2.T
-                dH[H <= 0] = 0  # производная ReLU
-                dW1, db1 = Xb.T @ dH + self.l2 * self.W1, dH.sum(axis=0)
-                self.W1 -= self.lr * dW1
-                self.b1 -= self.lr * db1
-                self.W2 -= self.lr * dW2
-                self.b2 -= self.lr * db2
-            if Xval is not None:
-                Pv = self.proba(Xval)
-                vl = -np.log(Pv[np.arange(len(val_labels)), _y(val_labels)] + 1e-12).mean()
-                self.curve.append((ep, vl))
-                if vl < best[0]:
-                    best = (vl, [a.copy() for a in (self.W1, self.b1, self.W2, self.b2)])
+                dW2 = H.T @ dZ2 + self.l2 * self.W2
+                db2 = dZ2.sum(axis=0)
+                dZ1 = (dZ2 @ self.W2.T) * (Z1 > 0)
+                dW1 = Xb.T @ dZ1 + self.l2 * self.W1
+                db1 = dZ1.sum(axis=0)
+                self.W1 -= self.lr * dW1; self.b1 -= self.lr * db1
+                self.W2 -= self.lr * dW2; self.b2 -= self.lr * db2
+            train_loss = cross_entropy(self._forward(X)[2], y)
+            val_loss = cross_entropy(self._forward(Xv)[2], yv) if Xv is not None else np.nan
+            self.curve.append((epoch + 1, train_loss, val_loss))
+            if Xv is not None and val_loss < best[0]:
+                best = (val_loss, [a.copy() for a in (self.W1, self.b1, self.W2, self.b2)])
         if best[1] is not None:
             self.W1, self.b1, self.W2, self.b2 = best[1]
         return self
 
-    def proba(self, X):
-        return self._forward(X)[1]
+    def predict_proba(self, docs):
+        return self._forward(self.vec.transform(docs))[2]
 
 
-class Pipeline:
-    """Vectorizer + модель, принимает сырой текст. Именно это сохраняется в models/model.pkl."""
+class RulesModel:
+    """Fallback for the app when models/model.pkl does not exist yet:
+    the keyword rules, with the same predict_proba(texts) as a saved Pipeline."""
 
-    def __init__(self, vectorizer, clf):
-        self.vectorizer, self.clf = vectorizer, clf
-        self.vocab = None
+    name = "keyword rules (fallback)"
 
-    def predict_proba(self, text):
-        return list(self.clf.proba(self.vectorizer.transform([text]))[0])
+    def __init__(self):
+        self.rules = KeywordRules()
 
-    def proba_many(self, texts):
-        return self.clf.proba(self.vectorizer.transform(texts))
+    def predict_proba(self, texts):
+        if isinstance(texts, str):
+            texts = [texts]
+        docs = [tokenize(t) for t in texts]
+        P = self.rules.predict_proba(docs)
+        # no keyword matched: say "I don't know" (equal probabilities -> low confidence)
+        for r, words in enumerate(docs):
+            if not any(w.startswith(kw) for kws in self.rules.keywords.values()
+                       for kw in kws if " " not in kw for w in words):
+                P[r] = 1.0 / N_CLASSES
+        return P
