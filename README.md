@@ -68,7 +68,7 @@ tests/                   тесты приложения
 
 ## Как переобучить модель
 ```powershell
-python scripts\train.py      # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 35 секунд)
+python scripts\train.py --added-source synthetic   # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 4 минут)
 python scripts\evaluate.py   # метрики, матрица ошибок и список ошибок на test
 ```
 Данные уже подготовлены в `data\processed\` (в train добавлен словарь Food/Health: `scripts\add_vocab_data.py`). Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
