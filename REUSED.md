@@ -2,7 +2,8 @@
 
 | Что | Для чего |
 |---|---|
-| Flask, pytest | веб-интерфейс и тесты (библиотеки) |
+| Flask, pytest, requests | веб-страница, тесты, HTTP-запросы бота к Telegram (библиотеки) |
+| Telegram Bot API | сервис Telegram (getUpdates, sendMessage), готовых библиотек для бота не используется: `bot/bot.py` написан напрямую через HTTP |
 | NumPy | матричные вычисления в моделях (классификаторов из NumPy нет, всё написано с нуля) |
 | Python standard library | csv, re, pickle, random, collections |
 | ИИ-инструмент (Claude Code) | помог написать код: `app/`, `smartspend/*.py`, `scripts/*.py`, `tests/`, README, MODEL.md, DATA.md, LABELING.md. Код запущен и проверен командой. |

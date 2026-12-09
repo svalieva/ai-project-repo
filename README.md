@@ -1,7 +1,7 @@
 # SmartSpend
 
-Приложение получает короткий текст расхода («такси 15000») и отвечает категорией:
-Food, Transport, Study, Health, Entertainment или Other. Также показывает уверенность,
+Telegram-бот (и веб-страница для демо) получает короткий текст расхода («такси 15000» или «taxi to university 15.000 sum»)
+и отвечает категорией: Food, Transport, Study, Health, Entertainment или Other. Также показывает уверенность,
 три лучших варианта и сумму из текста. Курс SOC4040.
 
 ## Что нужно установить
@@ -21,7 +21,22 @@ python app\app.py
 
 Тесты приложения (20 «странных» и обычных вводов): `python -m pytest -q`
 
-## Как приложение обрабатывает ввод
+## Telegram-бот
+1. В Telegram откройте @BotFather, отправьте `/newbot`, задайте имя и получите **токен** (строка вида `123456:ABC...`). Токен секретный: не
+   публикуйте его и не коммитьте в GitHub.
+2. Запуск (Windows PowerShell, окружение уже активировано, см. выше):
+```powershell
+$env:TELEGRAM_BOT_TOKEN = "ваш_токен"
+python bot\bot.py
+```
+   На Mac/Linux: `TELEGRAM_BOT_TOKEN=ваш_токен python bot/bot.py`. При успехе напечатает «Бот @имя запущен».
+3. Откройте своего бота в Telegram, нажмите Start и пишите расходы. Команды: `/help`, `/history`, `/stats` (суммы по категориям), `/clear`.
+4. Если бот не уверен, он присылает кнопки с тремя вариантами, и выбранная категория записывается в историю.
+
+Бот работает, пока запущена программа (Ctrl+C останавливает). История хранится в памяти и пропадает при перезапуске. Модель грузится один раз
+при старте, обучения нет. Тесты бота (без сети и токена): `python -m pytest tests/test_bot.py`.
+
+## Как веб-страница обрабатывает ввод
 - пустой ввод, только числа/символы, больше 200 символов: понятное сообщение, без падения;
 - уверенность ниже порога (`THRESHOLD` в `app/app.py`, сейчас 50%) или незнакомые слова:
   «Не уверена» и список вариантов вместо одного ответа;
@@ -33,7 +48,9 @@ smartspend/text.py       clean(text) -> список слов (одна функ
 smartspend/model.py      load_model(path), predict(model, text)
 smartspend/amount.py     parse_amount(text)
 smartspend/models.py     модели с нуля; features.py, evaluate.py
-app/app.py, templates/   Flask-приложение (Sabina)
+bot/bot.py               Telegram-бот (long polling, токен из переменной окружения)
+smartspend/analyze.py    общая логика ответа для бота и сайта
+app/app.py, templates/   веб-страница на Flask (для демо)
 data/raw, data/processed сырые и готовые train/val/test (участница 2)
 scripts/                 prepare_data.py, make_starter_data.py, label_check.py, dataset_stats.py (данные),
                          train.py, evaluate.py (модели)
