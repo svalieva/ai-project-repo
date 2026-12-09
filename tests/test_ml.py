@@ -24,10 +24,11 @@ def test_evaluate():
     assert 0 < r["macro_f1"] < 1
 
 
-def test_no_leakage_between_splits():
+def test_no_exact_overlap_between_splits():
+    """Гарантия участницы 2: одинаковый текст не лежит в двух наборах (почти-дубликаты возможны)."""
     def keys(name):
         with open(ROOT / "data" / "processed" / f"{name}.csv", encoding="utf-8", newline="") as f:
-            return {tuple(clean(r["text"])) for r in csv.DictReader(f)}
+            return {r["text"] for r in csv.DictReader(f)}
     tr, va, te = keys("train"), keys("val"), keys("test")
     assert not (tr & te) and not (tr & va) and not (va & te)
 

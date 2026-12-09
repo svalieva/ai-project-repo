@@ -18,11 +18,11 @@ from smartspend.text import clean  # noqa: E402
 D = ROOT / "data" / "processed"
 
 
-def read(name, with_source=False):
-    with open(D / name, encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f))
-    out = [[r["text"] for r in rows], [r["category"] for r in rows]]
-    return out + [[r["source"] for r in rows]] if with_source else out
+def read(split):
+    """Строки одного разбиения из all_with_source.csv: (тексты, категории, источники)."""
+    with open(D / "all_with_source.csv", encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r["split"] == split]
+    return [r["text"] for r in rows], [r["category"] for r in rows], [r["source"] for r in rows]
 
 
 def score(model, texts, labels):
@@ -60,9 +60,9 @@ class _Base:
 
 
 def main():
-    Xt, yt, st = read("train_with_source.csv", True)
-    Xv, yv = read("val.csv")
-    Xe, ye = read("test.csv")
+    Xt, yt, st = read("train")
+    Xv, yv, _ = read("val")
+    Xe, ye, _ = read("test")
     rows, cache = [], {}
 
     def log(approach, change, data, params, model, selectable=True, config=None):
@@ -106,7 +106,11 @@ def main():
     # эксперимент с данными: та же лучшая конфигурация на разных источниках
     vec_kw, family = cache[sel][3]
     params = eval(kw_row["params"])
-    src_sets = {"только synthetic": {"synthetic"}, "только ai_written": {"ai_written"}}
+    present = sorted(set(st))
+    src_sets = {f"только {src}": {src} for src in present}
+    real = {"own", "survey"} & set(present)
+    if real and len(real) > 1:
+        src_sets["только реальные (own+survey)"] = real
     for name, keep in src_sets.items():
         idx = [i for i, s in enumerate(st) if s in keep]
         m = build(vec_kw, family, params, [Xt[i] for i in idx], [yt[i] for i in idx], Xv, yv)

@@ -1,182 +1,187 @@
 text,category
-доставка еды 100k,Food
-доставка еды 7000,Food
-бургр с друзьями book,Food
-150000 хлеб вечером pharmacy,Food
-шоколадка,Food
-coffee с друзьями 5000,Food
-обед 8000,Food
-20k обед,Food
-смузи 40000,Food
-смузи 30000,Food
-смузи 20k,Food
-lunch 60k,Food
-60k lunch,Food
-lunch 3000,Food
-lunch 20000,Food
-продукты yana 45k,Food
-mevalar 150k,Food
-mevalar 100k,Food
-mevalar 7k,Food
-ovqat 10k,Food
-ovqat 60000,Food
-ovqat 8000,Food
-5000 вода и сок,Food
-вода и сок 25000,Food
-вода и сок 5000,Food
-завтрак 20000,Food
-завтрак 60000,Food
-завтрак 25k,Food
-кафе с друзьями 8k,Food
-кафе с друзьями 10000,Food
-кафе с друзьями,Food
-coffee today,Food
-non va sut,Food
-non va sut 45000,Food
-ужн 7000,Food
-проездной 80000,Transport
-30k проездной,Transport
-проездной 5k,Transport
-yol вчера 15k,Transport
-taksi 7000,Transport
-taksi 8000,Transport
-taksi 10k,Transport
-автобус вечером 20k,Transport
-taxi 5k,Transport
-15000 taxi,Transport
-taxi,Transport
-поезд в центре 150000,Transport
-метро 25000,Transport
-метро 3000,Transport
-метро,Transport
-проезд вчера 20000,Transport
-убер,Transport
-убер 20000,Transport
-билет на автобус 8k,Transport
-билет на автобус 15000,Transport
-билет на автобус 5000,Transport
-такси в центре 100000,Transport
-15k uebr вечером,Transport
-10000 car wash,Transport
-car wash 150k,Transport
-car wash 8000,Transport
-автообус today 10000,Transport
-метро today,Transport
-оплата контракта,Study
-оплата контракта 25000,Study
-оплата контракта 60000,Study
-25000 репетитор yana обед,Study
-stationery,Study
-stationery 10k,Study
-stationery 30k,Study
-150000 exam вечером,Study
-семинар 80000,Study
-семинар 30k,Study
-семинар 7000,Study
-подготовка к экзамену,Study
-подготовка к экзамену 20000,Study
-учебная литература 80000,Study
-учебная литература,Study
-учебная литература 100000,Study
-daftar 7000,Study
-daftar,Study
-daftar 10000,Study
-ручки 18k,Study
-ручки,Study
-ручки 80000,Study
-coure again 45k,Study
-репетитоор с друзьями 15000,Study
-150k экзамен,Study
-course 12000,Study
-теетрадь вечером 5k,Study
-notebook 8k,Study
-notebook 25000,Study
-notebook 80000,Study
-60000 скорая,Health
-скорая,Health
-3000 скорая,Health
-лекарство от простуды 10000,Health
-лекарство от простуды 40000,Health
-лекарство от простуды 7k,Health
-18000 shifokor,Health
-shifokor,Health
-shifokor 25k,Health
-shifokor 18k,Health
-аптека yana 15k,Health
-80000 dori again,Health
-45000 apteka,Health
-apteka 150000,Health
-apteka 60000,Health
-10000 стоматолог утром,Health
-doctor,Health
-doctor 20k,Health
-doctor 40000,Health
-doctor 25000,Health
-gym membership 20000,Health
-gym membership 12000,Health
-табетки bugun 45k,Health
-массаж утром 20000,Health
-массаж утром 10000,Health
-dooctor bugun 15000,Health
-аптека для дома 18000,Health
-прививка 5000,Health
-прививка,Health
-прививка 7000,Health
-150k аквапарк,Entertainment
-аквапарк 15000,Entertainment
-аквапарк 60000,Entertainment
-отель на море 80k,Entertainment
-отель на море 8k,Entertainment
-отель на море 3000,Entertainment
-nettflix 45k,Entertainment
-подписка yana 40k,Entertainment
-театр again 7k,Entertainment
-game,Entertainment
-7000 game,Entertainment
-game 45k,Entertainment
-80000 поход,Entertainment
-поход 60000,Entertainment
-поход 100000,Entertainment
-театтр в центре 40000,Entertainment
-ciinema online 20000,Entertainment
-ciinema online 18k,Entertainment
-cinema утром подписка 100000,Entertainment
-боулинг сегодня лекарство 20k,Entertainment
-клуб,Entertainment
-клуб 10k,Entertainment
-80000 клуб,Entertainment
-боулинг в центре 25000,Entertainment
-kino 10000,Entertainment
-kino 60000,Entertainment
-kino 45k,Entertainment
-kino 20000,Entertainment
-стрижка вечером лекарство 150000,Other
-rent вечером квест 30000,Other
-5000 rent yana shifokor,Other
-аенда врач 10k,Other
-rent 40k,Other
-rent,Other
-rent 20000,Other
-налог 150000,Other
-налог 30000,Other
-налог,Other
-80000 свет и газ,Other
-свет и газ,Other
-свет и газ 20000,Other
-цветы yana kitob 80000,Other
-ijara 12000,Other
-ijara 30000,Other
-ijara 80000,Other
-аренда 18000,Other
-shoes 20000,Other
-shoes 8000,Other
-12k shoes,Other
-15k интернет для дома,Other
-штраф вечером 10000,Other
-коммунальные услуги 15000,Other
-коммунальные услуги 20k,Other
-25000 коммунальные услуги,Other
-банковская комиссия 30000,Other
-банковская комиссия,Other
-банковская комиссия 7000,Other
-150000 gfit утром,Other
+kofe 15000,Food
+54 ming stendap,Entertainment
+24000 сум билет на метро,Transport
+sabzavot 83к,Food
+130000 steam o'yin,Entertainment
+maanti 61k,Food
+метрро 66000,Transport
+quloqchin 270 ming,Other
+meva 43000,Food
+олимпиада взнос 610000,Study
+бургер,Food
+benzin 194к,Transport
+книга по питону 95000,Study
+43k universitetga taksi,Transport
+phone top up,Other
+фитнес 260000,Health
+витамины 270к,Health
+amusement park 100к sum,Entertainment
+мойка машины 196000 сум,Transport
+toefl prep 1090k,Study
+museum 240000,Entertainment
+loan payment 330000,Other
+донат в игру 300000 сум,Entertainment
+burger 40k so'm,Food
+коммуналка 44k,Other
+txuum 172k,Food
+185000 лекции распечатка,Study
+поплонение телефона 620 тыс,Other
+pubg uc 100k,Entertainment
+pizza 51к,Food
+moy almashtirish 29000,Transport
+66k vaccine,Health
+метн 68000,Transport
+167к учебные материалы,Study
+самокт 220k,Transport
+konsert chiptasi 200 ming,Entertainment
+tuition payment,Study
+fitnes 300k,Health
+8 тыс лекарства,Health
+144000 burger,Food
+114к каршеринг,Transport
+куртка 490 тыс сум,Other
+yol kira 11 ming,Transport
+5000 zalga abonement,Health
+160 k takeaway,Food
+177000 sum textbook,Study
+escape room 370000,Entertainment
+non va sut 12000,Food
+пополнил карту на метро 20000,Transport
+lampa,Other
+репетитор англ 120к,Study
+антибиотики 97k,Health
+rentgen 135000 so'm,Health
+32k сум садаака,Other
+330000 рентген,Health
+макароны 47000,Food
+31к сум яйца,Food
+связь 25000,Other
+настолки 128000,Entertainment
+косметика,Other
+samarqandga sayohat 55k,Entertainment
+playstation klub 34k,Entertainment
+узи 360000,Health
+petrol 180k,Transport
+bag,Other
+karshering 2500,Transport
+ielts exam 3000000,Study
+химчистка 45к,Other
+samokat 54 ming,Transport
+shashlik 189000,Food
+20 ming stol o'yinlari,Entertainment
+o'quv materiallari 146000,Study
+kontakt linza 360000,Health
+plov 40000,Food
+meat 45000,Food
+tarjima kitobi 60000,Study
+mtero card 144к,Transport
+141000 book,Study
+toefl tayyorgarlik 460 ming,Study
+250000 zalga abonement,Health
+160к пополнение телефона,Other
+38к анализы,Health
+movie tickets 80k,Entertainment
+1350000 stationerry,Study
+стендап билет 90к,Entertainment
+cafe 184 k,Food
+книга,Study
+курс по sql 300000,Study
+122 k bowling,Entertainment
+контракт за учёбу 2000,Study
+430000 чехол для телефона,Other
+gaming club,Entertainment
+1070000 sug'urta,Other
+dorixona 45000,Health
+149k shashlik,Food
+кино,Entertainment
+94000 tort,Food
+штраф з парковку 143к,Transport
+витамины 290000,Health
+квеест 30000,Entertainment
+samsa 8000,Food
+kopiya 2000,Study
+metro 156000,Transport
+18k breakfast,Food
+tushlik 30 ming,Food
+tire repair 131000,Transport
+juice 68k,Food
+430000 аренда,Other
+lunch 72000,Food
+спортзал,Health
+шоколад 140 тыс,Food
+460k fitness,Health
+ielts 2040000,Study
+62k marshrutka,Transport
+probiotics 6500,Health
+dctor 34000,Health
+105к fruit,Food
+ingliz tili kursi,Study
+каток 30к,Entertainment
+2830 k exam calculator,Study
+аренда 1500000,Other
+приём терапевта 80k,Health
+контактные линнзы 196000,Health
+330 тыс пейнтбол,Entertainment
+171000 парикмахер,Other
+парикмахер 60000,Other
+тетрадь 5000,Study
+перевод другу 100000,Other
+97 k barbber,Other
+250000 atir,Other
+kiyim 200k,Other
+avto moyka 25000,Transport
+kiyim 790000,Other
+dorixona 270000,Health
+clinic 300000,Health
+paintball 38000,Entertainment
+yoga 46 k,Health
+фитнес 134k,Health
+2790000 iets,Study
+пополнил телефон 20к,Other
+390 тыс косметкиа,Other
+marshrutka 53к,Transport
+споттифай 72000,Entertainment
+66000 pharmacy,Health
+340000 пробиотики,Health
+каток 156 тыс,Entertainment
+mebel 1130000,Other
+сливочное масло 84к,Food
+лазертаг 60к,Entertainment
+commute 32000,Transport
+каршеринг 50000,Transport
+insurance 890000,Other
+наушники 1470000 сум,Other
+yo'l kira 68к,Transport
+113 ming kvest,Entertainment
+muqova 90к,Study
+tushunarsiz to'lov 112000,Other
+37000 автобус,Transport
+textbook 120k,Study
+ксерокс 3000,Study
+theater,Entertainment
+gaming club 49000,Entertainment
+макароны,Food
+83к sql kursi,Study
+учебник по физике 70к,Study
+pishloq 23000,Food
+197000 сум капли для глаз,Health
+moy almashtirish 123к,Transport
+абонемент в зал 390000 сум,Health
+kebab 37000,Food
+запавка,Transport
+билет на мерто 59к,Transport
+55 ming taksi,Transport
+46k сум поездка в самарканд,Entertainment
+teofl tayyorgarlik,Study
+космметика 18000,Other
+yo'l haqi 20000,Transport
+антибиотики 48000,Health
+kitob 540000,Study
+exam calculator 670к,Study
+бургер 56 тыс,Food
+музей 183к,Entertainment
+vaccine 90k,Health
+49000 samarqandga sayohat,Entertainment
+konsert,Entertainment
+moyka 10000,Transport

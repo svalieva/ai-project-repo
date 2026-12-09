@@ -5,9 +5,8 @@
 | Flask, pytest | веб-интерфейс и тесты (библиотеки) |
 | NumPy | матричные вычисления в моделях (классификаторов из NumPy нет, всё написано с нуля) |
 | Python standard library | csv, re, pickle, random, collections |
-| ИИ-инструмент (Claude Code) | помог написать код: `app/`, `smartspend/*.py`, `scripts/*.py`, `tests/`, README, MODEL.md, DATA.md, LABELING.md; написал фразы для датасета. Код запущен и проверен командой. |
+| ИИ-инструмент (Claude Code) | помог написать код: `app/`, `smartspend/*.py`, `scripts/*.py`, `tests/`, README, MODEL.md, DATA.md, LABELING.md. Код запущен и проверен командой. |
 | `smartspend/text.py` | **В ТЗ он описан как написанный до начала работы команды и не наш труд.** Сейчас в репозитории версия, набросанная ИИ вместо выданного оригинала: заменить оригиналом и обновить эту строку. |
-| `scripts/seed_phrases.py` | примеры расходов, написанные ИИ (источник `ai_written`), не реальные траты |
-| `data/raw/expenses_raw.csv` | **ai_written + synthetic.** Реальных данных `own`/`survey` пока нет, их нужно добавить. Это не скачанный чужой датасет. |
+| `data/` и `scripts/prepare_data.py`, `make_starter_data.py`, `label_check.py`, `dataset_stats.py` | часть участницы 2 (см. `REUSED_part2.md`). **Данные: 83% synthetic + 17% ai_draft, придуманы ИИ, реальных `own`/`survey` пока нет.** Это не скачанный чужой датасет. |
 
 Каждая участница дополняет таблицу своими заимствованиями (датасеты, ИИ-помощь, библиотеки).

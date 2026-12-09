@@ -29,6 +29,15 @@ print(f"\nОшибок: {len(errs)}. Сохранены в experiments/errors.cs
 for t, a, b, c in errs[:25]:
     print(f"  {t!r}: истина {a}, ответ {b} ({c})")
 import statistics  # noqa: E402
+from smartspend.text import clean  # noqa: E402
+
+# Честная проверка: строки test, чьи слова ни разу не встречались в train (без почти-дубликатов)
+with open(ROOT / "data" / "processed" / "train.csv", encoding="utf-8", newline="") as f:
+    train_words = {tuple(clean(r["text"])) for r in csv.DictReader(f)}
+new = [(r, p) for r, p in zip(rows, preds) if tuple(clean(r["text"])) not in train_words]
+sub = evaluate([r["category"] for r, _ in new], [p["category"] for _, p in new])
+print(f"\nТолько строки test с новыми словами (нет почти-дубликата в train): n={len(new)} из {len(rows)}, "
+      f"accuracy={sub['accuracy']:.3f} macro_f1={sub['macro_f1']:.3f}")
 conf_ok = [p["confidence"] for r, p in zip(rows, preds) if r["category"] == p["category"]]
 print(f"\nСредняя уверенность: верные {statistics.mean(conf_ok):.2f}, ошибки {statistics.mean(e[3] for e in errs):.2f}")
 for th in (0.4, 0.5, 0.6, 0.7):

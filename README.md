@@ -35,7 +35,8 @@ smartspend/amount.py     parse_amount(text)
 smartspend/models.py     модели с нуля; features.py, evaluate.py
 app/app.py, templates/   Flask-приложение (Sabina)
 data/raw, data/processed сырые и готовые train/val/test (участница 2)
-scripts/                 build_raw.py, prepare_data.py, train.py, evaluate.py, agreement.py
+scripts/                 prepare_data.py, make_starter_data.py, label_check.py, dataset_stats.py (данные),
+                         train.py, evaluate.py (модели)
 models/model.pkl         финальная модель (участница 3)
 experiments/log.csv      журнал экспериментов (участница 3)
 tests/                   тесты приложения
@@ -44,17 +45,18 @@ tests/                   тесты приложения
 ## Модель и данные
 - Модели написаны с нуля на NumPy (`smartspend/models.py`): baseline, правила, Naive Bayes, softmax-регрессия с TF-IDF, нейросеть
   с одним скрытым слоем. Признаки: `smartspend/features.py`, метрики: `smartspend/evaluate.py`.
-- Итоговая модель и обоснование: [MODEL.md](MODEL.md). Данные: [DATA.md](DATA.md), правила разметки: `data/LABELING.md`.
+- Итоговая модель и обоснование: [MODEL.md](MODEL.md). Данные: [data/DATA.md](data/DATA.md), правила разметки: `data/LABELING.md`
+  (участница 2, подробности в `README_part2.md`).
 - `models/model.pkl` = `Pipeline` с методом `predict_proba(text)`; `smartspend/model.py` даёт `load_model()` и `predict()`.
 
 ## Как переобучить модель
 ```powershell
-python scripts\build_raw.py      # собрать data\raw\expenses_raw.csv (+ own.csv и survey.csv, если есть)
-python scripts\prepare_data.py   # очистка, разбиение 70/15/15, data\cleaning_report.txt; тест заморожен
-python scripts\train.py          # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 25 секунд)
-python scripts\evaluate.py       # метрики, матрица ошибок и список ошибок на test
+python scripts\train.py      # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 35 секунд)
+python scripts\evaluate.py   # метрики, матрица ошибок и список ошибок на test
 ```
-**Важно:** сейчас данные ИИ-написанные и синтетические, реальных (own, survey) нет. Для сдачи нужно добавить их, см. `DATA.md` и
-`data/SURVEY.md`.
+Данные уже подготовлены в `data\processed\`. Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
+тест не меняется). Не запускайте `prepare_data.py --force` с текущим `smartspend/text.py`: эта `clean()` убирает числа из текста.
+
+**Важно:** в текущих данных нет реальных расходов (только `synthetic` и `ai_draft`). Для сдачи нужно добавить `own` и `survey`.
 
 Заимствованное: см. [REUSED.md](REUSED.md).
