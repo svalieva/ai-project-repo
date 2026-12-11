@@ -7,7 +7,9 @@
 Что делает (после каждого шага печатает число строк):
   1. убирает пустые и слишком короткие строки
   2. проверяет, что категория - одна из шести
-  3. приводит текст к единому виду через clean() из smartspend/text.py
+  3. приводит текст к единому виду через normalize() из smartspend/text.py
+     (регистр, апострофы, «15 000» -> «15000»; суммы в тексте сохраняются,
+     а clean() потом убирает их уже при обучении и в приложении)
   4. удаляет точные дубликаты
   5. находит противоречия (один текст - разные категории); решения берёт из
      data/conflicts_resolved.csv (колонки text,category), нерешённые убирает и пишет
@@ -42,11 +44,15 @@ MIN_LEN = 3
 
 # ------------------------------------------------------------------ clean()
 try:
-    from smartspend.text import clean          # ЕДИНАЯ функция очистки команды
-    CLEAN_IMPL = "smartspend.text.clean (настоящая функция проекта)"
+    from smartspend.text import normalize      # ЕДИНАЯ функция команды для строк датасета
+
+    def clean(text: str) -> list[str]:
+        """Слова строки датасета после normalize(): числа остаются (clean() их бы убрала)."""
+        return normalize(text).split()
+    CLEAN_IMPL = "smartspend.text.normalize (настоящая функция проекта)"
 except Exception as exc:                        # pragma: no cover
     CLEAN_IMPL = "ЗАПАСНАЯ clean() из этого скрипта - smartspend/text.py не найден"
-    print(f"!!! ВНИМАНИЕ: не удалось импортировать smartspend.text.clean ({exc}).\n"
+    print(f"!!! ВНИМАНИЕ: не удалось импортировать smartspend.text.normalize ({exc}).\n"
           f"!!! Используется запасная версия. Файлы нужно пересоздать, когда text.py будет в репозитории.\n",
           file=sys.stderr)
     _APOS = str.maketrans({"’": "'", "‘": "'", "ʻ": "'", "ʼ": "'", "`": "'", "´": "'", "‛": "'"})
@@ -259,7 +265,8 @@ def main():
     rows.sort(key=lambda r: r["text"])
     if a.add_to_train and test_p.exists():
         old = {n: read_csv(p) for n, p in (("train", train_p), ("val", val_p), ("test", test_p))}
-        known = {r["text"] for part in old.values() for r in part}
+        # compare normalized text, so "59к" already in the sets is not added again as "59k"
+        known = {" ".join(clean(r["text"])) for part in old.values() for r in part}
         new_rows = [r for r in rows if r["text"] not in known]
         train = [{"text": r["text"], "category": r["category"]} for r in old["train"]] + new_rows
         val, test = old["val"], old["test"]
@@ -274,6 +281,8 @@ def main():
                {"train∩val": ("train", "val"), "train∩test": ("train", "test"), "val∩test": ("val", "test")}.items()}
     assert not any(overlap.values()), f"Пересечение наборов: {overlap}"
     src_of = {r["text"]: r["source"] for r in rows}
+    key = lambda t: " ".join(clean(t))           # "59к" and "59k" are the same row
+    src_of.update({key(t): v for t, v in list(src_of.items())})
     train_nd = {nodigits(t) for t in T["train"]}
     near = sum(1 for t in T["test"] if nodigits(t) in train_nd)
 
@@ -298,7 +307,7 @@ def main():
 
     warnings = []
     cat_tot = Counter(r["category"] for r in train + val + test)
-    src_tot = Counter(src_of.get(r["text"], "unknown") for r in train + val + test)
+    src_tot = Counter(src_of.get(key(r["text"]), "unknown") for r in train + val + test)
     if total < 900:
         warnings.append(f"всего {total} примеров, цель - не менее 900")
     low = [c for c in CATEGORIES if cat_tot[c] < 120]
@@ -325,7 +334,7 @@ def main():
     all_rows = []
     for name, part in (("train", train), ("val", val), ("test", test)):
         for r in part:
-            all_rows.append([r["text"], r["category"], src_of.get(r["text"], "unknown"), name])
+            all_rows.append([r["text"], r["category"], src_of.get(key(r["text"]), "unknown"), name])
     write_csv(out_dir / "all_with_source.csv", ["text", "category", "source", "split"], all_rows)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text("\n".join(log.lines) + "\n", encoding="utf-8")
