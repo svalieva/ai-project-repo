@@ -1,16 +1,16 @@
 id,approach,what_changed,data,params,val_macro_f1,accuracy,macro_f1,selected,conclusion
-1,baseline,always the most frequent class,processed train=2073,-,0.0476,0.1667,0.0476,,test macro-F1 +0.000 vs baseline
-2,keyword rules,"hand-made keyword dictionary, no learning",processed train=2073,-,0.5105,0.5108,0.5459,,test macro-F1 +0.498 vs baseline
-3,naive bayes,bag of words,processed train=2073,{'alpha': 0.1},0.7904,0.7473,0.7621,,test macro-F1 +0.715 vs baseline
-4,naive bayes,"words, digits removed",processed train=2073,{'alpha': 0.1},0.7904,0.7473,0.7621,,test macro-F1 +0.715 vs baseline
-5,naive bayes,"words, rare words (<2) dropped",processed train=2073,{'alpha': 1.0},0.6362,0.6344,0.6535,,test macro-F1 +0.606 vs baseline
-6,naive bayes,character 2-4-grams,processed train=2073,{'alpha': 0.1},0.9137,0.8978,0.8984,,test macro-F1 +0.851 vs baseline
-7,naive bayes,"character 2-4-grams, money words (k, сум, ming) removed",processed train=2073,{'alpha': 0.1},0.8974,0.9086,0.9086,,test macro-F1 +0.861 vs baseline
-8,softmax regression,TF-IDF words,processed train=2073,"{'lr': 4.0, 'l2': 0.0}",0.6158,0.5914,0.6057,,test macro-F1 +0.558 vs baseline
-9,softmax regression,TF-IDF character 2-4-grams,processed train=2073,"{'lr': 4.0, 'l2': 0.0}",0.6703,0.6667,0.6723,,test macro-F1 +0.625 vs baseline
-10,softmax regression,TF-IDF character 2-4-grams + class weights,processed train=2073,"{'lr': 4.0, 'l2': 0.0}",0.8984,0.8871,0.8881,,test macro-F1 +0.841 vs baseline
-11,neural network,"TF-IDF words, 1 hidden ReLU layer",processed train=2073,"{'hidden': 128, 'lr': 0.5}",0.8027,0.7581,0.7712,,test macro-F1 +0.724 vs baseline
-12,neural network,"TF-IDF character 2-4-grams, 1 hidden ReLU layer",processed train=2073,"{'hidden': 32, 'lr': 0.1}",0.9303,0.9247,0.9258,yes,test macro-F1 +0.878 vs baseline; chosen: best on val
-13,neural network,TF-IDF character 2-4-grams + class weights,processed train=2073,"{'hidden': 32, 'lr': 0.1}",0.9251,0.9194,0.9213,,test macro-F1 +0.874 vs baseline
-14,neural network,"TF-IDF character 2-4-grams, money words removed",processed train=2073,"{'hidden': 32, 'lr': 0.5}",0.9242,0.9194,0.9204,,test macro-F1 +0.873 vs baseline
-15,neural network,same as #12 but WITHOUT source=synthetic data,train=1358,"{'hidden': 32, 'lr': 0.1}",0.1511,0.3172,0.1721,,adding participant 2 data changes test macro-F1 by +0.754
+1,baseline,always the most frequent class,processed train=2201,-,0.0476,0.1667,0.0476,,test macro-F1 +0.000 vs baseline
+2,keyword rules,"hand-made keyword dictionary, no learning",processed train=2201,-,0.5105,0.5108,0.5459,,test macro-F1 +0.498 vs baseline
+3,naive bayes,bag of words,processed train=2201,{'alpha': 0.5},0.794,0.7419,0.759,,test macro-F1 +0.711 vs baseline
+4,naive bayes,"words, digits removed",processed train=2201,{'alpha': 0.5},0.794,0.7419,0.759,,test macro-F1 +0.711 vs baseline
+5,naive bayes,"words, rare words (<2) dropped",processed train=2201,{'alpha': 1.0},0.6364,0.6344,0.6535,,test macro-F1 +0.606 vs baseline
+6,naive bayes,character 2-4-grams,processed train=2201,{'alpha': 0.1},0.9137,0.8978,0.8981,,test macro-F1 +0.851 vs baseline
+7,naive bayes,"character 2-4-grams, money words (k, сум, ming) removed",processed train=2201,{'alpha': 0.1},0.9029,0.9086,0.9086,,test macro-F1 +0.861 vs baseline
+8,softmax regression,TF-IDF words,processed train=2201,"{'lr': 4.0, 'l2': 0.0}",0.6228,0.586,0.5982,,test macro-F1 +0.551 vs baseline
+9,softmax regression,TF-IDF character 2-4-grams,processed train=2201,"{'lr': 4.0, 'l2': 0.0}",0.6711,0.6505,0.6545,,test macro-F1 +0.607 vs baseline
+10,softmax regression,TF-IDF character 2-4-grams + class weights,processed train=2201,"{'lr': 4.0, 'l2': 0.0}",0.8893,0.8763,0.8775,,test macro-F1 +0.830 vs baseline
+11,neural network,"TF-IDF words, 1 hidden ReLU layer",processed train=2201,"{'hidden': 128, 'lr': 0.5}",0.8151,0.7473,0.7616,,test macro-F1 +0.714 vs baseline
+12,neural network,"TF-IDF character 2-4-grams, 1 hidden ReLU layer",processed train=2201,"{'hidden': 32, 'lr': 0.5}",0.9247,0.9194,0.9204,,test macro-F1 +0.873 vs baseline
+13,neural network,TF-IDF character 2-4-grams + class weights,processed train=2201,"{'hidden': 128, 'lr': 0.5}",0.9247,0.9194,0.9194,,test macro-F1 +0.872 vs baseline
+14,neural network,"TF-IDF character 2-4-grams, money words removed",processed train=2201,"{'hidden': 32, 'lr': 0.5}",0.925,0.9247,0.9262,yes,test macro-F1 +0.879 vs baseline; chosen: best on val
+15,neural network,same as #14 but WITHOUT source=own data,train=2072,"{'hidden': 32, 'lr': 0.5}",0.925,0.9247,0.9261,,adding participant 2 data changes test macro-F1 by +0.000

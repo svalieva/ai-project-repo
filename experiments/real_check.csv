@@ -1,0 +1,5 @@
+held_out_person,rows,acc_without_real,acc_with_others_real,macro_f1_without_real,macro_f1_with_others_real,real_rows_added
+diyora,73,0.973,1.0,0.398,1.0,85
+sabina,60,0.667,0.733,0.375,0.416,98
+samira,27,0.889,0.926,0.296,0.62,131
+all,160,0.844,0.887,0.47,0.609,

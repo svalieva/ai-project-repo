@@ -1,15 +1,15 @@
 text,true,predicted,confidence,why
-kosmetika 68000,Other,Study,0.239,"cosmetics (Other) never seen in train; low confidence 0.24, the app asks the user"
-stand up show 200 k,Entertainment,Food,0.752,"'stand up show' unseen; unknown words drift to Food, the biggest class in train"
-kvest,Entertainment,Food,0.788,Latin spelling of 'квест' unseen; drifts to Food
-metro kartasini to'ldirish 20 ming,Transport,Other,0.4,'to'ldirish' (top up) is used for phone top-ups (Other) in train; low confidence 0.40
-jacket 210000 sum,Other,Transport,0.239,clothes (Other) unseen; low confidence 0.24
-книгга,Study,Food,0.347,typo of 'книга'; n-grams of 'книг' are rare in train; low confidence 0.35
-870000 lug'at,Study,Food,0.55,Uzbek 'lug'at' (dictionary) unseen; drifts to Food
-словарь 40000,Study,Food,0.973,'словарь' unseen; confidently wrong (0.97) because Food dominates train
-зарядка,Other,Food,0.478,"ambiguous (charger = Other, morning exercise); unseen word, low confidence 0.48"
-зал 200к,Health,Food,0.667,'зал' (gym) is in train but rare; Food n-grams win
-220000 muqova,Study,Food,0.927,Uzbek 'muqova' (book cover) unseen; confidently wrong (0.93)
-party 43000,Entertainment,Other,0.382,'party' unseen; low confidence 0.38
-23k нетфликс,Entertainment,Health,0.324,Netflix in Cyrillic; train only has Latin 'netflix'; low confidence 0.32
-sneakers 149000,Other,Food,0.726,clothes (Other) unseen; drifts to Food
+debt 1350к sum,Other,Food,0.937,"'debt' never seen in train; unknown words drift to Food, the biggest class"
+kosmetika 68000,Other,Health,0.365,"cosmetics (Other) unseen; looks medical; low confidence 0.37, the app asks the user"
+stand up show 200 k,Entertainment,Food,0.544,'stand up show' unseen; drifts to Food
+kvest,Entertainment,Food,0.896,Latin spelling of 'квест' unseen; drifts to Food
+jacket 210000 sum,Other,Food,0.808,clothes (Other) unseen; drifts to Food
+книгга,Study,Food,0.449,typo of 'книга'; low confidence 0.45
+870000 lug'at,Study,Other,0.49,Uzbek 'lug'at' (dictionary) unseen; low confidence 0.49
+словарь 40000,Study,Food,0.997,'словарь' unseen; confidently wrong (1.00) because Food dominates train
+зарядка,Other,Food,0.675,"ambiguous (charger = Other, or morning exercise); unseen word"
+зал 200к,Health,Food,0.672,'зал' (gym) is rare in train; Food n-grams win
+220000 muqova,Study,Food,0.983,Uzbek 'muqova' (book cover) unseen; confidently wrong (0.98)
+party 43000,Entertainment,Other,0.606,'party' unseen
+23k нетфликс,Entertainment,Health,0.531,Netflix in Cyrillic; train only has Latin 'netflix'
+sneakers 149000,Other,Food,0.778,clothes (Other) unseen; drifts to Food

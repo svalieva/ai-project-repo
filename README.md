@@ -68,12 +68,13 @@ tests/                   тесты приложения
 
 ## Как переобучить модель
 ```powershell
-python scripts\train.py --added-source synthetic   # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 4 минут)
+python scripts\train.py --added-source own   # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 4 минут)
 python scripts\evaluate.py   # метрики, матрица ошибок и список ошибок на test
+python scripts\real_check.py # проверка на реальных тратах человека, которого модель не видела
 ```
 Данные уже подготовлены в `data\processed\` (в train добавлен словарь Food/Health: `scripts\add_vocab_data.py`). Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
 тест не меняется), затем переобучить модель командой выше. `prepare_data.py` приводит строки к единому виду через `normalize()` (суммы сохраняются), а `clean()` убирает суммы уже при обучении и в приложении.
 
-**Важно:** в текущих данных нет реальных расходов (только `synthetic` и `ai_draft`). Для сдачи нужно добавить `own` и `survey`.
+Реальные траты участниц (`own`, 160 строк из выписок Payme) лежат в `data/raw/own_*.csv` и добавлены только в train. Ответы опроса (`survey`) добавляются так же.
 
 Заимствованное: см. [REUSED.md](REUSED.md).
