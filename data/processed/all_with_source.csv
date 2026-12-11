@@ -13,7 +13,7 @@ phootcopy 1040000 sum,Study,synthetic,train
 маршрутка 29000,Transport,synthetic,train
 учебные материалы 25к,Study,ai_draft,train
 184000 театр,Entertainment,synthetic,train
-такси 15000,Transport,ai_draft,train
+такси 15000,Transport,own,train
 fitnes 64к,Health,synthetic,train
 51 ming trener,Health,synthetic,train
 бассейн,Health,synthetic,train
@@ -862,385 +862,13 @@ konsert 140000,Entertainment,synthetic,train
 71000 trip to chimgan,Entertainment,synthetic,train
 долг отдал 50000,Other,ai_draft,train
 обед 30к,Food,ai_draft,train
-kofe 15000,Food,ai_draft,val
-54 ming stendap,Entertainment,synthetic,val
-24000 сум билет на метро,Transport,synthetic,val
-sabzavot 83к,Food,synthetic,val
-130000 steam o'yin,Entertainment,synthetic,val
-maanti 61k,Food,synthetic,val
-метрро 66000,Transport,synthetic,val
-quloqchin 270 ming,Other,synthetic,val
-meva 43000,Food,synthetic,val
-олимпиада взнос 610000,Study,synthetic,val
-бургер,Food,synthetic,val
-benzin 194к,Transport,synthetic,val
-книга по питону 95000,Study,ai_draft,val
-43k universitetga taksi,Transport,synthetic,val
-phone top up,Other,synthetic,val
-фитнес 260000,Health,synthetic,val
-витамины 270к,Health,synthetic,val
-amusement park 100к sum,Entertainment,synthetic,val
-мойка машины 196000 сум,Transport,synthetic,val
-toefl prep 1090k,Study,synthetic,val
-museum 240000,Entertainment,synthetic,val
-loan payment 330000,Other,synthetic,val
-донат в игру 300000 сум,Entertainment,synthetic,val
-burger 40k so'm,Food,synthetic,val
-коммуналка 44k,Other,synthetic,val
-txuum 172k,Food,synthetic,val
-185000 лекции распечатка,Study,synthetic,val
-поплонение телефона 620 тыс,Other,synthetic,val
-pubg uc 100k,Entertainment,ai_draft,val
-pizza 51к,Food,synthetic,val
-moy almashtirish 29000,Transport,synthetic,val
-66k vaccine,Health,synthetic,val
-метн 68000,Transport,synthetic,val
-167к учебные материалы,Study,synthetic,val
-самокт 220k,Transport,synthetic,val
-konsert chiptasi 200 ming,Entertainment,ai_draft,val
-tuition payment,Study,synthetic,val
-fitnes 300k,Health,ai_draft,val
-8 тыс лекарства,Health,synthetic,val
-144000 burger,Food,synthetic,val
-114к каршеринг,Transport,synthetic,val
-куртка 490 тыс сум,Other,synthetic,val
-yol kira 11 ming,Transport,synthetic,val
-5000 zalga abonement,Health,synthetic,val
-160 k takeaway,Food,synthetic,val
-177000 sum textbook,Study,synthetic,val
-escape room 370000,Entertainment,synthetic,val
-non va sut 12000,Food,ai_draft,val
-пополнил карту на метро 20000,Transport,ai_draft,val
-lampa,Other,synthetic,val
-репетитор англ 120к,Study,ai_draft,val
-антибиотики 97k,Health,synthetic,val
-rentgen 135000 so'm,Health,synthetic,val
-32k сум садаака,Other,synthetic,val
-330000 рентген,Health,synthetic,val
-макароны 47000,Food,synthetic,val
-31к сум яйца,Food,synthetic,val
-связь 25000,Other,ai_draft,val
-настолки 128000,Entertainment,synthetic,val
-косметика,Other,synthetic,val
-samarqandga sayohat 55k,Entertainment,synthetic,val
-playstation klub 34k,Entertainment,synthetic,val
-узи 360000,Health,synthetic,val
-petrol 180k,Transport,ai_draft,val
-bag,Other,synthetic,val
-karshering 2500,Transport,synthetic,val
-ielts exam 3000000,Study,ai_draft,val
-химчистка 45к,Other,ai_draft,val
-samokat 54 ming,Transport,synthetic,val
-shashlik 189000,Food,synthetic,val
-20 ming stol o'yinlari,Entertainment,synthetic,val
-o'quv materiallari 146000,Study,synthetic,val
-kontakt linza 360000,Health,synthetic,val
-plov 40000,Food,ai_draft,val
-meat 45000,Food,synthetic,val
-tarjima kitobi 60000,Study,ai_draft,val
-mtero card 144к,Transport,synthetic,val
-141000 book,Study,synthetic,val
-toefl tayyorgarlik 460 ming,Study,synthetic,val
-250000 zalga abonement,Health,synthetic,val
-160к пополнение телефона,Other,synthetic,val
-38к анализы,Health,synthetic,val
-movie tickets 80k,Entertainment,ai_draft,val
-1350000 stationerry,Study,synthetic,val
-стендап билет 90к,Entertainment,ai_draft,val
-cafe 184 k,Food,synthetic,val
-книга,Study,synthetic,val
-курс по sql 300000,Study,ai_draft,val
-122 k bowling,Entertainment,synthetic,val
-контракт за учёбу 2000,Study,synthetic,val
-430000 чехол для телефона,Other,synthetic,val
-gaming club,Entertainment,synthetic,val
-1070000 sug'urta,Other,synthetic,val
-dorixona 45000,Health,ai_draft,val
-149k shashlik,Food,synthetic,val
-кино,Entertainment,synthetic,val
-94000 tort,Food,synthetic,val
-штраф з парковку 143к,Transport,synthetic,val
-витамины 290000,Health,synthetic,val
-квеест 30000,Entertainment,synthetic,val
-samsa 8000,Food,ai_draft,val
-kopiya 2000,Study,ai_draft,val
-metro 156000,Transport,synthetic,val
-18k breakfast,Food,synthetic,val
-tushlik 30 ming,Food,ai_draft,val
-tire repair 131000,Transport,synthetic,val
-juice 68k,Food,synthetic,val
-430000 аренда,Other,synthetic,val
-lunch 72000,Food,synthetic,val
-спортзал,Health,synthetic,val
-шоколад 140 тыс,Food,synthetic,val
-460k fitness,Health,synthetic,val
-ielts 2040000,Study,synthetic,val
-62k marshrutka,Transport,synthetic,val
-probiotics 6500,Health,synthetic,val
-dctor 34000,Health,synthetic,val
-105к fruit,Food,synthetic,val
-ingliz tili kursi,Study,synthetic,val
-каток 30к,Entertainment,ai_draft,val
-2830 k exam calculator,Study,synthetic,val
-аренда 1500000,Other,ai_draft,val
-приём терапевта 80k,Health,synthetic,val
-контактные линнзы 196000,Health,synthetic,val
-330 тыс пейнтбол,Entertainment,synthetic,val
-171000 парикмахер,Other,synthetic,val
-парикмахер 60000,Other,ai_draft,val
-тетрадь 5000,Study,ai_draft,val
-перевод другу 100000,Other,ai_draft,val
-97 k barbber,Other,synthetic,val
-250000 atir,Other,synthetic,val
-kiyim 200k,Other,ai_draft,val
-avto moyka 25000,Transport,ai_draft,val
-kiyim 790000,Other,synthetic,val
-dorixona 270000,Health,synthetic,val
-clinic 300000,Health,synthetic,val
-paintball 38000,Entertainment,synthetic,val
-yoga 46 k,Health,synthetic,val
-фитнес 134k,Health,synthetic,val
-2790000 iets,Study,synthetic,val
-пополнил телефон 20к,Other,ai_draft,val
-390 тыс косметкиа,Other,synthetic,val
-marshrutka 53к,Transport,synthetic,val
-споттифай 72000,Entertainment,synthetic,val
-66000 pharmacy,Health,synthetic,val
-340000 пробиотики,Health,synthetic,val
-каток 156 тыс,Entertainment,synthetic,val
-mebel 1130000,Other,synthetic,val
-сливочное масло 84к,Food,synthetic,val
-лазертаг 60к,Entertainment,ai_draft,val
-commute 32000,Transport,synthetic,val
-каршеринг 50000,Transport,synthetic,val
-insurance 890000,Other,synthetic,val
-наушники 1470000 сум,Other,synthetic,val
-yo'l kira 68к,Transport,synthetic,val
-113 ming kvest,Entertainment,synthetic,val
-muqova 90к,Study,synthetic,val
-tushunarsiz to'lov 112000,Other,synthetic,val
-37000 автобус,Transport,synthetic,val
-textbook 120k,Study,ai_draft,val
-ксерокс 3000,Study,ai_draft,val
-theater,Entertainment,synthetic,val
-gaming club 49000,Entertainment,synthetic,val
-макароны,Food,synthetic,val
-83к sql kursi,Study,synthetic,val
-учебник по физике 70к,Study,ai_draft,val
-pishloq 23000,Food,synthetic,val
-197000 сум капли для глаз,Health,synthetic,val
-moy almashtirish 123к,Transport,synthetic,val
-абонемент в зал 390000 сум,Health,synthetic,val
-kebab 37000,Food,synthetic,val
-запавка,Transport,synthetic,val
-билет на мерто 59к,Transport,synthetic,val
-55 ming taksi,Transport,synthetic,val
-46k сум поездка в самарканд,Entertainment,synthetic,val
-teofl tayyorgarlik,Study,synthetic,val
-космметика 18000,Other,synthetic,val
-yo'l haqi 20000,Transport,synthetic,val
-антибиотики 48000,Health,ai_draft,val
-kitob 540000,Study,synthetic,val
-exam calculator 670к,Study,synthetic,val
-бургер 56 тыс,Food,synthetic,val
-музей 183к,Entertainment,synthetic,val
-vaccine 90k,Health,ai_draft,val
-49000 samarqandga sayohat,Entertainment,synthetic,val
-konsert,Entertainment,synthetic,val
-moyka 10000,Transport,synthetic,val
-trip to chimgan 310000,Entertainment,synthetic,test
-kemping 280к,Entertainment,synthetic,test
-46000 ingliz tili kursi,Study,synthetic,test
-132000 билет на концерт,Entertainment,synthetic,test
-910 тыс наушники,Other,synthetic,test
-stationery,Study,synthetic,test
-42000 долг,Other,synthetic,test
-980000 udemy,Study,synthetic,test
-7500 metan,Transport,synthetic,test
-termometr 46000,Health,synthetic,test
-12k рис,Food,synthetic,test
-18 тыс обед,Food,synthetic,test
-36k квест,Entertainment,synthetic,test
-176000 avtobus,Transport,synthetic,test
-88000 сум обед,Food,synthetic,test
-такси 96к,Transport,synthetic,test
-debt 1350к sum,Other,synthetic,test
-157000 троллейбус,Transport,synthetic,test
-trener 18000,Health,synthetic,test
-tutor,Study,synthetic,test
-takeaway,Food,synthetic,test
-настолки с друзьями 40000,Entertainment,ai_draft,test
-64к яндекс такси,Transport,synthetic,test
-капли для глаз 8 тыс,Health,synthetic,test
-kosmetika 68000,Other,synthetic,test
-chooy 52k,Food,synthetic,test
-breakfast 88k sum,Food,synthetic,test
-перекус,Food,synthetic,test
-очки для зрения 480000,Health,synthetic,test
-яндекс такси 10000,Transport,synthetic,test
-stand up show 200 k,Entertainment,synthetic,test
-370 ming bosh og'rig'i tabletka,Health,synthetic,test
-2910к toefl tayyorgarlik,Study,synthetic,test
-11k пополнение етлефона,Other,synthetic,test
-аквапарк 90000,Entertainment,ai_draft,test
-train commute 7500 sum,Transport,synthetic,test
-177000 печаь,Study,synthetic,test
-аттракционы 200000,Entertainment,synthetic,test
-580000 мебель,Other,synthetic,test
-96к konset,Entertainment,synthetic,test
-сливочне масло 5500,Food,synthetic,test
-коммуналка 11000,Other,synthetic,test
-электричка до чирчика 6000,Transport,ai_draft,test
-haaircut 690000,Other,synthetic,test
-rice 130 k,Food,synthetic,test
-парковка 5000,Transport,ai_draft,test
-спотифай 34 тыс,Entertainment,synthetic,test
-сервисный сбор 540к,Other,synthetic,test
-yoqilg'i 180000,Transport,ai_draft,test
-косметика 120000,Other,ai_draft,test
-мясо 111 тыс,Food,synthetic,test
-330000 yoga,Health,synthetic,test
-basseyn 390000,Health,synthetic,test
-цветы 80000,Other,ai_draft,test
-стоматолог 300к,Health,ai_draft,test
-night club 310к,Entertainment,synthetic,test
-калькулятор для экзамена 143000,Study,synthetic,test
-133k antibiotik,Health,synthetic,test
-поездка в самарканд,Entertainment,synthetic,test
-65000 стрижка,Other,synthetic,test
-112000 массаж,Health,synthetic,test
-112000 мясо,Food,synthetic,test
-концерт 178к,Entertainment,synthetic,test
-2410000 печать,Study,synthetic,test
-burger 14 k,Food,synthetic,test
-70k сум лепёшки,Food,synthetic,test
-kvest,Entertainment,synthetic,test
-painkillers,Health,synthetic,test
-slq kursi 740000,Study,synthetic,test
-сок,Food,synthetic,test
-tire reair 23000,Transport,synthetic,test
-чай 26 тыс,Food,synthetic,test
-gul 1370000,Other,synthetic,test
-проездной 230k,Transport,synthetic,test
-81 k ride to uni,Transport,synthetic,test
-анализы крови 80000,Health,ai_draft,test
-134000 сум аттракционы,Entertainment,synthetic,test
-dentist 350k,Health,ai_draft,test
-udemy 2960к,Study,synthetic,test
-go'sht 96000,Food,synthetic,test
-тролейбус 1500,Transport,ai_draft,test
-zaryadka 270000,Other,synthetic,test
-metro kartasini to'ldirish 20 ming,Transport,ai_draft,test
-ruchka daftar 10000,Study,ai_draft,test
-930000 telefon ta'miri,Other,synthetic,test
-связь 1210000,Other,synthetic,test
-vegetables 69000 sum,Food,synthetic,test
-троллейбус 2 тыс,Transport,synthetic,test
-пейнтобл 156000,Entertainment,synthetic,test
-grocery shopping 210k,Food,ai_draft,test
-сок 7500,Food,synthetic,test
-790 тыс одежда,Other,synthetic,test
-пополнение телефона 800000,Other,synthetic,test
-jacket 210000 sum,Other,synthetic,test
-taxxi 81000,Transport,synthetic,test
-термометр 30к,Health,ai_draft,test
-печать,Study,synthetic,test
-sok 84000,Food,synthetic,test
-kitob 45 ming,Study,ai_draft,test
-coursera 200k,Study,ai_draft,test
-batareyka 800000,Other,synthetic,test
-массаж 120к,Health,ai_draft,test
-газ в машину 50к,Transport,ai_draft,test
-книгга,Study,synthetic,test
-carsharing 199000,Transport,synthetic,test
-94000 sandwich,Food,synthetic,test
-билеты на концерт 300к,Entertainment,ai_draft,test
-такси домой 85000,Transport,synthetic,test
-76000 yo'l kira,Transport,synthetic,test
-sumka 32000,Other,synthetic,test
-massage 6k,Health,synthetic,test
-gaz 66к so'm,Transport,synthetic,test
-yoga class 70000,Health,ai_draft,test
-450k непонятный платёж,Other,synthetic,test
-o'quv materiallari 1420000,Study,synthetic,test
-870000 lug'at,Study,synthetic,test
-300000 ручки,Study,synthetic,test
-курсы английского 440000,Study,synthetic,test
-terapevt qabuli 220k,Health,synthetic,test
-словарь 40000,Study,ai_draft,test
-uygat aksi 5500,Transport,synthetic,test
-photocopy 1660000,Study,synthetic,test
-43к movie ticket,Entertainment,synthetic,test
-контатные линзы 158000,Health,synthetic,test
-ultrasound 340000,Health,synthetic,test
-2270 тыс ielts,Study,synthetic,test
-подарок маме 200к,Other,ai_draft,test
-марршутка 195k,Transport,synthetic,test
-учебник 2970 тыс,Study,synthetic,test
-экзамен 1880000,Study,synthetic,test
-концерт 250000,Entertainment,ai_draft,test
-проздной 36 тыс,Transport,synthetic,test
-bosh og'rig'i tabletka 360 ming,Health,synthetic,test
-konki maydooni 21 ming,Entertainment,synthetic,test
-градусник 350000,Health,synthetic,test
-1400000 o'quv materiallari,Study,synthetic,test
-159000 метан,Transport,synthetic,test
-tea 122k,Food,synthetic,test
-kimyoviy tozalash 1160k,Other,synthetic,test
-go'sht 150000,Food,ai_draft,test
-поеездка в самарканд,Entertainment,synthetic,test
-зарядка,Other,synthetic,test
-плейстейшн клуб 40000,Entertainment,synthetic,test
-210000 gaz,Transport,synthetic,test
-101000 ремонт колеса,Transport,synthetic,test
-пдарок 690000 сум,Other,synthetic,test
-73к билет в кино,Entertainment,synthetic,test
-ручкки 34к,Study,synthetic,test
-зал 200к,Health,ai_draft,test
-dori 20 ming,Health,ai_draft,test
-sok 12000,Food,synthetic,test
-zapravka 200000,Transport,synthetic,test
-120000 сахар,Food,synthetic,test
-220000 muqova,Study,synthetic,test
-netflix 60k,Entertainment,ai_draft,test
-fitnes 7000,Health,synthetic,test
-party 43000,Entertainment,synthetic,test
-приём терапевта,Health,synthetic,test
-188 тыс кофе,Food,synthetic,test
-970000 стрижка,Other,synthetic,test
-23k нетфликс,Entertainment,synthetic,test
-ingliz tili kursi 400000,Study,ai_draft,test
-проездной,Transport,synthetic,test
-донат в mobile legends 50000,Entertainment,ai_draft,test
-netflix 162k,Entertainment,synthetic,test
-фрукты,Food,synthetic,test
-26k painkillers,Health,synthetic,test
-milk and bread 14000,Food,ai_draft,test
-дуи,Other,synthetic,test
-йогга 310000 сум,Health,synthetic,test
-массаж 390к,Health,synthetic,test
-exam fee 1650000,Study,synthetic,test
-metan 41000,Transport,synthetic,test
-49к ko'zoynak,Health,synthetic,test
-обед 171000,Food,synthetic,test
-чай 50000,Food,synthetic,test
-chimyonga sayohat 150000,Entertainment,ai_draft,test
-bosma 280000,Study,synthetic,test
-абонемент в зал 190000,Health,synthetic,test
-batareyka 1060k,Other,synthetic,test
-сервисны сбор 1000 тыс сум,Other,synthetic,test
-43k youtube premium,Entertainment,synthetic,test
-23к спотифай,Entertainment,synthetic,test
-study materials 280k,Study,synthetic,test
-sneakers 149000,Other,synthetic,test
-ovqat,Food,synthetic,test
 заказал борщ 80000,Food,ai_draft,train
 заказал борщ 15k,Food,ai_draft,train
 купил борщ 12000,Food,ai_draft,train
 суп 7000,Food,ai_draft,train
 в магазине суп 5000,Food,ai_draft,train
 купил суп 12000,Food,ai_draft,train
-щи,Food,ai_draft,train
+щи,Food,unknown,train
 щи 5k,Food,ai_draft,train
 заказал щи 3000,Food,ai_draft,train
 заказал солянка 15000,Food,ai_draft,train
@@ -2444,3 +2072,503 @@ psychologist 150k,Health,ai_draft,train
 ordered gym membership 120000,Health,ai_draft,train
 gym membership 150000,Health,ai_draft,train
 ordered gym membership 15k,Health,ai_draft,train
+allplay 10000,Entertainment,own,train
+beeline 50000,Other,own,train
+befit fitness 1200000,Health,own,train
+boston oil 128000,Transport,own,train
+eco park 6000,Entertainment,own,train
+homemarkets 177399,Other,own,train
+kitchen store 52000,Other,own,train
+mds servis 490000,Health,own,train
+mega farm 265000,Health,own,train
+mobiuz 1000,Other,own,train
+mobiuz 35000,Other,own,train
+mobiuz 5000,Other,own,train
+nika farm 2000,Health,own,train
+oxymed 371500,Health,own,train
+payme plus 29990,Other,own,train
+payme plus 39990,Other,own,train
+selfie 470000,Other,own,train
+shohfarm 136900,Health,own,train
+street park 3000,Transport,own,train
+uzum 102900,Other,own,train
+vaksina med 200000,Health,own,train
+vitacci 2797480,Other,own,train
+vitacci 40000,Other,own,train
+we make happy 200000,Entertainment,own,train
+wildberries 269200,Other,own,train
+yandex plus 40000,Entertainment,own,train
+yandex plus 59999,Entertainment,own,train
+yandex plus 9999,Entertainment,own,train
+еда 10000,Food,own,train
+еда 103990,Food,own,train
+еда 110700,Food,own,train
+еда 111400,Food,own,train
+еда 115880,Food,own,train
+еда 118069,Food,own,train
+еда 12000,Food,own,train
+еда 127050,Food,own,train
+еда 14000,Food,own,train
+еда 141890,Food,own,train
+еда 150000,Food,own,train
+еда 151920,Food,own,train
+еда 15900,Food,own,train
+еда 16000,Food,own,train
+еда 160070,Food,own,train
+еда 175000,Food,own,train
+еда 175950,Food,own,train
+еда 18000,Food,own,train
+еда 181000,Food,own,train
+еда 193000,Food,own,train
+еда 195600,Food,own,train
+еда 20638,Food,own,train
+еда 22100,Food,own,train
+еда 23000,Food,own,train
+еда 236900,Food,own,train
+еда 24393,Food,own,train
+еда 245000,Food,own,train
+еда 340000,Food,own,train
+еда 35000,Food,own,train
+еда 358000,Food,own,train
+еда 38000,Food,own,train
+еда 39000,Food,own,train
+еда 431250,Food,own,train
+еда 45000,Food,own,train
+еда 47000,Food,own,train
+еда 5000,Food,own,train
+еда 50000,Food,own,train
+еда 51050,Food,own,train
+еда 51489,Food,own,train
+еда 52000,Food,own,train
+еда 59990,Food,own,train
+еда 60000,Food,own,train
+еда 64001,Food,own,train
+еда 65000,Food,own,train
+еда 7000,Food,own,train
+еда 70390,Food,own,train
+еда 72081,Food,own,train
+еда 79000,Food,own,train
+еда 8000,Food,own,train
+еда 81990,Food,own,train
+еда 82990,Food,own,train
+еда 84500,Food,own,train
+еда 86000,Food,own,train
+еда 87000,Food,own,train
+еда 88730,Food,own,train
+еда 89000,Food,own,train
+еда 92000,Food,own,train
+еда 96900,Food,own,train
+кофе 47000,Food,own,train
+кофе 58000,Food,own,train
+такси 10000,Transport,own,train
+такси 10500,Transport,own,train
+такси 11000,Transport,own,train
+такси 11500,Transport,own,train
+такси 12000,Transport,own,train
+такси 12500,Transport,own,train
+такси 13000,Transport,own,train
+такси 13500,Transport,own,train
+такси 14000,Transport,own,train
+такси 14500,Transport,own,train
+такси 15500,Transport,own,train
+такси 16000,Transport,own,train
+такси 16500,Transport,own,train
+такси 17000,Transport,own,train
+такси 17500,Transport,own,train
+такси 18500,Transport,own,train
+такси 19000,Transport,own,train
+такси 2000,Transport,own,train
+такси 20000,Transport,own,train
+такси 20500,Transport,own,train
+такси 21000,Transport,own,train
+такси 22000,Transport,own,train
+такси 22500,Transport,own,train
+такси 23000,Transport,own,train
+такси 24000,Transport,own,train
+такси 25000,Transport,own,train
+такси 25500,Transport,own,train
+такси 26500,Transport,own,train
+такси 27500,Transport,own,train
+такси 28000,Transport,own,train
+такси 29000,Transport,own,train
+такси 30000,Transport,own,train
+такси 31000,Transport,own,train
+такси 3500,Transport,own,train
+такси 35000,Transport,own,train
+такси 4000,Transport,own,train
+такси 5000,Transport,own,train
+такси 8000,Transport,own,train
+такси 9500,Transport,own,train
+химчистка обуви 300000,Other,own,train
+kofe 15000,Food,ai_draft,val
+54 ming stendap,Entertainment,synthetic,val
+24000 сум билет на метро,Transport,synthetic,val
+sabzavot 83к,Food,synthetic,val
+130000 steam o'yin,Entertainment,synthetic,val
+maanti 61k,Food,synthetic,val
+метрро 66000,Transport,synthetic,val
+quloqchin 270 ming,Other,synthetic,val
+meva 43000,Food,synthetic,val
+олимпиада взнос 610000,Study,synthetic,val
+бургер,Food,synthetic,val
+benzin 194к,Transport,synthetic,val
+книга по питону 95000,Study,ai_draft,val
+43k universitetga taksi,Transport,synthetic,val
+phone top up,Other,synthetic,val
+фитнес 260000,Health,synthetic,val
+витамины 270к,Health,synthetic,val
+amusement park 100к sum,Entertainment,synthetic,val
+мойка машины 196000 сум,Transport,synthetic,val
+toefl prep 1090k,Study,synthetic,val
+museum 240000,Entertainment,synthetic,val
+loan payment 330000,Other,synthetic,val
+донат в игру 300000 сум,Entertainment,synthetic,val
+burger 40k so'm,Food,synthetic,val
+коммуналка 44k,Other,synthetic,val
+txuum 172k,Food,synthetic,val
+185000 лекции распечатка,Study,synthetic,val
+поплонение телефона 620 тыс,Other,synthetic,val
+pubg uc 100k,Entertainment,ai_draft,val
+pizza 51к,Food,synthetic,val
+moy almashtirish 29000,Transport,synthetic,val
+66k vaccine,Health,synthetic,val
+метн 68000,Transport,synthetic,val
+167к учебные материалы,Study,synthetic,val
+самокт 220k,Transport,synthetic,val
+konsert chiptasi 200 ming,Entertainment,ai_draft,val
+tuition payment,Study,synthetic,val
+fitnes 300k,Health,ai_draft,val
+8 тыс лекарства,Health,synthetic,val
+144000 burger,Food,synthetic,val
+114к каршеринг,Transport,synthetic,val
+куртка 490 тыс сум,Other,synthetic,val
+yol kira 11 ming,Transport,synthetic,val
+5000 zalga abonement,Health,synthetic,val
+160 k takeaway,Food,synthetic,val
+177000 sum textbook,Study,synthetic,val
+escape room 370000,Entertainment,synthetic,val
+non va sut 12000,Food,ai_draft,val
+пополнил карту на метро 20000,Transport,ai_draft,val
+lampa,Other,synthetic,val
+репетитор англ 120к,Study,ai_draft,val
+антибиотики 97k,Health,synthetic,val
+rentgen 135000 so'm,Health,synthetic,val
+32k сум садаака,Other,synthetic,val
+330000 рентген,Health,synthetic,val
+макароны 47000,Food,synthetic,val
+31к сум яйца,Food,synthetic,val
+связь 25000,Other,ai_draft,val
+настолки 128000,Entertainment,synthetic,val
+косметика,Other,synthetic,val
+samarqandga sayohat 55k,Entertainment,synthetic,val
+playstation klub 34k,Entertainment,synthetic,val
+узи 360000,Health,synthetic,val
+petrol 180k,Transport,ai_draft,val
+bag,Other,synthetic,val
+karshering 2500,Transport,synthetic,val
+ielts exam 3000000,Study,ai_draft,val
+химчистка 45к,Other,ai_draft,val
+samokat 54 ming,Transport,synthetic,val
+shashlik 189000,Food,synthetic,val
+20 ming stol o'yinlari,Entertainment,synthetic,val
+o'quv materiallari 146000,Study,synthetic,val
+kontakt linza 360000,Health,synthetic,val
+plov 40000,Food,ai_draft,val
+meat 45000,Food,synthetic,val
+tarjima kitobi 60000,Study,ai_draft,val
+mtero card 144к,Transport,synthetic,val
+141000 book,Study,synthetic,val
+toefl tayyorgarlik 460 ming,Study,synthetic,val
+250000 zalga abonement,Health,synthetic,val
+160к пополнение телефона,Other,synthetic,val
+38к анализы,Health,synthetic,val
+movie tickets 80k,Entertainment,ai_draft,val
+1350000 stationerry,Study,synthetic,val
+стендап билет 90к,Entertainment,ai_draft,val
+cafe 184 k,Food,synthetic,val
+книга,Study,synthetic,val
+курс по sql 300000,Study,ai_draft,val
+122 k bowling,Entertainment,synthetic,val
+контракт за учёбу 2000,Study,synthetic,val
+430000 чехол для телефона,Other,synthetic,val
+gaming club,Entertainment,synthetic,val
+1070000 sug'urta,Other,synthetic,val
+dorixona 45000,Health,ai_draft,val
+149k shashlik,Food,synthetic,val
+кино,Entertainment,synthetic,val
+94000 tort,Food,synthetic,val
+штраф з парковку 143к,Transport,synthetic,val
+витамины 290000,Health,synthetic,val
+квеест 30000,Entertainment,synthetic,val
+samsa 8000,Food,ai_draft,val
+kopiya 2000,Study,ai_draft,val
+metro 156000,Transport,synthetic,val
+18k breakfast,Food,synthetic,val
+tushlik 30 ming,Food,ai_draft,val
+tire repair 131000,Transport,synthetic,val
+juice 68k,Food,synthetic,val
+430000 аренда,Other,synthetic,val
+lunch 72000,Food,synthetic,val
+спортзал,Health,synthetic,val
+шоколад 140 тыс,Food,synthetic,val
+460k fitness,Health,synthetic,val
+ielts 2040000,Study,synthetic,val
+62k marshrutka,Transport,synthetic,val
+probiotics 6500,Health,synthetic,val
+dctor 34000,Health,synthetic,val
+105к fruit,Food,synthetic,val
+ingliz tili kursi,Study,synthetic,val
+каток 30к,Entertainment,ai_draft,val
+2830 k exam calculator,Study,synthetic,val
+аренда 1500000,Other,ai_draft,val
+приём терапевта 80k,Health,synthetic,val
+контактные линнзы 196000,Health,synthetic,val
+330 тыс пейнтбол,Entertainment,synthetic,val
+171000 парикмахер,Other,synthetic,val
+парикмахер 60000,Other,ai_draft,val
+тетрадь 5000,Study,ai_draft,val
+перевод другу 100000,Other,ai_draft,val
+97 k barbber,Other,synthetic,val
+250000 atir,Other,synthetic,val
+kiyim 200k,Other,ai_draft,val
+avto moyka 25000,Transport,ai_draft,val
+kiyim 790000,Other,synthetic,val
+dorixona 270000,Health,synthetic,val
+clinic 300000,Health,synthetic,val
+paintball 38000,Entertainment,synthetic,val
+yoga 46 k,Health,synthetic,val
+фитнес 134k,Health,synthetic,val
+2790000 iets,Study,synthetic,val
+пополнил телефон 20к,Other,ai_draft,val
+390 тыс косметкиа,Other,synthetic,val
+marshrutka 53к,Transport,synthetic,val
+споттифай 72000,Entertainment,synthetic,val
+66000 pharmacy,Health,synthetic,val
+340000 пробиотики,Health,synthetic,val
+каток 156 тыс,Entertainment,synthetic,val
+mebel 1130000,Other,synthetic,val
+сливочное масло 84к,Food,synthetic,val
+лазертаг 60к,Entertainment,ai_draft,val
+commute 32000,Transport,synthetic,val
+каршеринг 50000,Transport,synthetic,val
+insurance 890000,Other,synthetic,val
+наушники 1470000 сум,Other,synthetic,val
+yo'l kira 68к,Transport,synthetic,val
+113 ming kvest,Entertainment,synthetic,val
+muqova 90к,Study,synthetic,val
+tushunarsiz to'lov 112000,Other,synthetic,val
+37000 автобус,Transport,synthetic,val
+textbook 120k,Study,ai_draft,val
+ксерокс 3000,Study,ai_draft,val
+theater,Entertainment,synthetic,val
+gaming club 49000,Entertainment,synthetic,val
+макароны,Food,synthetic,val
+83к sql kursi,Study,synthetic,val
+учебник по физике 70к,Study,ai_draft,val
+pishloq 23000,Food,synthetic,val
+197000 сум капли для глаз,Health,synthetic,val
+moy almashtirish 123к,Transport,synthetic,val
+абонемент в зал 390000 сум,Health,synthetic,val
+kebab 37000,Food,synthetic,val
+запавка,Transport,synthetic,val
+билет на мерто 59к,Transport,synthetic,val
+55 ming taksi,Transport,synthetic,val
+46k сум поездка в самарканд,Entertainment,synthetic,val
+teofl tayyorgarlik,Study,synthetic,val
+космметика 18000,Other,synthetic,val
+yo'l haqi 20000,Transport,synthetic,val
+антибиотики 48000,Health,ai_draft,val
+kitob 540000,Study,synthetic,val
+exam calculator 670к,Study,synthetic,val
+бургер 56 тыс,Food,synthetic,val
+музей 183к,Entertainment,synthetic,val
+vaccine 90k,Health,ai_draft,val
+49000 samarqandga sayohat,Entertainment,synthetic,val
+konsert,Entertainment,synthetic,val
+moyka 10000,Transport,synthetic,val
+trip to chimgan 310000,Entertainment,synthetic,test
+kemping 280к,Entertainment,synthetic,test
+46000 ingliz tili kursi,Study,synthetic,test
+132000 билет на концерт,Entertainment,synthetic,test
+910 тыс наушники,Other,synthetic,test
+stationery,Study,synthetic,test
+42000 долг,Other,synthetic,test
+980000 udemy,Study,synthetic,test
+7500 metan,Transport,synthetic,test
+termometr 46000,Health,synthetic,test
+12k рис,Food,synthetic,test
+18 тыс обед,Food,synthetic,test
+36k квест,Entertainment,synthetic,test
+176000 avtobus,Transport,synthetic,test
+88000 сум обед,Food,synthetic,test
+такси 96к,Transport,synthetic,test
+debt 1350к sum,Other,synthetic,test
+157000 троллейбус,Transport,synthetic,test
+trener 18000,Health,synthetic,test
+tutor,Study,synthetic,test
+takeaway,Food,synthetic,test
+настолки с друзьями 40000,Entertainment,ai_draft,test
+64к яндекс такси,Transport,synthetic,test
+капли для глаз 8 тыс,Health,synthetic,test
+kosmetika 68000,Other,synthetic,test
+chooy 52k,Food,synthetic,test
+breakfast 88k sum,Food,synthetic,test
+перекус,Food,synthetic,test
+очки для зрения 480000,Health,synthetic,test
+яндекс такси 10000,Transport,synthetic,test
+stand up show 200 k,Entertainment,synthetic,test
+370 ming bosh og'rig'i tabletka,Health,synthetic,test
+2910к toefl tayyorgarlik,Study,synthetic,test
+11k пополнение етлефона,Other,synthetic,test
+аквапарк 90000,Entertainment,ai_draft,test
+train commute 7500 sum,Transport,synthetic,test
+177000 печаь,Study,synthetic,test
+аттракционы 200000,Entertainment,synthetic,test
+580000 мебель,Other,synthetic,test
+96к konset,Entertainment,synthetic,test
+сливочне масло 5500,Food,synthetic,test
+коммуналка 11000,Other,synthetic,test
+электричка до чирчика 6000,Transport,ai_draft,test
+haaircut 690000,Other,synthetic,test
+rice 130 k,Food,synthetic,test
+парковка 5000,Transport,ai_draft,test
+спотифай 34 тыс,Entertainment,synthetic,test
+сервисный сбор 540к,Other,synthetic,test
+yoqilg'i 180000,Transport,ai_draft,test
+косметика 120000,Other,ai_draft,test
+мясо 111 тыс,Food,synthetic,test
+330000 yoga,Health,synthetic,test
+basseyn 390000,Health,synthetic,test
+цветы 80000,Other,ai_draft,test
+стоматолог 300к,Health,ai_draft,test
+night club 310к,Entertainment,synthetic,test
+калькулятор для экзамена 143000,Study,synthetic,test
+133k antibiotik,Health,synthetic,test
+поездка в самарканд,Entertainment,synthetic,test
+65000 стрижка,Other,synthetic,test
+112000 массаж,Health,synthetic,test
+112000 мясо,Food,synthetic,test
+концерт 178к,Entertainment,synthetic,test
+2410000 печать,Study,synthetic,test
+burger 14 k,Food,synthetic,test
+70k сум лепёшки,Food,synthetic,test
+kvest,Entertainment,synthetic,test
+painkillers,Health,synthetic,test
+slq kursi 740000,Study,synthetic,test
+сок,Food,synthetic,test
+tire reair 23000,Transport,synthetic,test
+чай 26 тыс,Food,synthetic,test
+gul 1370000,Other,synthetic,test
+проездной 230k,Transport,synthetic,test
+81 k ride to uni,Transport,synthetic,test
+анализы крови 80000,Health,ai_draft,test
+134000 сум аттракционы,Entertainment,synthetic,test
+dentist 350k,Health,ai_draft,test
+udemy 2960к,Study,synthetic,test
+go'sht 96000,Food,synthetic,test
+тролейбус 1500,Transport,ai_draft,test
+zaryadka 270000,Other,synthetic,test
+metro kartasini to'ldirish 20 ming,Transport,ai_draft,test
+ruchka daftar 10000,Study,ai_draft,test
+930000 telefon ta'miri,Other,synthetic,test
+связь 1210000,Other,synthetic,test
+vegetables 69000 sum,Food,synthetic,test
+троллейбус 2 тыс,Transport,synthetic,test
+пейнтобл 156000,Entertainment,synthetic,test
+grocery shopping 210k,Food,ai_draft,test
+сок 7500,Food,synthetic,test
+790 тыс одежда,Other,synthetic,test
+пополнение телефона 800000,Other,synthetic,test
+jacket 210000 sum,Other,synthetic,test
+taxxi 81000,Transport,synthetic,test
+термометр 30к,Health,ai_draft,test
+печать,Study,synthetic,test
+sok 84000,Food,synthetic,test
+kitob 45 ming,Study,ai_draft,test
+coursera 200k,Study,ai_draft,test
+batareyka 800000,Other,synthetic,test
+массаж 120к,Health,ai_draft,test
+газ в машину 50к,Transport,ai_draft,test
+книгга,Study,synthetic,test
+carsharing 199000,Transport,synthetic,test
+94000 sandwich,Food,synthetic,test
+билеты на концерт 300к,Entertainment,ai_draft,test
+такси домой 85000,Transport,synthetic,test
+76000 yo'l kira,Transport,synthetic,test
+sumka 32000,Other,synthetic,test
+massage 6k,Health,synthetic,test
+gaz 66к so'm,Transport,synthetic,test
+yoga class 70000,Health,ai_draft,test
+450k непонятный платёж,Other,synthetic,test
+o'quv materiallari 1420000,Study,synthetic,test
+870000 lug'at,Study,synthetic,test
+300000 ручки,Study,synthetic,test
+курсы английского 440000,Study,synthetic,test
+terapevt qabuli 220k,Health,synthetic,test
+словарь 40000,Study,ai_draft,test
+uygat aksi 5500,Transport,synthetic,test
+photocopy 1660000,Study,synthetic,test
+43к movie ticket,Entertainment,synthetic,test
+контатные линзы 158000,Health,synthetic,test
+ultrasound 340000,Health,synthetic,test
+2270 тыс ielts,Study,synthetic,test
+подарок маме 200к,Other,ai_draft,test
+марршутка 195k,Transport,synthetic,test
+учебник 2970 тыс,Study,synthetic,test
+экзамен 1880000,Study,synthetic,test
+концерт 250000,Entertainment,ai_draft,test
+проздной 36 тыс,Transport,synthetic,test
+bosh og'rig'i tabletka 360 ming,Health,synthetic,test
+konki maydooni 21 ming,Entertainment,synthetic,test
+градусник 350000,Health,synthetic,test
+1400000 o'quv materiallari,Study,synthetic,test
+159000 метан,Transport,synthetic,test
+tea 122k,Food,synthetic,test
+kimyoviy tozalash 1160k,Other,synthetic,test
+go'sht 150000,Food,ai_draft,test
+поеездка в самарканд,Entertainment,synthetic,test
+зарядка,Other,synthetic,test
+плейстейшн клуб 40000,Entertainment,synthetic,test
+210000 gaz,Transport,synthetic,test
+101000 ремонт колеса,Transport,synthetic,test
+пдарок 690000 сум,Other,synthetic,test
+73к билет в кино,Entertainment,synthetic,test
+ручкки 34к,Study,synthetic,test
+зал 200к,Health,ai_draft,test
+dori 20 ming,Health,ai_draft,test
+sok 12000,Food,synthetic,test
+zapravka 200000,Transport,synthetic,test
+120000 сахар,Food,synthetic,test
+220000 muqova,Study,synthetic,test
+netflix 60k,Entertainment,ai_draft,test
+fitnes 7000,Health,synthetic,test
+party 43000,Entertainment,synthetic,test
+приём терапевта,Health,synthetic,test
+188 тыс кофе,Food,synthetic,test
+970000 стрижка,Other,synthetic,test
+23k нетфликс,Entertainment,synthetic,test
+ingliz tili kursi 400000,Study,ai_draft,test
+проездной,Transport,synthetic,test
+донат в mobile legends 50000,Entertainment,ai_draft,test
+netflix 162k,Entertainment,synthetic,test
+фрукты,Food,synthetic,test
+26k painkillers,Health,synthetic,test
+milk and bread 14000,Food,ai_draft,test
+дуи,Other,synthetic,test
+йогга 310000 сум,Health,synthetic,test
+массаж 390к,Health,synthetic,test
+exam fee 1650000,Study,synthetic,test
+metan 41000,Transport,synthetic,test
+49к ko'zoynak,Health,synthetic,test
+обед 171000,Food,synthetic,test
+чай 50000,Food,synthetic,test
+chimyonga sayohat 150000,Entertainment,ai_draft,test
+bosma 280000,Study,synthetic,test
+абонемент в зал 190000,Health,synthetic,test
+batareyka 1060k,Other,synthetic,test
+сервисны сбор 1000 тыс сум,Other,synthetic,test
+43k youtube premium,Entertainment,synthetic,test
+23к спотифай,Entertainment,synthetic,test
+study materials 280k,Study,synthetic,test
+sneakers 149000,Other,synthetic,test
+ovqat,Food,synthetic,test
