@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartSpend</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;color:#1f2937}
+ h1{margin-bottom:.2rem} .sub{color:#6b7280;margin-top:0}
+ form{display:flex;gap:.5rem;margin:1.5rem 0} input[type=text]{flex:1;min-width:0;padding:.7rem;font-size:1rem;border:1px solid #d1d5db;border-radius:8px}
+ button{flex:none;padding:.7rem 1.2rem;font-size:1rem;border:0;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+ .card{border:1px solid #e5e7eb;border-radius:12px;padding:1rem 1.2rem;margin-bottom:1rem}
+ .err{background:#fef2f2;border-color:#fecaca} .warn{background:#fffbeb;border-color:#fde68a}
+ .big{font-size:1.6rem;font-weight:600} .bar{height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden}
+ .bar i{display:block;height:100%;background:#2563eb} li{margin:.3rem 0} .muted{color:#6b7280}
+ .stub{background:#eef2ff;padding:.4rem .8rem;border-radius:8px;font-size:.85rem}
+</style>
+</head>
+<body>
+<h1>SmartSpend</h1>
+<p class="sub">Введите расход одной строкой, и приложение определит категорию.</p>
+{% if is_stub %}<p class="stub">Работает заглушка: настоящей модели (models/model.pkl) ещё нет.</p>{% endif %}
+<form method="post">
+  <input type="text" name="text" aria-label="Текст расхода" value="{{ text }}" placeholder="например: такси 15000" maxlength="{{ max_len + 50 }}" autofocus>
+  <button type="submit">Определить</button>
+</form>
+
+{% if result %}
+  {% if result.error %}
+    <div class="card err">{{ result.error }}</div>
+  {% else %}
+    <div class="card {{ 'warn' if result.uncertain }}">
+      {% if result.uncertain %}
+        <div class="big">Не уверена</div>
+        {% if result.warning %}<p>Эти слова модель не встречала, поэтому лучше не доверять одному ответу. Возможные варианты:</p>
+        {% else %}<p>Уверенность всего {{ result.confidence|pct }} (порог {{ threshold }}%). Возможные варианты:</p>{% endif %}
+      {% else %}
+        <div class="big">{{ result.category }}</div>
+        <p>Уверенность: {{ result.confidence|pct }}</p>
+        <div class="bar"><i style="width:{{ (result.confidence*100)|round|int }}%"></i></div>
+        <p><b>Три лучших варианта:</b></p>
+      {% endif %}
+      <ul>{% for c, p in result.top3 %}<li>{{ c }}: {{ p|pct }}</li>{% endfor %}</ul>
+      {% if result.warning %}<p class="muted">{{ result.warning }}</p>{% endif %}
+      <p>Сумма: {% if result.amount is not none %}<b>{{ result.amount|money }}</b>{% else %}<span class="muted">не найдена</span>{% endif %}</p>
+    </div>
+  {% endif %}
+{% endif %}
+
+{% if history %}
+<h3>Последние расходы</h3>
+<ul>{% for h in history %}
+  <li>{{ h.text }} → {% if h.uncertain %}<i>не уверена ({{ h.category }}?)</i>{% else %}<b>{{ h.category }}</b>{% endif %}
+  {% if h.amount is not none %}<span class="muted">· {{ h.amount|money }}</span>{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}
+</body>
+</html>
