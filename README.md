@@ -70,11 +70,11 @@ tests/                   тесты приложения
 
 ## Как переобучить модель
 ```powershell
-python scripts\train.py      # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 35 секунд)
+python scripts\train.py --added-source synthetic   # эксперименты -> experiments\log.csv, лучшая модель -> models\model.pkl (около 4 минут)
 python scripts\evaluate.py   # метрики, матрица ошибок и список ошибок на test
 ```
 Данные уже подготовлены в `data\processed\` (в train добавлен словарь Food/Health: `scripts\add_vocab_data.py`). Обновление данных: `python scripts\prepare_data.py --add-to-train` (см. `README_part2.md`;
-тест не меняется). Не запускайте `prepare_data.py --force` с текущим `smartspend/text.py`: эта `clean()` убирает числа из текста.
+тест не меняется), затем переобучить модель командой выше. `prepare_data.py` приводит строки к единому виду через `normalize()` (суммы сохраняются), а `clean()` убирает суммы уже при обучении и в приложении.
 
 **Важно:** в текущих данных нет реальных расходов (только `synthetic` и `ai_draft`). Для сдачи нужно добавить `own` и `survey`.
 
