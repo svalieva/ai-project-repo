@@ -126,6 +126,7 @@ def handle_update(api, update, state, model):
         api.call("sendMessage", chat_id=chat_id, text=reply)
         return
     res = analyze(model, text)
+    print(f"Сообщение из чата {chat_id}: {text[:60]!r} -> {res.get('category') or res.get('error')}")
     reply, buttons = format_reply(res)
     if "error" not in res:
         entries.insert(0, {"text": text.strip()[:MAX_LEN], "category": res["category"], "amount": res["amount"],
@@ -158,7 +159,8 @@ def run(api, model, state=None, sleep=time.sleep):
             return
         except Exception as exc:  # сеть или ошибка API: подождать и повторить
             errors += 1
-            print(f"Сеть/API ({type(exc).__name__}), повтор через {min(30, 2 * errors)} с", file=sys.stderr)
+            hint = " Запущена ли ещё одна копия бота с этим токеном? Закройте лишнюю." if "Conflict" in str(exc) else ""
+            print(f"Сеть/API: {exc}. Повтор через {min(30, 2 * errors)} с.{hint}", file=sys.stderr)
             sleep(min(30, 2 * errors))
 
 
@@ -169,7 +171,8 @@ def main():
     model, is_stub = get_model()
     api = TelegramAPI(token)
     me = api.call("getMe")
-    print(f"Бот @{me.get('username')} запущен. Модель: {'ЗАГЛУШКА (нет models/model.pkl)' if is_stub else 'models/model.pkl'}. Ctrl+C для остановки.")
+    api.call("deleteWebhook")  # если у токена был webhook, getUpdates не работает: снимаем его
+    print(f"Бот @{me.get('username')} запущен. Модель: {'ЗАГЛУШКА (нет models/model.pkl)' if is_stub else 'models/model.pkl'}. Ждёт сообщений, Ctrl+C для остановки.")
     run(api, model)
 
 
